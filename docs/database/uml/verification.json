@@ -1,0 +1,22 @@
+{
+  "date": "2026-11-30",
+  "schemaSha256": "7e5c549a8442d242941c406b4a35e57b359bdd605e93a24fbfb0388d76808ca6",
+  "umlClasses": 51,
+  "umlAssociations": 98,
+  "excludedGroupAbsent": true,
+  "svgXmlCountsVerified": true,
+  "plantUmlSourcesStructureVerified": true,
+  "plantUmlRuntimeCompiled": false,
+  "svgRenderer": "Graphviz via @viz-js/viz 3.31.0",
+  "browser": {
+    "status": "passed",
+    "views": 8,
+    "fullEntities": 51,
+    "excludedEntitiesAbsent": true,
+    "classSearch": true,
+    "zoom": true,
+    "mobileNoHorizontalOverflow": true,
+    "consoleErrors": [],
+    "externalRequests": []
+  }
+}

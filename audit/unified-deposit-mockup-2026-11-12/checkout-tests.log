@@ -1,0 +1,53 @@
+npm warn Unknown user config "msvs_version". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+npm warn Unknown user config "network-timeout". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+npm notice run npx
+npm notice run vitest run src/components/customer/DepositCheckout.test.tsx src/pages/RentalDepositCheckout.test.tsx src/pages/ConceptOrderPayment.test.tsx src/pages/CustomerOrders.test.tsx --maxWorkers=1 --minWorkers=1 --reporter=dot
+
+ RUN  v2.1.9 C:/Users/Admin/studio-manage/frontend
+
+Browserslist: browsers data (caniuse-lite) is 7 months old. Please run:
+  npx update-browserslist-db@latest
+  Why you should do it regularly: https://github.com/browserslist/update-db#readme
+stderr | src/pages/CustomerOrders.test.tsx > Customer order presentation preserves workflow contracts > lets admin approve a package hold without presenting a manual quote form
+⚠️ React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_starttransition.
+⚠️ React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_relativesplatpath.
+
+ ✓ src/pages/CustomerOrders.test.tsx (29 tests) 11749ms
+   ✓ Customer order presentation preserves workflow contracts > lets admin approve a package hold without presenting a manual quote form 1199ms
+   ✓ Customer order presentation preserves workflow contracts > notifies the exact approval failure beside the button and permits retry after assignment 402ms
+   ✓ Customer order presentation preserves workflow contracts > lets the client complete the member roster after the package schedule is confirmed 2285ms
+   ✓ Customer order presentation preserves workflow contracts > shows a stale quote failure without optimistic consent, then reloads the current workflow version 391ms
+   ✓ Customer order presentation preserves workflow contracts > does not display old cancellation proposals or their actions 369ms
+   ✓ Customer order presentation preserves workflow contracts > retains legacy admin fields and native controls outside customer appearance 335ms
+   ✓ Customer order presentation preserves workflow contracts > submits an extension with its native date and suppresses repeated clicks while pending 353ms
+   ✓ Customer order presentation preserves workflow contracts > cancels before handover without an extension date and preserves keys across failure/retry 422ms
+   ✓ Customer order presentation preserves workflow contracts > uses the refreshed rental quote version after a stale failure and never consents automatically 788ms
+   ✓ Customer order presentation preserves workflow contracts > accepts an extension proposal using the active change id without recalculating its final fee 335ms
+   ✓ Customer order presentation preserves workflow contracts > keeps new rental drafts through a guest login redirect and reuses a failed submission key 1614ms
+stderr | src/pages/RentalDepositCheckout.test.tsx > direct rental deposit checkout > opens the QR and countdown directly, without approval or quote acceptance steps
+⚠️ React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_starttransition.
+⚠️ React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_relativesplatpath.
+
+ ✓ src/pages/RentalDepositCheckout.test.tsx (5 tests) 1372ms
+   ✓ direct rental deposit checkout > opens the QR and countdown directly, without approval or quote acceptance steps 747ms
+stderr | src/components/customer/DepositCheckout.test.tsx > shared deposit checkout > uses order payment data for rental without preview controls
+⚠️ React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_starttransition.
+⚠️ React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_relativesplatpath.
+
+ ✓ src/components/customer/DepositCheckout.test.tsx (10 tests) 3128ms
+   ✓ shared deposit checkout > uses order payment data for rental without preview controls 930ms
+   ✓ shared deposit checkout > uses order payment data for concept without preview controls 339ms
+   ✓ shared deposit checkout > uses order payment data for yearbook without preview controls 523ms
+   ✓ shared deposit checkout > keeps the total deposit separate from the amount remaining on a partial QR 301ms
+stderr | src/pages/ConceptOrderPayment.test.tsx > concept payment countdowns > expires deposit QR locally without waiting for a server poll
+⚠️ React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_starttransition.
+⚠️ React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_relativesplatpath.
+
+ ✓ src/pages/ConceptOrderPayment.test.tsx (6 tests) 1449ms
+   ✓ concept payment countdowns > expires deposit QR locally without waiting for a server poll 582ms
+
+ Test Files  4 passed (4)
+      Tests  50 passed (50)
+   Start at  17:01:03
+   Duration  100.39s (transform 11.55s, setup 4.35s, collect 52.49s, tests 17.70s, environment 18.26s, prepare 1.45s)
+

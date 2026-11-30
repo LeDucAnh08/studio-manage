@@ -1,0 +1,42 @@
+{
+  "passed": true,
+  "profiles": [
+    {
+      "name": "Lê Minh Đức",
+      "photos": 6
+    },
+    {
+      "name": "Nguyễn Gia Bảo",
+      "photos": 6
+    },
+    {
+      "name": "Phạm Minh Quân",
+      "photos": 6
+    },
+    {
+      "name": "Trần Anh Khoa",
+      "photos": 6
+    }
+  ],
+  "errors": [],
+  "noOrdersCreated": true,
+  "selection": "2026-11-14 14:00 UTC+7",
+  "desktop": [
+    1488,
+    1058
+  ],
+  "tablet": [
+    834,
+    1194
+  ],
+  "mobile": [
+    390,
+    844
+  ],
+  "compact": [
+    320,
+    844
+  ],
+  "guestReadOnly": true,
+  "adminForm": true
+}

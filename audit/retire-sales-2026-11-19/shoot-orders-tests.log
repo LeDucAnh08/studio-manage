@@ -1,0 +1,14 @@
+▶ combined staff shoot orders preserve roles, both services, global pagination and existing summaries
+  ✔ managers see pending yearbooks without workflows and concept orders in a single paginated feed (759.72ms)
+  ✔ type and status filters apply before count/pagination and share confirmed-window stages (227.6365ms)
+  ✔ retired roles are denied; legacy role combinations cannot broaden photographer assignments (229.4912ms)
+  ✔ validates filters and respects the concept feature gate (128.0178ms)
+✔ combined staff shoot orders preserve roles, both services, global pagination and existing summaries (8648.9901ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 5
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 11105.6407

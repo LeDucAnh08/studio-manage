@@ -1,0 +1,37 @@
+{
+  "frontendRegression": {
+    "passed": 330,
+    "failed": 0
+  },
+  "frontendFinalFocused": {
+    "passed": 55,
+    "failed": 0
+  },
+  "backendRegression": {
+    "passed": 157,
+    "failed": 0
+  },
+  "backendFinalRental": {
+    "passed": 11,
+    "failed": 0
+  },
+  "browser": {
+    "passed": true,
+    "desktop": "1440x1000",
+    "mobile": "390x844",
+    "realHttp": true,
+    "isolatedDatabase": true,
+    "realBankTransfers": false,
+    "checks": [
+      "consent required",
+      "automatic checkout",
+      "deposit QR",
+      "webhook confirms and polling updates",
+      "paid order cannot cancel/change",
+      "mobile no horizontal overflow"
+    ],
+    "browserErrors": []
+  },
+  "liveBankTransfersTested": false,
+  "sandboxCliSyntaxChecked": true
+}

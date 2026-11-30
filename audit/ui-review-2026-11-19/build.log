@@ -1,0 +1,56 @@
+npm warn Unknown user config "msvs_version". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+npm warn Unknown user config "network-timeout". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+npm notice run studio-management-frontend@0.0.0 build
+npm notice run tsc && vite build
+vite v5.4.21 building for production...
+transforming...
+Browserslist: browsers data (caniuse-lite) is 7 months old. Please run:
+  npx update-browserslist-db@latest
+  Why you should do it regularly: https://github.com/browserslist/update-db#readme
+✓ 4118 modules transformed.
+Circular chunk: vendor-charts -> vendor-react -> vendor-charts. Please adjust the manual chunk logic for these chunks.
+Generated an empty chunk: "vendor-exceljs".
+rendering chunks...
+computing gzip size...
+dist/index.html                                           0.81 kB │ gzip:   0.38 kB
+dist/assets/tnv05927-640-C1MkMlkx.webp                   14.94 kB
+dist/assets/tnv00451-640-CmlvbD7l.webp                   19.41 kB
+dist/assets/pbi00061-640-yuLXBP4W.webp                   20.54 kB
+dist/assets/tnv06242-640-CmOt56__.webp                   21.71 kB
+dist/assets/tnv00817-640-tOobF2Ez.webp                   24.71 kB
+dist/assets/tnv03816-640-DqZD-CUS.webp                   25.24 kB
+dist/assets/pbi01583-640-DphgOsUY.webp                   29.52 kB
+dist/assets/tnv00048-640-C32ZANOF.webp                   30.02 kB
+dist/assets/hdz07441-640-CdmwoheU.webp                   31.00 kB
+dist/assets/pbi01850-640-p2PFvuzd.webp                   31.61 kB
+dist/assets/may01381-640-r15Opzq5.webp                   40.55 kB
+dist/assets/tnv06047-640-7nqavucm.webp                   61.59 kB
+dist/assets/logo-BI6TviZk.webp                           61.98 kB
+dist/assets/tnv07899-640-kRycqbZP.webp                  102.49 kB
+dist/assets/PBI01583-jND4lzdB.webp                      351.60 kB
+dist/assets/inter-vietnamese-variable-DiVDrmQJ.woff2    352.24 kB
+dist/assets/PBI00061-BuOJodT-.webp                      449.89 kB
+dist/assets/TNV05927-CMQ-bDr2.webp                      547.15 kB
+dist/assets/PBI01850-DpRWdIMt.webp                      555.84 kB
+dist/assets/TNV06242-S8eA49yK.webp                      561.60 kB
+dist/assets/TNV03816-7zPLV3Q-.webp                      595.15 kB
+dist/assets/TNV06047-DPmJgY_8.webp                      866.34 kB
+dist/assets/TNV00048-C-Nc1NaB.webp                    1,102.55 kB
+dist/assets/TNV00451-BVCq3iQT.webp                    1,190.60 kB
+dist/assets/TNV00817-wkzNUtSg.webp                    1,454.94 kB
+dist/assets/MAY01381-qaQQdted.webp                    1,821.08 kB
+dist/assets/HDZ07441-COIxDBmB.webp                    1,895.14 kB
+dist/assets/TNV07899-B1E2lu57.webp                    4,066.74 kB
+dist/assets/index-BpMuCtBK.css                          336.13 kB │ gzip:  55.85 kB
+dist/assets/vendor-exceljs-l0sNRNKZ.js                    0.00 kB │ gzip:   0.02 kB
+dist/assets/vendor-redux-D2IwhgkR.js                     78.91 kB │ gzip:  28.05 kB
+dist/assets/vendor-utils-CDoqFpkj.js                    123.73 kB │ gzip:  42.38 kB
+dist/assets/vendor-react-CnUMMp1p.js                    318.73 kB │ gzip:  99.29 kB
+dist/assets/vendor-charts-BOELmGJG.js                   349.61 kB │ gzip: 100.92 kB
+dist/assets/index-Dlm7VvVJ.js                         1,851.16 kB │ gzip: 355.31 kB
+
+(!) Some chunks are larger than 1000 kB after minification. Consider:
+- Using dynamic import() to code-split the application
+- Use build.rollupOptions.output.manualChunks to improve chunking: https://rollupjs.org/configuration-options/#output-manualchunks
+- Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.
+✓ built in 22.16s

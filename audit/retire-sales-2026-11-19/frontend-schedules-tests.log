@@ -1,0 +1,24 @@
+
+ RUN  v2.1.9 C:/Users/Admin/studio-manage/frontend
+
+Browserslist: browsers data (caniuse-lite) is 7 months old. Please run:
+  npx update-browserslist-db@latest
+  Why you should do it regularly: https://github.com/browserslist/update-db#readme
+stderr | src/pages/StaffScheduleInventory.test.tsx > Schedule and inventory rollout > uses the personal calendar for photographer roles 3 without management catalog requests
+⚠️ React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_starttransition.
+⚠️ React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_relativesplatpath.
+
+ ✓ src/pages/StaffScheduleInventory.test.tsx (8 tests) 5646ms
+   ✓ Schedule and inventory rollout > uses the personal calendar for photographer roles 3 without management catalog requests 859ms
+   ✓ Schedule and inventory rollout > retains applied date filters, pagination, reset and linked-schedule guards 1480ms
+   ✓ Schedule and inventory rollout > exposes detail and contract fields without creating a document or changing a schedule 801ms
+   ✓ Schedule and inventory rollout > links required schedule controls to their errors and prevents an invalid write 884ms
+   ✓ Schedule and inventory rollout > preserves package price, linked costume type IDs and form defaults in the update payload 629ms
+   ✓ Schedule and inventory rollout > shows a type read error and retry, then validates the required name 361ms
+   ✓ Schedule and inventory rollout > keeps category actions visible by name and preserves the default-category delete guard 338ms
+
+ Test Files  1 passed (1)
+      Tests  8 passed (8)
+   Start at  15:20:44
+   Duration  28.64s (transform 3.10s, setup 1.29s, collect 13.87s, tests 5.65s, environment 3.97s, prepare 288ms)
+

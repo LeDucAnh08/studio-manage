@@ -1,0 +1,10 @@
+✔ retired roles cannot authenticate, be assigned, register, or escape photographer scope (3766.8418ms)
+✔ an old pending account request cannot recreate a retired role through review defaults (43.3781ms)
+ℹ tests 2
+ℹ suites 0
+ℹ pass 2
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1642429.4817

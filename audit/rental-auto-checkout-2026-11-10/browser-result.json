@@ -1,0 +1,17 @@
+{
+  "passed": true,
+  "desktop": "1440x1000",
+  "mobile": "390x844",
+  "realHttp": true,
+  "isolatedDatabase": true,
+  "realBankTransfers": false,
+  "checks": [
+    "consent required",
+    "automatic checkout",
+    "deposit QR",
+    "local payment button confirms and polling updates",
+    "paid order cannot cancel/change",
+    "mobile no horizontal overflow"
+  ],
+  "browserErrors": []
+}

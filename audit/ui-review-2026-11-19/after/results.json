@@ -1,0 +1,106 @@
+{
+  "responsive": [
+    {
+      "route": "/customers/users",
+      "width": 320,
+      "overflow": false
+    },
+    {
+      "route": "/customers/users",
+      "width": 390,
+      "overflow": false
+    },
+    {
+      "route": "/customers/users",
+      "width": 768,
+      "overflow": false
+    },
+    {
+      "route": "/customers/users",
+      "width": 1024,
+      "overflow": false
+    },
+    {
+      "route": "/customers/users",
+      "width": 1440,
+      "overflow": false
+    },
+    {
+      "route": "/customers/users",
+      "width": 1920,
+      "overflow": false
+    },
+    {
+      "route": "/customers",
+      "width": 320,
+      "overflow": false
+    },
+    {
+      "route": "/customers",
+      "width": 390,
+      "overflow": false
+    },
+    {
+      "route": "/customers",
+      "width": 768,
+      "overflow": false
+    },
+    {
+      "route": "/customers",
+      "width": 1024,
+      "overflow": false
+    },
+    {
+      "route": "/customers",
+      "width": 1440,
+      "overflow": false
+    },
+    {
+      "route": "/customers",
+      "width": 1920,
+      "overflow": false
+    },
+    {
+      "route": "/portfolio",
+      "width": 320,
+      "overflow": false
+    },
+    {
+      "route": "/portfolio",
+      "width": 390,
+      "overflow": false
+    },
+    {
+      "route": "/portfolio",
+      "width": 768,
+      "overflow": false
+    },
+    {
+      "route": "/portfolio",
+      "width": 1024,
+      "overflow": false
+    },
+    {
+      "route": "/portfolio",
+      "width": 1440,
+      "overflow": false
+    },
+    {
+      "route": "/portfolio",
+      "width": 1920,
+      "overflow": false
+    }
+  ],
+  "errors": [],
+  "blockedMutations": [],
+  "initialTabTarget": "Bỏ qua menu, đến nội dung",
+  "skipLink": "first Tab reaches skip; Enter moves focus to main",
+  "keyboardRowAndContextualBack": "passed",
+  "mobileActionSize": {
+    "width": 44,
+    "height": 44
+  },
+  "mobileDrawer": "passed",
+  "userForm": "opened and cancelled without submit",
+  "status": "passed"
+}

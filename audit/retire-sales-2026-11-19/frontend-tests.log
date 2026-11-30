@@ -1,0 +1,79 @@
+
+ RUN  v2.1.9 C:/Users/Admin/studio-manage/frontend
+
+Browserslist: browsers data (caniuse-lite) is 7 months old. Please run:
+  npx update-browserslist-db@latest
+  Why you should do it regularly: https://github.com/browserslist/update-db#readme
+stderr | src/pages/DailyRentalPricing.test.tsx > date-first daily rental form > opens restored order data in review and preserves later edits through reload
+⚠️ React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_starttransition.
+⚠️ React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_relativesplatpath.
+
+ ✓ src/pages/DailyRentalPricing.test.tsx (32 tests) 9968ms
+   ✓ date-first daily rental form > opens restored order data in review and preserves later edits through reload 674ms
+   ✓ date-first daily rental form > uses a 30% advance and permits checkout without the old per-item security deposit 443ms
+   ✓ date-first daily rental form > consumes an add-item selection once, including another size of an existing model 451ms
+   ✓ date-first daily rental form > adds a catalog model to an existing draft once, preserves prior quantities, and does not re-add a removed model after repricing 469ms
+   ✓ date-first daily rental form > allows submission by default and preserves guest login drafts (authenticated=true) 377ms
+   ✓ date-first daily rental form > edits the rental period inline, restores the new period and rechecks inventory without reducing quantities 519ms
+   ✓ date-first daily rental form > keeps item totals, quantity bounds and the submitted request in sync while editing multiple items 1631ms
+   ✓ date-first daily rental form > preserves chosen rows and disables preview if a new range has insufficient stock 378ms
+   ✓ date-first daily rental form > keeps the period chosen outside the form through login rather than restoring the old draft dates 320ms
+   ✓ automatic paid rental terms > prioritizes recording a refund after admin cancels an order that cannot be delivered 306ms
+   ✓ automatic paid rental terms > shows the admin overview and opens the existing payment form before handover 366ms
+   ✓ staff costume inventory > filters costumes by category and restores all items when cleared 968ms
+   ✓ staff costume inventory > updates the daily price without overwriting legacy rental settings 456ms
+   ✓ staff costume inventory > clears the daily rate to null rather than zero or the legacy price 369ms
+stderr | src/components/customer/CustomerHeader.test.tsx > Customer shared navigation > keeps notifications next to the account control for a signed-in customer at /portfolio
+⚠️ React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_starttransition.
+⚠️ React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_relativesplatpath.
+
+ ✓ src/components/customer/CustomerHeader.test.tsx (30 tests) 2236ms
+   ✓ Customer shared navigation > keeps notifications next to the account control for a signed-in customer at /portfolio 350ms
+ ❯ src/pages/StaffScheduleInventory.test.tsx (0 test)
+stderr | src/pages/BookingWorkflowListPage.test.tsx > unified photography workspace > shows new requests and progress without the admin notification section
+⚠️ React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_starttransition.
+⚠️ React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_relativesplatpath.
+
+ ✓ src/pages/BookingWorkflowListPage.test.tsx (10 tests) 4382ms
+   ✓ unified photography workspace > shows new requests and progress without the admin notification section 2010ms
+   ✓ unified photography workspace > combines both services and preserves service/status context when opening concept records 781ms
+ ✓ src/pages/PhotographerSchedulePage.test.tsx (4 tests) 7301ms
+   ✓ personal monthly shoot calendar > loads the complete 42-day range, keeps every November day, and navigates months/today 3582ms
+   ✓ personal monthly shoot calendar > shows all selected-day shoots, support role, notes and cancelled state; groups at Vietnam midnight 1855ms
+   ✓ personal monthly shoot calendar > does not expose stale data when switching month/account and ignores responses from aborted requests 940ms
+   ✓ personal monthly shoot calendar > shows a recoverable error instead of a misleading empty calendar 922ms
+stderr | src/config/navigation.test.ts > navigation helpers > redirects the old user URL without losing query, hash or navigation state
+⚠️ React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_starttransition.
+⚠️ React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_relativesplatpath.
+ ✓ src/config/navigation.test.ts (6 tests) 59ms
+
+stderr | src/pages/RolesRetirement.test.tsx > Retired staff roles > offers only photographer and accountant requests, without requesting admin rights by default
+⚠️ React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_starttransition.
+⚠️ React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_relativesplatpath.
+
+stderr | src/pages/RolesRetirement.test.tsx > Retired staff roles > requires explicit role selection and removes both sales roles from account management
+ImmutableStateInvariantMiddleware took 71ms, which is more than the warning threshold of 32ms. 
+If your state or actions are very large, you may want to disable the middleware as it might cause too much of a slowdown in development mode. See https://redux-toolkit.js.org/api/getDefaultMiddleware for instructions.
+It is disabled in production builds, so you don't need to worry about that.
+
+ ✓ src/pages/RolesRetirement.test.tsx (2 tests) 1830ms
+   ✓ Retired staff roles > offers only photographer and accountant requests, without requesting admin rights by default 680ms
+   ✓ Retired staff roles > requires explicit role selection and removes both sales roles from account management 1148ms
+stderr | src/pages/PortfolioPage.test.tsx > Portfolio session navigation > removes all service links and both navigation menus when the session ends
+⚠️ React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_starttransition.
+⚠️ React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_relativesplatpath.
+
+ ✓ src/pages/PortfolioPage.test.tsx (1 test) 1727ms
+   ✓ Portfolio session navigation > removes all service links and both navigation menus when the session ends 1725ms
+
+⎯⎯⎯⎯⎯⎯ Failed Suites 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/pages/StaffScheduleInventory.test.tsx [ src/pages/StaffScheduleInventory.test.tsx ]
+Error: ENOSPC: no space left on device, write
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+ Test Files  1 failed | 7 passed (8)
+      Tests  85 passed (85)
+   Start at  15:16:51
+   Duration  154.10s (transform 15.04s, setup 8.01s, collect 71.06s, tests 27.50s, environment 32.93s, prepare 2.34s)
+

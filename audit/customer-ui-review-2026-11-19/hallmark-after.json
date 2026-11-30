@@ -1,0 +1,1807 @@
+{
+  "summary": {
+    "fails": 67,
+    "reflex": 0,
+    "warns": 8,
+    "waived": 0,
+    "rejected": 0,
+    "answered": 0,
+    "dismissed": 0,
+    "notes": 124,
+    "files": 4,
+    "render": "off"
+  },
+  "findings": [
+    {
+      "gate": "39a",
+      "grade": "FAIL",
+      "tier": "floor",
+      "file": "frontend\\src\\styles\\deposit-checkout.css",
+      "line": 995,
+      "evidence": "disabled via opacity alone on .deposit-checkout .deposit-main button:disabled",
+      "fix": "Three disabled channels: fill, ink and cursor, plus the disabled attribute"
+    },
+    {
+      "gate": "48",
+      "grade": "FAIL",
+      "tier": "floor",
+      "file": "frontend\\src\\styles\\concept-photographer-selection.css",
+      "line": 15,
+      "evidence": "colour literal #222 outside tokens (outline on .cps :is(a, button, input, te…)",
+      "fix": "Lift the value into the token block"
+    },
+    {
+      "gate": "48",
+      "grade": "FAIL",
+      "tier": "floor",
+      "file": "frontend\\src\\styles\\concept-photographer-selection.css",
+      "line": 28,
+      "evidence": "colour literal #fff outside tokens (color on .cps .cps-next)",
+      "fix": "Lift the value into the token block"
+    },
+    {
+      "gate": "48",
+      "grade": "FAIL",
+      "tier": "floor",
+      "file": "frontend\\src\\styles\\concept-photographer-selection.css",
+      "line": 48,
+      "evidence": "colour literal #5c5c5c outside tokens (color on .cps-topline)",
+      "fix": "Lift the value into the token block"
+    },
+    {
+      "gate": "48",
+      "grade": "FAIL",
+      "tier": "floor",
+      "file": "frontend\\src\\styles\\concept-photographer-selection.css",
+      "line": 56,
+      "evidence": "colour literal #222 outside tokens (color on .cps .cps-back)",
+      "fix": "Lift the value into the token block"
+    },
+    {
+      "gate": "48",
+      "grade": "FAIL",
+      "tier": "floor",
+      "file": "frontend\\src\\styles\\concept-photographer-selection.css",
+      "line": 69,
+      "evidence": "colour literal #5c5c5c outside tokens (color on .cps-intro)",
+      "fix": "Lift the value into the token block"
+    },
+    {
+      "gate": "48",
+      "grade": "FAIL",
+      "tier": "floor",
+      "file": "frontend\\src\\styles\\concept-photographer-selection.css",
+      "line": 79,
+      "evidence": "colour literal #ddd outside tokens (border-bottom on .cps-session)",
+      "fix": "Lift the value into the token block"
+    },
+    {
+      "gate": "48",
+      "grade": "FAIL",
+      "tier": "floor",
+      "file": "frontend\\src\\styles\\concept-photographer-selection.css",
+      "line": 88,
+      "evidence": "colour literal #ddd outside tokens (border-left on .cps-session > div)",
+      "fix": "Lift the value into the token block"
+    },
+    {
+      "gate": "48",
+      "grade": "FAIL",
+      "tier": "floor",
+      "file": "frontend\\src\\styles\\concept-photographer-selection.css",
+      "line": 102,
+      "evidence": "colour literal #5b5b5b outside tokens (color on .cps-session svg)",
+      "fix": "Lift the value into the token block"
+    },
+    {
+      "gate": "48",
+      "grade": "FAIL",
+      "tier": "floor",
+      "file": "frontend\\src\\styles\\concept-photographer-selection.css",
+      "line": 110,
+      "evidence": "colour literal #5c5c5c outside tokens (color on .cps-session small)",
+      "fix": "Lift the value into the token block"
+    },
+    {
+      "gate": "48",
+      "grade": "FAIL",
+      "tier": "floor",
+      "file": "frontend\\src\\styles\\concept-photographer-selection.css",
+      "line": 126,
+      "evidence": "colour literal #ddd outside tokens (border on .cps-card)",
+      "fix": "Lift the value into the token block"
+    },
+    {
+      "gate": "48",
+      "grade": "FAIL",
+      "tier": "floor",
+      "file": "frontend\\src\\styles\\concept-photographer-selection.css",
+      "line": 157,
+      "evidence": "colour literal #e6254f outside tokens (color on .cps-selected)",
+      "fix": "Lift the value into the token block"
+    },
+    {
+      "gate": "48",
+      "grade": "FAIL",
+      "tier": "floor",
+      "file": "frontend\\src\\styles\\concept-photographer-selection.css",
+      "line": 158,
+      "evidence": "colour literal #ffe9ee outside tokens (background on .cps-selected)",
+      "fix": "Lift the value into the token block"
+    },
+    {
+      "gate": "48",
+      "grade": "FAIL",
+      "tier": "floor",
+      "file": "frontend\\src\\styles\\concept-photographer-selection.css",
+      "line": 180,
+      "evidence": "colour literal #5f5f5f outside tokens (color on .cps-specialty)",
+      "fix": "Lift the value into the token block"
+    },
+    {
+      "gate": "48",
+      "grade": "FAIL",
+      "tier": "floor",
+      "file": "frontend\\src\\styles\\concept-photographer-selection.css",
+      "line": 194,
+      "evidence": "colour literal #bbb outside tokens (border on .cps-profile-link)",
+      "fix": "Lift the value into the token block"
+    },
+    {
+      "gate": "48",
+      "grade": "FAIL",
+      "tier": "floor",
+      "file": "frontend\\src\\styles\\concept-photographer-selection.css",
+      "line": 201,
+      "evidence": "colour literal #f7f7f7 outside tokens (background on .cps-profile-link:hover)",
+      "fix": "Lift the value into the token block"
+    },
+    {
+      "gate": "48",
+      "grade": "FAIL",
+      "tier": "floor",
+      "file": "frontend\\src\\styles\\concept-photographer-selection.css",
+      "line": 202,
+      "evidence": "colour literal #222 outside tokens (border-color on .cps-profile-link:hover)",
+      "fix": "Lift the value into the token block"
+    },
+    {
+      "gate": "48",
+      "grade": "FAIL",
+      "tier": "floor",
+      "file": "frontend\\src\\styles\\concept-photographer-selection.css",
+      "line": 206,
+      "evidence": "colour literal #ddd outside tokens (border-top on .cps-decision)",
+      "fix": "Lift the value into the token block"
+    },
+    {
+      "gate": "48",
+      "grade": "FAIL",
+      "tier": "floor",
+      "file": "frontend\\src\\styles\\concept-photographer-selection.css",
+      "line": 224,
+      "evidence": "colour literal #666 outside tokens (color on .cps-decision > div > span)",
+      "fix": "Lift the value into the token block"
+    },
+    {
+      "gate": "48",
+      "grade": "FAIL",
+      "tier": "floor",
+      "file": "frontend\\src\\styles\\concept-photographer-selection.css",
+      "line": 412,
+      "evidence": "colour literal #fff outside tokens (background on .cps-decision)",
+      "fix": "Lift the value into the token block"
+    },
+    {
+      "gate": "48",
+      "grade": "FAIL",
+      "tier": "floor",
+      "file": "frontend\\src\\styles\\concept-photographer-selection.css",
+      "line": 432,
+      "evidence": "colour literal #ebebeb outside tokens (background on .cps .cps-next:disabled)",
+      "fix": "Lift the value into the token block"
+    },
+    {
+      "gate": "48",
+      "grade": "FAIL",
+      "tier": "floor",
+      "file": "frontend\\src\\styles\\concept-photographer-selection.css",
+      "line": 433,
+      "evidence": "colour literal #ebebeb outside tokens (border-color on .cps .cps-next:disabled)",
+      "fix": "Lift the value into the token block"
+    },
+    {
+      "gate": "48",
+      "grade": "FAIL",
+      "tier": "floor",
+      "file": "frontend\\src\\styles\\concept-photographer-selection.css",
+      "line": 434,
+      "evidence": "colour literal #777 outside tokens (color on .cps .cps-next:disabled)",
+      "fix": "Lift the value into the token block"
+    },
+    {
+      "gate": "48",
+      "grade": "FAIL",
+      "tier": "floor",
+      "file": "frontend\\src\\styles\\concept-photographer-selection.css",
+      "line": 449,
+      "evidence": "colour literal #f7f7f7 outside tokens (background on .cps-missing-portrait)",
+      "fix": "Lift the value into the token block"
+    },
+    {
+      "gate": "48",
+      "grade": "FAIL",
+      "tier": "floor",
+      "file": "frontend\\src\\styles\\concept-photographer-selection.css",
+      "line": 450,
+      "evidence": "colour literal #929292 outside tokens (color on .cps-missing-portrait)",
+      "fix": "Lift the value into the token block"
+    },
+    {
+      "gate": "48",
+      "grade": "FAIL",
+      "tier": "floor",
+      "file": "frontend\\src\\styles\\concept-photographer-selection.css",
+      "line": 469,
+      "evidence": "colour literal #bbb outside tokens (border on .cps-notice button)",
+      "fix": "Lift the value into the token block"
+    },
+    {
+      "gate": "48",
+      "grade": "FAIL",
+      "tier": "floor",
+      "file": "frontend\\src\\styles\\concept-preparation.css",
+      "line": 35,
+      "evidence": "colour literal #ddd outside tokens (border-top on .concept-preparation-fields s…)",
+      "fix": "Lift the value into the token block"
+    },
+    {
+      "gate": "48",
+      "grade": "FAIL",
+      "tier": "floor",
+      "file": "frontend\\src\\styles\\concept-preparation.css",
+      "line": 56,
+      "evidence": "colour literal #c4c4c4 outside tokens (border-color on .concept-preparation input:no…)",
+      "fix": "Lift the value into the token block"
+    },
+    {
+      "gate": "48",
+      "grade": "FAIL",
+      "tier": "floor",
+      "file": "frontend\\src\\styles\\concept-preparation.css",
+      "line": 78,
+      "evidence": "colour literal #444 outside tokens (color on .concept-preparation-fixed-pe…)",
+      "fix": "Lift the value into the token block"
+    },
+    {
+      "gate": "48",
+      "grade": "FAIL",
+      "tier": "floor",
+      "file": "frontend\\src\\styles\\concept-preparation.css",
+      "line": 81,
+      "evidence": "colour literal #222 outside tokens (color on .concept-preparation-fixed-pe…)",
+      "fix": "Lift the value into the token block"
+    },
+    {
+      "gate": "48",
+      "grade": "FAIL",
+      "tier": "floor",
+      "file": "frontend\\src\\styles\\concept-preparation.css",
+      "line": 90,
+      "evidence": "colour literal #eee outside tokens (border-top on .concept-preparation-person +…)",
+      "fix": "Lift the value into the token block"
+    },
+    {
+      "gate": "48",
+      "grade": "FAIL",
+      "tier": "floor",
+      "file": "frontend\\src\\styles\\concept-preparation.css",
+      "line": 115,
+      "evidence": "colour literal #666 outside tokens (color on .concept-preparation-hint)",
+      "fix": "Lift the value into the token block"
+    },
+    {
+      "gate": "48",
+      "grade": "FAIL",
+      "tier": "floor",
+      "file": "frontend\\src\\styles\\concept-preparation.css",
+      "line": 122,
+      "evidence": "colour literal #ddd outside tokens (border-left on .concept-preparation-summary)",
+      "fix": "Lift the value into the token block"
+    },
+    {
+      "gate": "48",
+      "grade": "FAIL",
+      "tier": "floor",
+      "file": "frontend\\src\\styles\\concept-preparation.css",
+      "line": 138,
+      "evidence": "colour literal #e5e5e5 outside tokens (border-top on .concept-preparation-summary …)",
+      "fix": "Lift the value into the token block"
+    },
+    {
+      "gate": "48",
+      "grade": "FAIL",
+      "tier": "floor",
+      "file": "frontend\\src\\styles\\concept-preparation.css",
+      "line": 167,
+      "evidence": "colour literal #ddd outside tokens (border-top on .concept-preparation-footer)",
+      "fix": "Lift the value into the token block"
+    },
+    {
+      "gate": "48",
+      "grade": "FAIL",
+      "tier": "floor",
+      "file": "frontend\\src\\styles\\concept-preparation.css",
+      "line": 179,
+      "evidence": "colour literal #ff385c outside tokens (background on .concept-preparation-footer b…)",
+      "fix": "Lift the value into the token block"
+    },
+    {
+      "gate": "48",
+      "grade": "FAIL",
+      "tier": "floor",
+      "file": "frontend\\src\\styles\\concept-preparation.css",
+      "line": 185,
+      "evidence": "colour literal #e62950 outside tokens (background on .concept-preparation-footer b…)",
+      "fix": "Lift the value into the token block"
+    },
+    {
+      "gate": "48",
+      "grade": "FAIL",
+      "tier": "floor",
+      "file": "frontend\\src\\styles\\concept-preparation.css",
+      "line": 190,
+      "evidence": "colour literal #666 outside tokens (color on .concept-preparation-footer p)",
+      "fix": "Lift the value into the token block"
+    },
+    {
+      "gate": "48",
+      "grade": "FAIL",
+      "tier": "floor",
+      "file": "frontend\\src\\styles\\concept-preparation.css",
+      "line": 215,
+      "evidence": "colour literal #ddd outside tokens (border-top on .concept-preparation-summary)",
+      "fix": "Lift the value into the token block"
+    },
+    {
+      "gate": "48",
+      "grade": "FAIL",
+      "tier": "floor",
+      "file": "frontend\\src\\styles\\customer-orders-workspace.css",
+      "line": 143,
+      "evidence": "colour literal #ffe8ee outside tokens (background on .customer-orders-state)",
+      "fix": "Lift the value into the token block"
+    },
+    {
+      "gate": "48",
+      "grade": "FAIL",
+      "tier": "floor",
+      "file": "frontend\\src\\styles\\customer-orders-workspace.css",
+      "line": 144,
+      "evidence": "colour literal #c91442 outside tokens (color on .customer-orders-state)",
+      "fix": "Lift the value into the token block"
+    },
+    {
+      "gate": "48",
+      "grade": "FAIL",
+      "tier": "floor",
+      "file": "frontend\\src\\styles\\customer-orders-workspace.css",
+      "line": 360,
+      "evidence": "colour literal rgb(0 0 0 / 10%) outside tokens (box-shadow on .customer-ui.customer-orders-…)",
+      "fix": "Lift the value into the token block"
+    },
+    {
+      "gate": "48",
+      "grade": "FAIL",
+      "tier": "floor",
+      "file": "frontend\\src\\styles\\deposit-checkout.css",
+      "line": 103,
+      "evidence": "colour literal #eff8f3 outside tokens (background on .deposit-checkout .payment-st…)",
+      "fix": "Lift the value into the token block"
+    },
+    {
+      "gate": "48",
+      "grade": "FAIL",
+      "tier": "floor",
+      "file": "frontend\\src\\styles\\deposit-checkout.css",
+      "line": 104,
+      "evidence": "colour literal #287b52 outside tokens (color on .deposit-checkout .payment-st…)",
+      "fix": "Lift the value into the token block"
+    },
+    {
+      "gate": "48",
+      "grade": "FAIL",
+      "tier": "floor",
+      "file": "frontend\\src\\styles\\deposit-checkout.css",
+      "line": 105,
+      "evidence": "colour literal #daebdf outside tokens (border-color on .deposit-checkout .payment-st…)",
+      "fix": "Lift the value into the token block"
+    },
+    {
+      "gate": "48",
+      "grade": "FAIL",
+      "tier": "floor",
+      "file": "frontend\\src\\styles\\deposit-checkout.css",
+      "line": 109,
+      "evidence": "colour literal #717171 outside tokens (color on .deposit-checkout .payment-st…)",
+      "fix": "Lift the value into the token block"
+    },
+    {
+      "gate": "48",
+      "grade": "FAIL",
+      "tier": "floor",
+      "file": "frontend\\src\\styles\\deposit-checkout.css",
+      "line": 208,
+      "evidence": "colour literal #80515a outside tokens (color on .deposit-checkout .deposit-pa…)",
+      "fix": "Lift the value into the token block"
+    },
+    {
+      "gate": "48",
+      "grade": "FAIL",
+      "tier": "floor",
+      "file": "frontend\\src\\styles\\deposit-checkout.css",
+      "line": 223,
+      "evidence": "colour literal #fff8e9 outside tokens (background on .deposit-checkout .deposit-pa…)",
+      "fix": "Lift the value into the token block"
+    },
+    {
+      "gate": "48",
+      "grade": "FAIL",
+      "tier": "floor",
+      "file": "frontend\\src\\styles\\deposit-checkout.css",
+      "line": 224,
+      "evidence": "colour literal #edd9ad outside tokens (border-color on .deposit-checkout .deposit-pa…)",
+      "fix": "Lift the value into the token block"
+    },
+    {
+      "gate": "48",
+      "grade": "FAIL",
+      "tier": "floor",
+      "file": "frontend\\src\\styles\\deposit-checkout.css",
+      "line": 227,
+      "evidence": "colour literal #85500d outside tokens (color on .deposit-checkout .deposit-pa…)",
+      "fix": "Lift the value into the token block"
+    },
+    {
+      "gate": "48",
+      "grade": "FAIL",
+      "tier": "floor",
+      "file": "frontend\\src\\styles\\deposit-checkout.css",
+      "line": 427,
+      "evidence": "colour literal #a0a0a0 outside tokens (color on .deposit-checkout .transfer-r…)",
+      "fix": "Lift the value into the token block"
+    },
+    {
+      "gate": "48",
+      "grade": "FAIL",
+      "tier": "floor",
+      "file": "frontend\\src\\styles\\deposit-checkout.css",
+      "line": 433,
+      "evidence": "colour literal #fff9ed outside tokens (background on .deposit-checkout .partial-no…)",
+      "fix": "Lift the value into the token block"
+    },
+    {
+      "gate": "48",
+      "grade": "FAIL",
+      "tier": "floor",
+      "file": "frontend\\src\\styles\\deposit-checkout.css",
+      "line": 434,
+      "evidence": "colour literal #805e24 outside tokens (color on .deposit-checkout .partial-no…)",
+      "fix": "Lift the value into the token block"
+    },
+    {
+      "gate": "48",
+      "grade": "FAIL",
+      "tier": "floor",
+      "file": "frontend\\src\\styles\\deposit-checkout.css",
+      "line": 435,
+      "evidence": "colour literal #f1e5cc outside tokens (border on .deposit-checkout .partial-no…)",
+      "fix": "Lift the value into the token block"
+    },
+    {
+      "gate": "48",
+      "grade": "FAIL",
+      "tier": "floor",
+      "file": "frontend\\src\\styles\\deposit-checkout.css",
+      "line": 483,
+      "evidence": "colour literal #ececec outside tokens (border-bottom on .deposit-checkout .order-facts)",
+      "fix": "Lift the value into the token block"
+    },
+    {
+      "gate": "48",
+      "grade": "FAIL",
+      "tier": "floor",
+      "file": "frontend\\src\\styles\\deposit-checkout.css",
+      "line": 497,
+      "evidence": "colour literal #484848 outside tokens (color on .deposit-checkout .order-fact…)",
+      "fix": "Lift the value into the token block"
+    },
+    {
+      "gate": "48",
+      "grade": "FAIL",
+      "tier": "floor",
+      "file": "frontend\\src\\styles\\deposit-checkout.css",
+      "line": 511,
+      "evidence": "colour literal #707070 outside tokens (color on .deposit-checkout .summary-pr…)",
+      "fix": "Lift the value into the token block"
+    },
+    {
+      "gate": "48",
+      "grade": "FAIL",
+      "tier": "floor",
+      "file": "frontend\\src\\styles\\deposit-checkout.css",
+      "line": 521,
+      "evidence": "colour literal #e5e5e5 outside tokens (border-top on .deposit-checkout .summary-pr…)",
+      "fix": "Lift the value into the token block"
+    },
+    {
+      "gate": "48",
+      "grade": "FAIL",
+      "tier": "floor",
+      "file": "frontend\\src\\styles\\deposit-checkout.css",
+      "line": 522,
+      "evidence": "colour literal #e5e5e5 outside tokens (border-bottom on .deposit-checkout .summary-pr…)",
+      "fix": "Lift the value into the token block"
+    },
+    {
+      "gate": "48",
+      "grade": "FAIL",
+      "tier": "floor",
+      "file": "frontend\\src\\styles\\deposit-checkout.css",
+      "line": 585,
+      "evidence": "colour literal #717171 outside tokens (color on .deposit-checkout .deposit-he…)",
+      "fix": "Lift the value into the token block"
+    },
+    {
+      "gate": "48",
+      "grade": "FAIL",
+      "tier": "floor",
+      "file": "frontend\\src\\styles\\deposit-checkout.css",
+      "line": 630,
+      "evidence": "colour literal #dedede outside tokens (background on .deposit-checkout .deposit-fo…)",
+      "fix": "Lift the value into the token block"
+    },
+    {
+      "gate": "48",
+      "grade": "FAIL",
+      "tier": "floor",
+      "file": "frontend\\src\\styles\\deposit-checkout.css",
+      "line": 635,
+      "evidence": "colour literal #b0b0b0 outside tokens (color on .deposit-checkout .deposit-fo…)",
+      "fix": "Lift the value into the token block"
+    },
+    {
+      "gate": "48",
+      "grade": "FAIL",
+      "tier": "floor",
+      "file": "frontend\\src\\styles\\deposit-checkout.css",
+      "line": 652,
+      "evidence": "colour literal #f4f4f4 outside tokens (background on .deposit-checkout .terminal-i…)",
+      "fix": "Lift the value into the token block"
+    },
+    {
+      "gate": "48",
+      "grade": "FAIL",
+      "tier": "floor",
+      "file": "frontend\\src\\styles\\deposit-checkout.css",
+      "line": 658,
+      "evidence": "colour literal #eff8f2 outside tokens (background on .deposit-checkout .terminal-c…)",
+      "fix": "Lift the value into the token block"
+    },
+    {
+      "gate": "48",
+      "grade": "FAIL",
+      "tier": "floor",
+      "file": "frontend\\src\\styles\\deposit-checkout.css",
+      "line": 659,
+      "evidence": "colour literal #3b8b5d outside tokens (color on .deposit-checkout .terminal-c…)",
+      "fix": "Lift the value into the token block"
+    },
+    {
+      "gate": "48",
+      "grade": "FAIL",
+      "tier": "floor",
+      "file": "frontend\\src\\styles\\deposit-checkout.css",
+      "line": 687,
+      "evidence": "colour literal #f8faf8 outside tokens (background on .deposit-checkout .received-a…)",
+      "fix": "Lift the value into the token block"
+    },
+    {
+      "gate": "48",
+      "grade": "FAIL",
+      "tier": "floor",
+      "file": "frontend\\src\\styles\\deposit-checkout.css",
+      "line": 699,
+      "evidence": "colour literal #347851 outside tokens (color on .deposit-checkout .received-a…)",
+      "fix": "Lift the value into the token block"
+    },
+    {
+      "gate": "40",
+      "grade": "WARN",
+      "tier": "floor",
+      "file": "frontend\\src\\styles\\concept-photographer-selection.css",
+      "line": 157,
+      "evidence": "3.83:1 < 4.5:1 on .cps-selected",
+      "fix": "Raise the contrast to threshold"
+    },
+    {
+      "gate": "40",
+      "grade": "WARN",
+      "tier": "floor",
+      "file": "frontend\\src\\styles\\concept-photographer-selection.css",
+      "line": 434,
+      "evidence": "3.76:1 < 4.5:1 on .cps .cps-next:disabled",
+      "fix": "Raise the contrast to threshold"
+    },
+    {
+      "gate": "40",
+      "grade": "WARN",
+      "tier": "floor",
+      "file": "frontend\\src\\styles\\concept-photographer-selection.css",
+      "line": 450,
+      "evidence": "2.90:1 < 4.5:1 on .cps-missing-portrait",
+      "fix": "Raise the contrast to threshold"
+    },
+    {
+      "gate": "40",
+      "grade": "WARN",
+      "tier": "floor",
+      "file": "frontend\\src\\styles\\concept-preparation.css",
+      "line": 180,
+      "evidence": "3.52:1 < 4.5:1 on .concept-preparation-footer button",
+      "fix": "Raise the contrast to threshold"
+    },
+    {
+      "gate": "40",
+      "grade": "WARN",
+      "tier": "floor",
+      "file": "frontend\\src\\styles\\deposit-checkout.css",
+      "line": 659,
+      "evidence": "3.85:1 < 4.5:1 on .deposit-checkout .terminal-content.is-success .terminal-icon",
+      "fix": "Raise the contrast to threshold"
+    },
+    {
+      "gate": "F3",
+      "grade": "WARN",
+      "tier": "finish",
+      "file": "frontend\\src\\styles\\deposit-checkout.css",
+      "line": 36,
+      "evidence": "no text-wrap: balance on any display head (24 head rule(s), e.g. .deposit-checkout h1, .deposit-…)",
+      "fix": "Add text-wrap: balance to h1/h2-level heads"
+    },
+    {
+      "gate": "F6",
+      "grade": "WARN",
+      "tier": "finish",
+      "file": "frontend\\src\\styles\\deposit-checkout.css",
+      "line": 537,
+      "evidence": "numeric selector .deposit-checkout .summary-price .d… at display size without tabular figures",
+      "fix": "Add font-variant-numeric: tabular-nums"
+    },
+    {
+      "gate": "F24",
+      "grade": "WARN",
+      "tier": "finish",
+      "file": "frontend\\src\\styles\\customer-orders-workspace.css",
+      "line": 360,
+      "evidence": "a hairline border under a wide soft shadow on .customer-ui.customer-orders-notifications",
+      "fix": "Commit to one: a defined edge, or elevation by shadow"
+    },
+    {
+      "gate": "24b",
+      "grade": "NOTE",
+      "tier": "reflex",
+      "file": "frontend\\src\\styles\\concept-photographer-selection.css",
+      "line": 54,
+      "evidence": "gap: 14px (off the 4px scale) on .cps .cps-back",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "NOTE",
+      "tier": "reflex",
+      "file": "frontend\\src\\styles\\concept-photographer-selection.css",
+      "line": 68,
+      "evidence": "margin: 14px 0 0 (off the 4px scale) on .cps-intro",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "NOTE",
+      "tier": "reflex",
+      "file": "frontend\\src\\styles\\concept-photographer-selection.css",
+      "line": 77,
+      "evidence": "margin-top: 30px (off the 4px scale) on .cps-session",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "NOTE",
+      "tier": "reflex",
+      "file": "frontend\\src\\styles\\concept-photographer-selection.css",
+      "line": 78,
+      "evidence": "padding-block: 0 26px (off the 4px scale) on .cps-session",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "NOTE",
+      "tier": "reflex",
+      "file": "frontend\\src\\styles\\concept-photographer-selection.css",
+      "line": 87,
+      "evidence": "padding-inline: 30px (off the 4px scale) on .cps-session > div",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "NOTE",
+      "tier": "reflex",
+      "file": "frontend\\src\\styles\\concept-photographer-selection.css",
+      "line": 116,
+      "evidence": "gap: 22px (off the 4px scale) on .cps-grid",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "NOTE",
+      "tier": "reflex",
+      "file": "frontend\\src\\styles\\concept-photographer-selection.css",
+      "line": 125,
+      "evidence": "padding: 22px (off the 4px scale) on .cps-card",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "NOTE",
+      "tier": "reflex",
+      "file": "frontend\\src\\styles\\concept-photographer-selection.css",
+      "line": 147,
+      "evidence": "padding-top: 38px (off the 4px scale) on .cps-identity",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "NOTE",
+      "tier": "reflex",
+      "file": "frontend\\src\\styles\\concept-photographer-selection.css",
+      "line": 156,
+      "evidence": "gap: 6px (off the 4px scale) on .cps-selected",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "NOTE",
+      "tier": "reflex",
+      "file": "frontend\\src\\styles\\concept-photographer-selection.css",
+      "line": 159,
+      "evidence": "padding: 9px 12px (off the 4px scale) on .cps-selected",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "NOTE",
+      "tier": "reflex",
+      "file": "frontend\\src\\styles\\concept-photographer-selection.css",
+      "line": 179,
+      "evidence": "gap: 10px (off the 4px scale) on .cps-specialty",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "NOTE",
+      "tier": "reflex",
+      "file": "frontend\\src\\styles\\concept-photographer-selection.css",
+      "line": 196,
+      "evidence": "padding: 10px 16px (off the 4px scale) on .cps-profile-link",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "NOTE",
+      "tier": "reflex",
+      "file": "frontend\\src\\styles\\concept-photographer-selection.css",
+      "line": 205,
+      "evidence": "margin-top: 38px (off the 4px scale) on .cps-decision",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "NOTE",
+      "tier": "reflex",
+      "file": "frontend\\src\\styles\\concept-photographer-selection.css",
+      "line": 247,
+      "evidence": "gap: 18px (off the 4px scale) on .cps-card",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "NOTE",
+      "tier": "reflex",
+      "file": "frontend\\src\\styles\\concept-photographer-selection.css",
+      "line": 248,
+      "evidence": "padding: 18px (off the 4px scale) on .cps-card",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "NOTE",
+      "tier": "reflex",
+      "file": "frontend\\src\\styles\\concept-photographer-selection.css",
+      "line": 301,
+      "evidence": "gap: 10px (off the 4px scale) on .cps-decision > div",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "NOTE",
+      "tier": "reflex",
+      "file": "frontend\\src\\styles\\concept-photographer-selection.css",
+      "line": 309,
+      "evidence": "margin-bottom: 22px (off the 4px scale) on .cps-topline",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "NOTE",
+      "tier": "reflex",
+      "file": "frontend\\src\\styles\\concept-photographer-selection.css",
+      "line": 354,
+      "evidence": "padding: 14px (off the 4px scale) on .cps-card",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "NOTE",
+      "tier": "reflex",
+      "file": "frontend\\src\\styles\\concept-photographer-selection.css",
+      "line": 365,
+      "evidence": "padding-top: 34px (off the 4px scale) on .cps-identity",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "NOTE",
+      "tier": "reflex",
+      "file": "frontend\\src\\styles\\concept-photographer-selection.css",
+      "line": 380,
+      "evidence": "gap: 6px (off the 4px scale) on .cps-specialty",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "NOTE",
+      "tier": "reflex",
+      "file": "frontend\\src\\styles\\concept-photographer-selection.css",
+      "line": 387,
+      "evidence": "padding: 9px 10px (off the 4px scale) on .cps-profile-link",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "NOTE",
+      "tier": "reflex",
+      "file": "frontend\\src\\styles\\concept-photographer-selection.css",
+      "line": 389,
+      "evidence": "margin-top: 18px (off the 4px scale) on .cps-profile-link",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "NOTE",
+      "tier": "reflex",
+      "file": "frontend\\src\\styles\\concept-photographer-selection.css",
+      "line": 399,
+      "evidence": "padding: 6px 8px (off the 4px scale) on .cps-selected",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "NOTE",
+      "tier": "reflex",
+      "file": "frontend\\src\\styles\\concept-photographer-selection.css",
+      "line": 427,
+      "evidence": "gap: 10px (off the 4px scale) on .cps .cps-next",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "NOTE",
+      "tier": "reflex",
+      "file": "frontend\\src\\styles\\concept-photographer-selection.css",
+      "line": 471,
+      "evidence": "padding: 10px 16px (off the 4px scale) on .cps-notice button",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "NOTE",
+      "tier": "reflex",
+      "file": "frontend\\src\\styles\\concept-preparation.css",
+      "line": 5,
+      "evidence": "padding-top: 14px (off the 4px scale) on .concept-preparation-page",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "NOTE",
+      "tier": "reflex",
+      "file": "frontend\\src\\styles\\concept-preparation.css",
+      "line": 14,
+      "evidence": "margin: 14px 0 4px (off the 4px scale) on .concept-preparation-page > header h1",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "NOTE",
+      "tier": "reflex",
+      "file": "frontend\\src\\styles\\concept-preparation.css",
+      "line": 23,
+      "evidence": "margin-top: 30px (off the 4px scale) on .concept-preparation",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "NOTE",
+      "tier": "reflex",
+      "file": "frontend\\src\\styles\\concept-preparation.css",
+      "line": 28,
+      "evidence": "gap: 34px (off the 4px scale) on .concept-preparation-layout",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "NOTE",
+      "tier": "reflex",
+      "file": "frontend\\src\\styles\\concept-preparation.css",
+      "line": 48,
+      "evidence": "gap: 6px (off the 4px scale) on .concept-preparation label",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "NOTE",
+      "tier": "reflex",
+      "file": "frontend\\src\\styles\\concept-preparation.css",
+      "line": 62,
+      "evidence": "gap: 22px (off the 4px scale) on .concept-preparation-contact",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "NOTE",
+      "tier": "reflex",
+      "file": "frontend\\src\\styles\\concept-preparation.css",
+      "line": 95,
+      "evidence": "margin-bottom: 10px (off the 4px scale) on .concept-preparation-person legend",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "NOTE",
+      "tier": "reflex",
+      "file": "frontend\\src\\styles\\concept-preparation.css",
+      "line": 102,
+      "evidence": "gap: 18px (off the 4px scale) on .concept-preparation-measurements",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "NOTE",
+      "tier": "reflex",
+      "file": "frontend\\src\\styles\\concept-preparation.css",
+      "line": 123,
+      "evidence": "padding-left: 34px (off the 4px scale) on .concept-preparation-summary",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "NOTE",
+      "tier": "reflex",
+      "file": "frontend\\src\\styles\\concept-preparation.css",
+      "line": 126,
+      "evidence": "margin-top: 22px (off the 4px scale) on .concept-preparation-summary > .customer-image",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "NOTE",
+      "tier": "reflex",
+      "file": "frontend\\src\\styles\\concept-preparation.css",
+      "line": 133,
+      "evidence": "margin: 14px 0 4px (off the 4px scale) on .concept-preparation-summary h3",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "NOTE",
+      "tier": "reflex",
+      "file": "frontend\\src\\styles\\concept-preparation.css",
+      "line": 140,
+      "evidence": "margin-top: 18px (off the 4px scale) on .concept-preparation-summary dl",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "NOTE",
+      "tier": "reflex",
+      "file": "frontend\\src\\styles\\concept-preparation.css",
+      "line": 146,
+      "evidence": "margin: 0 0 14px (off the 4px scale) on .concept-preparation-summary dl > div",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "NOTE",
+      "tier": "reflex",
+      "file": "frontend\\src\\styles\\concept-preparation.css",
+      "line": 169,
+      "evidence": "margin-top: 18px (off the 4px scale) on .concept-preparation-footer",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "NOTE",
+      "tier": "reflex",
+      "file": "frontend\\src\\styles\\concept-preparation.css",
+      "line": 175,
+      "evidence": "gap: 18px (off the 4px scale) on .concept-preparation-footer button",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "NOTE",
+      "tier": "reflex",
+      "file": "frontend\\src\\styles\\concept-preparation.css",
+      "line": 222,
+      "evidence": "margin: 0 22px 18px 0 (off the 4px scale) on .concept-preparation-summary > .customer-image",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "NOTE",
+      "tier": "reflex",
+      "file": "frontend\\src\\styles\\customer-orders-workspace.css",
+      "line": 141,
+      "evidence": "padding: 6px 14px (off the 4px scale) on .customer-orders-state",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "NOTE",
+      "tier": "reflex",
+      "file": "frontend\\src\\styles\\customer-orders-workspace.css",
+      "line": 169,
+      "evidence": "gap: 10px (off the 4px scale) on .customer-orders-preview > header",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "NOTE",
+      "tier": "reflex",
+      "file": "frontend\\src\\styles\\customer-orders-workspace.css",
+      "line": 338,
+      "evidence": "padding: 1px 5px (off the 4px scale) on .customer-orders-notifications__trigger > span",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "NOTE",
+      "tier": "reflex",
+      "file": "frontend\\src\\styles\\customer-orders-workspace.css",
+      "line": 381,
+      "evidence": "padding: 14px 12px (off the 4px scale) on .customer-orders-notifications li a",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "NOTE",
+      "tier": "reflex",
+      "file": "frontend\\src\\styles\\customer-orders-workspace.css",
+      "line": 390,
+      "evidence": "margin-top: 6px (off the 4px scale) on .customer-orders-notifications time",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "NOTE",
+      "tier": "reflex",
+      "file": "frontend\\src\\styles\\customer-orders-workspace.css",
+      "line": 454,
+      "evidence": "padding: 18px 16px (off the 4px scale) on .customer-orders-list__items button",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "NOTE",
+      "tier": "reflex",
+      "file": "frontend\\src\\styles\\deposit-checkout.css",
+      "line": 79,
+      "evidence": "margin-top: 9px (off the 4px scale) on .deposit-checkout .deposit-page-heading p",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "NOTE",
+      "tier": "reflex",
+      "file": "frontend\\src\\styles\\deposit-checkout.css",
+      "line": 86,
+      "evidence": "gap: 7px (off the 4px scale) on .deposit-checkout .payment-state-pill",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "NOTE",
+      "tier": "reflex",
+      "file": "frontend\\src\\styles\\deposit-checkout.css",
+      "line": 118,
+      "evidence": "padding: 17px 0 (off the 4px scale) on .deposit-checkout .deposit-steps",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "NOTE",
+      "tier": "reflex",
+      "file": "frontend\\src\\styles\\deposit-checkout.css",
+      "line": 125,
+      "evidence": "gap: 9px (off the 4px scale) on .deposit-checkout .deposit-steps li",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "NOTE",
+      "tier": "reflex",
+      "file": "frontend\\src\\styles\\deposit-checkout.css",
+      "line": 164,
+      "evidence": "gap: 15px (off the 4px scale) on .deposit-checkout .deposit-payment-column",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "NOTE",
+      "tier": "reflex",
+      "file": "frontend\\src\\styles\\deposit-checkout.css",
+      "line": 173,
+      "evidence": "padding: 26px (off the 4px scale) on .deposit-checkout .deposit-payment-card",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "NOTE",
+      "tier": "reflex",
+      "file": "frontend\\src\\styles\\deposit-checkout.css",
+      "line": 203,
+      "evidence": "padding: 11px 14px (off the 4px scale) on .deposit-checkout .deposit-payment-card .payment-countdown",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "NOTE",
+      "tier": "reflex",
+      "file": "frontend\\src\\styles\\deposit-checkout.css",
+      "line": 204,
+      "evidence": "margin: 23px 0 24px (off the 4px scale) on .deposit-checkout .deposit-payment-card .payment-countdown",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "NOTE",
+      "tier": "reflex",
+      "file": "frontend\\src\\styles\\deposit-checkout.css",
+      "line": 205,
+      "evidence": "gap: 10px (off the 4px scale) on .deposit-checkout .deposit-payment-card .payment-countdown",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "NOTE",
+      "tier": "reflex",
+      "file": "frontend\\src\\styles\\deposit-checkout.css",
+      "line": 233,
+      "evidence": "gap: 25px (off the 4px scale) on .deposit-checkout .payment-method-body",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "NOTE",
+      "tier": "reflex",
+      "file": "frontend\\src\\styles\\deposit-checkout.css",
+      "line": 237,
+      "evidence": "gap: 13px (off the 4px scale) on .deposit-checkout .qr-column",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "NOTE",
+      "tier": "reflex",
+      "file": "frontend\\src\\styles\\deposit-checkout.css",
+      "line": 241,
+      "evidence": "padding: 9px (off the 4px scale) on .deposit-checkout .qr-image-frame",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "NOTE",
+      "tier": "reflex",
+      "file": "frontend\\src\\styles\\deposit-checkout.css",
+      "line": 258,
+      "evidence": "gap: 5px (off the 4px scale) on .deposit-checkout .qr-caption",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "NOTE",
+      "tier": "reflex",
+      "file": "frontend\\src\\styles\\deposit-checkout.css",
+      "line": 262,
+      "evidence": "margin: 3px 0 6px (off the 4px scale) on .deposit-checkout .qr-caption",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "NOTE",
+      "tier": "reflex",
+      "file": "frontend\\src\\styles\\deposit-checkout.css",
+      "line": 270,
+      "evidence": "padding: 11px 17px (off the 4px scale) on .deposit-checkout .deposit-button",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "NOTE",
+      "tier": "reflex",
+      "file": "frontend\\src\\styles\\deposit-checkout.css",
+      "line": 303,
+      "evidence": "padding-bottom: 17px (off the 4px scale) on .deposit-checkout .transfer-amount",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "NOTE",
+      "tier": "reflex",
+      "file": "frontend\\src\\styles\\deposit-checkout.css",
+      "line": 326,
+      "evidence": "margin-top: 3px (off the 4px scale) on .deposit-checkout .transfer-amount > small",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "NOTE",
+      "tier": "reflex",
+      "file": "frontend\\src\\styles\\deposit-checkout.css",
+      "line": 330,
+      "evidence": "gap: 14px (off the 4px scale) on .deposit-checkout .transfer-details",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "NOTE",
+      "tier": "reflex",
+      "file": "frontend\\src\\styles\\deposit-checkout.css",
+      "line": 342,
+      "evidence": "gap: 7px (off the 4px scale) on .deposit-checkout .transfer-details dd",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "NOTE",
+      "tier": "reflex",
+      "file": "frontend\\src\\styles\\deposit-checkout.css",
+      "line": 356,
+      "evidence": "gap: 3px (off the 4px scale) on .deposit-checkout .transfer-details .copy-value",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "NOTE",
+      "tier": "reflex",
+      "file": "frontend\\src\\styles\\deposit-checkout.css",
+      "line": 368,
+      "evidence": "margin: -6px -8px -4px 0 (off the 4px scale) on .deposit-checkout .copy-value > button",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "NOTE",
+      "tier": "reflex",
+      "file": "frontend\\src\\styles\\deposit-checkout.css",
+      "line": 384,
+      "evidence": "gap: 11px (off the 4px scale) on .deposit-checkout .automatic-status",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "NOTE",
+      "tier": "reflex",
+      "file": "frontend\\src\\styles\\deposit-checkout.css",
+      "line": 386,
+      "evidence": "margin-top: 23px (off the 4px scale) on .deposit-checkout .automatic-status",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "NOTE",
+      "tier": "reflex",
+      "file": "frontend\\src\\styles\\deposit-checkout.css",
+      "line": 403,
+      "evidence": "margin-top: 3px (off the 4px scale) on .deposit-checkout .automatic-status p",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "NOTE",
+      "tier": "reflex",
+      "file": "frontend\\src\\styles\\deposit-checkout.css",
+      "line": 407,
+      "evidence": "padding: 4px 7px (off the 4px scale) on .deposit-checkout .automatic-badge",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "NOTE",
+      "tier": "reflex",
+      "file": "frontend\\src\\styles\\deposit-checkout.css",
+      "line": 421,
+      "evidence": "margin-top: 17px (off the 4px scale) on .deposit-checkout .transfer-reminder",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "NOTE",
+      "tier": "reflex",
+      "file": "frontend\\src\\styles\\deposit-checkout.css",
+      "line": 437,
+      "evidence": "padding: 11px 12px (off the 4px scale) on .deposit-checkout .partial-notice",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "NOTE",
+      "tier": "reflex",
+      "file": "frontend\\src\\styles\\deposit-checkout.css",
+      "line": 445,
+      "evidence": "padding: 25px 24px (off the 4px scale) on .deposit-checkout .deposit-summary",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "NOTE",
+      "tier": "reflex",
+      "file": "frontend\\src\\styles\\deposit-checkout.css",
+      "line": 452,
+      "evidence": "margin-bottom: 15px (off the 4px scale) on .deposit-checkout .summary-header",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "NOTE",
+      "tier": "reflex",
+      "file": "frontend\\src\\styles\\deposit-checkout.css",
+      "line": 457,
+      "evidence": "gap: 6px (off the 4px scale) on .deposit-checkout .service-label",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "NOTE",
+      "tier": "reflex",
+      "file": "frontend\\src\\styles\\deposit-checkout.css",
+      "line": 473,
+      "evidence": "margin-bottom: 5px (off the 4px scale) on .deposit-checkout .deposit-summary h2",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "NOTE",
+      "tier": "reflex",
+      "file": "frontend\\src\\styles\\deposit-checkout.css",
+      "line": 481,
+      "evidence": "gap: 10px (off the 4px scale) on .deposit-checkout .order-facts",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "NOTE",
+      "tier": "reflex",
+      "file": "frontend\\src\\styles\\deposit-checkout.css",
+      "line": 482,
+      "evidence": "padding: 22px 0 (off the 4px scale) on .deposit-checkout .order-facts",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "NOTE",
+      "tier": "reflex",
+      "file": "frontend\\src\\styles\\deposit-checkout.css",
+      "line": 501,
+      "evidence": "padding-top: 21px (off the 4px scale) on .deposit-checkout .summary-price",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "NOTE",
+      "tier": "reflex",
+      "file": "frontend\\src\\styles\\deposit-checkout.css",
+      "line": 506,
+      "evidence": "gap: 10px (off the 4px scale) on .deposit-checkout .summary-price > div",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "NOTE",
+      "tier": "reflex",
+      "file": "frontend\\src\\styles\\deposit-checkout.css",
+      "line": 519,
+      "evidence": "padding: 19px 0 (off the 4px scale) on .deposit-checkout .summary-price .deposit-price-row",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "NOTE",
+      "tier": "reflex",
+      "file": "frontend\\src\\styles\\deposit-checkout.css",
+      "line": 520,
+      "evidence": "margin: 17px 0 16px (off the 4px scale) on .deposit-checkout .summary-price .deposit-price-row",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "NOTE",
+      "tier": "reflex",
+      "file": "frontend\\src\\styles\\deposit-checkout.css",
+      "line": 549,
+      "evidence": "margin: 6px 0 0 (off the 4px scale) on .deposit-checkout .remaining-note",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "NOTE",
+      "tier": "reflex",
+      "file": "frontend\\src\\styles\\deposit-checkout.css",
+      "line": 555,
+      "evidence": "gap: 9px (off the 4px scale) on .deposit-checkout .summary-confirm",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "NOTE",
+      "tier": "reflex",
+      "file": "frontend\\src\\styles\\deposit-checkout.css",
+      "line": 560,
+      "evidence": "margin-top: 23px (off the 4px scale) on .deposit-checkout .summary-confirm",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "NOTE",
+      "tier": "reflex",
+      "file": "frontend\\src\\styles\\deposit-checkout.css",
+      "line": 581,
+      "evidence": "gap: 10px (off the 4px scale) on .deposit-checkout .deposit-help summary",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "NOTE",
+      "tier": "reflex",
+      "file": "frontend\\src\\styles\\deposit-checkout.css",
+      "line": 582,
+      "evidence": "padding: 14px 17px (off the 4px scale) on .deposit-checkout .deposit-help summary",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "NOTE",
+      "tier": "reflex",
+      "file": "frontend\\src\\styles\\deposit-checkout.css",
+      "line": 600,
+      "evidence": "padding: 14px 17px (off the 4px scale) on .deposit-checkout .deposit-help > div",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "NOTE",
+      "tier": "reflex",
+      "file": "frontend\\src\\styles\\deposit-checkout.css",
+      "line": 615,
+      "evidence": "padding: 30px 0 20px (off the 4px scale) on .deposit-checkout .deposit-footer",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "NOTE",
+      "tier": "reflex",
+      "file": "frontend\\src\\styles\\deposit-checkout.css",
+      "line": 620,
+      "evidence": "gap: 9px (off the 4px scale) on .deposit-checkout .deposit-footer",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "NOTE",
+      "tier": "reflex",
+      "file": "frontend\\src\\styles\\deposit-checkout.css",
+      "line": 625,
+      "evidence": "gap: 5px (off the 4px scale) on .deposit-checkout .deposit-footer > span",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "NOTE",
+      "tier": "reflex",
+      "file": "frontend\\src\\styles\\deposit-checkout.css",
+      "line": 636,
+      "evidence": "margin-top: 6px (off the 4px scale) on .deposit-checkout .deposit-footer > p",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "NOTE",
+      "tier": "reflex",
+      "file": "frontend\\src\\styles\\deposit-checkout.css",
+      "line": 645,
+      "evidence": "padding: 20px 25px (off the 4px scale) on .deposit-checkout .terminal-content",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "NOTE",
+      "tier": "reflex",
+      "file": "frontend\\src\\styles\\deposit-checkout.css",
+      "line": 655,
+      "evidence": "margin-bottom: 23px (off the 4px scale) on .deposit-checkout .terminal-icon",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "NOTE",
+      "tier": "reflex",
+      "file": "frontend\\src\\styles\\deposit-checkout.css",
+      "line": 672,
+      "evidence": "margin: 10px 0 12px (off the 4px scale) on .deposit-checkout .terminal-content h2",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "NOTE",
+      "tier": "reflex",
+      "file": "frontend\\src\\styles\\deposit-checkout.css",
+      "line": 681,
+      "evidence": "margin-top: 25px (off the 4px scale) on .deposit-checkout .terminal-content .deposit-button",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "NOTE",
+      "tier": "reflex",
+      "file": "frontend\\src\\styles\\deposit-checkout.css",
+      "line": 685,
+      "evidence": "margin-top: 23px (off the 4px scale) on .deposit-checkout .received-amount",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "NOTE",
+      "tier": "reflex",
+      "file": "frontend\\src\\styles\\deposit-checkout.css",
+      "line": 686,
+      "evidence": "padding: 13px 30px (off the 4px scale) on .deposit-checkout .received-amount",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "NOTE",
+      "tier": "reflex",
+      "file": "frontend\\src\\styles\\deposit-checkout.css",
+      "line": 690,
+      "evidence": "gap: 3px (off the 4px scale) on .deposit-checkout .received-amount",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "NOTE",
+      "tier": "reflex",
+      "file": "frontend\\src\\styles\\deposit-checkout.css",
+      "line": 705,
+      "evidence": "margin-top: 15px (off the 4px scale) on .deposit-checkout .terminal-footnote",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "NOTE",
+      "tier": "reflex",
+      "file": "frontend\\src\\styles\\deposit-checkout.css",
+      "line": 724,
+      "evidence": "padding: 23px (off the 4px scale) on .deposit-checkout .deposit-payment-card",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "NOTE",
+      "tier": "reflex",
+      "file": "frontend\\src\\styles\\deposit-checkout.css",
+      "line": 731,
+      "evidence": "padding: 23px 20px (off the 4px scale) on .deposit-checkout .deposit-summary",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "NOTE",
+      "tier": "reflex",
+      "file": "frontend\\src\\styles\\deposit-checkout.css",
+      "line": 743,
+      "evidence": "gap: 18px (off the 4px scale) on .deposit-checkout .deposit-layout",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "NOTE",
+      "tier": "reflex",
+      "file": "frontend\\src\\styles\\deposit-checkout.css",
+      "line": 754,
+      "evidence": "padding-top: 5px (off the 4px scale) on .deposit-checkout .bank-column",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "NOTE",
+      "tier": "reflex",
+      "file": "frontend\\src\\styles\\deposit-checkout.css",
+      "line": 761,
+      "evidence": "gap: 14px 22px (off the 4px scale) on .deposit-checkout .transfer-details",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "NOTE",
+      "tier": "reflex",
+      "file": "frontend\\src\\styles\\deposit-checkout.css",
+      "line": 775,
+      "evidence": "padding: 18px 20px 0 (off the 4px scale) on .deposit-checkout .deposit-main",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "NOTE",
+      "tier": "reflex",
+      "file": "frontend\\src\\styles\\deposit-checkout.css",
+      "line": 783,
+      "evidence": "gap: 14px (off the 4px scale) on .deposit-checkout .deposit-page-heading",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "NOTE",
+      "tier": "reflex",
+      "file": "frontend\\src\\styles\\deposit-checkout.css",
+      "line": 784,
+      "evidence": "margin: 15px 0 19px (off the 4px scale) on .deposit-checkout .deposit-page-heading",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "NOTE",
+      "tier": "reflex",
+      "file": "frontend\\src\\styles\\deposit-checkout.css",
+      "line": 793,
+      "evidence": "margin-top: 7px (off the 4px scale) on .deposit-checkout .deposit-page-heading p",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "NOTE",
+      "tier": "reflex",
+      "file": "frontend\\src\\styles\\deposit-checkout.css",
+      "line": 797,
+      "evidence": "padding: 6px 10px (off the 4px scale) on .deposit-checkout .payment-state-pill",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "NOTE",
+      "tier": "reflex",
+      "file": "frontend\\src\\styles\\deposit-checkout.css",
+      "line": 803,
+      "evidence": "padding: 14px 0 (off the 4px scale) on .deposit-checkout .deposit-steps",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "NOTE",
+      "tier": "reflex",
+      "file": "frontend\\src\\styles\\deposit-checkout.css",
+      "line": 806,
+      "evidence": "gap: 6px (off the 4px scale) on .deposit-checkout .deposit-steps li",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "NOTE",
+      "tier": "reflex",
+      "file": "frontend\\src\\styles\\deposit-checkout.css",
+      "line": 837,
+      "evidence": "padding: 10px 12px (off the 4px scale) on .deposit-checkout .deposit-payment-card .payment-countdown",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "NOTE",
+      "tier": "reflex",
+      "file": "frontend\\src\\styles\\deposit-checkout.css",
+      "line": 842,
+      "evidence": "gap: 6px (off the 4px scale) on .deposit-checkout .deposit-payment-card .payment-countdown__label",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "NOTE",
+      "tier": "reflex",
+      "file": "frontend\\src\\styles\\deposit-checkout.css",
+      "line": 848,
+      "evidence": "gap: 22px (off the 4px scale) on .deposit-checkout .payment-method-body",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "NOTE",
+      "tier": "reflex",
+      "file": "frontend\\src\\styles\\deposit-checkout.css",
+      "line": 887,
+      "evidence": "margin-right: -7px (off the 4px scale) on .deposit-checkout .copy-value > button",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "NOTE",
+      "tier": "reflex",
+      "file": "frontend\\src\\styles\\deposit-checkout.css",
+      "line": 890,
+      "evidence": "gap: 9px (off the 4px scale) on .deposit-checkout .automatic-status",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "NOTE",
+      "tier": "reflex",
+      "file": "frontend\\src\\styles\\deposit-checkout.css",
+      "line": 892,
+      "evidence": "padding-top: 18px (off the 4px scale) on .deposit-checkout .automatic-status",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "NOTE",
+      "tier": "reflex",
+      "file": "frontend\\src\\styles\\deposit-checkout.css",
+      "line": 905,
+      "evidence": "padding: 22px (off the 4px scale) on .deposit-checkout .deposit-summary",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "NOTE",
+      "tier": "reflex",
+      "file": "frontend\\src\\styles\\deposit-checkout.css",
+      "line": 931,
+      "evidence": "padding: 18px 4px (off the 4px scale) on .deposit-checkout .terminal-content",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "NOTE",
+      "tier": "reflex",
+      "file": "frontend\\src\\styles\\deposit-checkout.css",
+      "line": 988,
+      "evidence": "padding: 14px (off the 4px scale) on .deposit-checkout .deposit-notice",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "NOTE",
+      "tier": "reflex",
+      "file": "frontend\\src\\styles\\deposit-checkout.css",
+      "line": 989,
+      "evidence": "margin-bottom: 18px (off the 4px scale) on .deposit-checkout .deposit-notice",
+      "fix": "Use the 4px spacing scale"
+    }
+  ]
+}

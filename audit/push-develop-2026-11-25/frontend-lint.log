@@ -1,0 +1,9 @@
+
+C:\Users\Admin\studio-manage\frontend\src\pages\FinancePage.tsx
+  115:6  warning  React Hook useEffect has a missing dependency: 'buildListParams'. Either include it or remove the dependency array  react-hooks/exhaustive-deps
+
+C:\Users\Admin\studio-manage\frontend\src\pages\SchedulesPage.tsx
+  459:6  warning  React Hook useEffect has a missing dependency: 'buildFilterParams'. Either include it or remove the dependency array  react-hooks/exhaustive-deps
+
+✖ 2 problems (0 errors, 2 warnings)
+

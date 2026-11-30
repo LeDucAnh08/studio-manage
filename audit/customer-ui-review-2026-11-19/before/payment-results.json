@@ -1,0 +1,78 @@
+{
+  "fixture": true,
+  "errors": [],
+  "mutations": [],
+  "responsive": [
+    {
+      "width": 1440,
+      "overflow": false,
+      "copyTargets": [
+        {
+          "width": 32,
+          "height": 32
+        },
+        {
+          "width": 32,
+          "height": 32
+        }
+      ]
+    },
+    {
+      "width": 1024,
+      "overflow": false,
+      "copyTargets": [
+        {
+          "width": 32,
+          "height": 32
+        },
+        {
+          "width": 32,
+          "height": 32
+        }
+      ]
+    },
+    {
+      "width": 768,
+      "overflow": false,
+      "copyTargets": [
+        {
+          "width": 32,
+          "height": 32
+        },
+        {
+          "width": 32,
+          "height": 32
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "overflow": false,
+      "copyTargets": [
+        {
+          "width": 38,
+          "height": 38
+        },
+        {
+          "width": 38,
+          "height": 38
+        }
+      ]
+    },
+    {
+      "width": 320,
+      "overflow": false,
+      "copyTargets": [
+        {
+          "width": 38,
+          "height": 38
+        },
+        {
+          "width": 38,
+          "height": 38
+        }
+      ]
+    }
+  ],
+  "countdownAndExpiry": "passed: ticks, reload keeps deadline, expired QR hidden"
+}

@@ -1,0 +1,40 @@
+npm warn Unknown user config "msvs_version". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+npm warn Unknown user config "network-timeout". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+npm notice run npx
+npm notice run vitest run src/components/customer/DepositCheckout.test.tsx src/pages/RentalDepositCheckout.test.tsx src/pages/ConceptOrderPayment.test.tsx src/pages/CustomerOrders.test.tsx -t shared deposit checkout|direct rental deposit checkout|concept payment countdowns|polls a pending QR|removes polling --maxWorkers=1 --minWorkers=1 --reporter=dot
+
+ RUN  v2.1.9 C:/Users/Admin/studio-manage/frontend
+
+Browserslist: browsers data (caniuse-lite) is 7 months old. Please run:
+  npx update-browserslist-db@latest
+  Why you should do it regularly: https://github.com/browserslist/update-db#readme
+stderr | src/pages/CustomerOrders.test.tsx > Customer order presentation preserves workflow contracts > polls a pending QR every five seconds and stops when the deposit confirms the schedule
+⚠️ React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_starttransition.
+⚠️ React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_relativesplatpath.
+
+ ✓ src/pages/CustomerOrders.test.tsx (29 tests | 27 skipped) 620ms
+   ✓ Customer order presentation preserves workflow contracts > polls a pending QR every five seconds and stops when the deposit confirms the schedule 507ms
+stderr | src/pages/RentalDepositCheckout.test.tsx > direct rental deposit checkout > opens the QR and countdown directly, without approval or quote acceptance steps
+⚠️ React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_starttransition.
+⚠️ React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_relativesplatpath.
+
+ ✓ src/pages/RentalDepositCheckout.test.tsx (5 tests) 1218ms
+   ✓ direct rental deposit checkout > opens the QR and countdown directly, without approval or quote acceptance steps 505ms
+stderr | src/components/customer/DepositCheckout.test.tsx > shared deposit checkout > uses order payment data for rental without preview controls
+⚠️ React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_starttransition.
+⚠️ React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_relativesplatpath.
+
+ ✓ src/components/customer/DepositCheckout.test.tsx (10 tests) 1099ms
+   ✓ shared deposit checkout > uses order payment data for rental without preview controls 461ms
+stderr | src/pages/ConceptOrderPayment.test.tsx > concept payment countdowns > expires deposit QR locally without waiting for a server poll
+⚠️ React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_starttransition.
+⚠️ React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_relativesplatpath.
+
+ ✓ src/pages/ConceptOrderPayment.test.tsx (6 tests) 713ms
+   ✓ concept payment countdowns > expires deposit QR locally without waiting for a server poll 326ms
+
+ Test Files  4 passed (4)
+      Tests  23 passed | 27 skipped (50)
+   Start at  17:09:55
+   Duration  47.56s (transform 3.03s, setup 2.93s, collect 27.79s, tests 3.65s, environment 10.63s, prepare 779ms)
+

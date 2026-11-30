@@ -1,0 +1,10 @@
+{
+  "scope": "existing customer application polish",
+  "date": "2026-11-19",
+  "brand": "existing customer coral/white and local Inter Customer",
+  "preserves": ["approved concept booking steps", "photographer profile selection", "merged preparation", "order list/preview/progress", "DepositCheckout", "snapshot amounts", "payment expiry", "API validation and permissions", "Back context"],
+  "changes": ["payment readability and targets", "customer tabs", "filter hover cascade", "mobile field size", "order navigation active state"],
+  "material": "existing customer data and photography; isolated payment fixtures for verification only",
+  "filesDeleted": [],
+  "review": "independent finish review: ship, no open findings"
+}

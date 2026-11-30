@@ -1,0 +1,136 @@
+▶ background jobs recover durable work, preserve album permissions and stop cleanly
+  ✔ config rejects unsafe namespaces; scope separates databases and legacy remains default (5.8579ms)
+  ✔ email committed before enqueue is dispatched once; redis job payload contains only IDs (200.0145ms)
+  ✔ transient retry preserves provider key and original attempt window (304.8811ms)
+  ✔ terminal and uncertain deliveries never get automatically queued again (38.2705ms)
+  ✔ HTTP 202 is durable and does not perform Drive work in API; operation access is scoped (431.8806ms)
+  ✔ lost Redis job is recovered, and selection/notes survive replay (290.7536ms)
+  ✔ version conflict and revoked access do not change published snapshot (603.4072ms)
+  ✔ permission is checked again after loading Drive and before committing (236.7406ms)
+  ✔ Drive outages terminate within budget and retain previous snapshot (288.254ms)
+  ✔ concept synchronization uses the same durable operation and current assignment checks (84.4589ms)
+  ✔ mode barrier prevents workers from continuing after rollback; maintenance can safely rerun (28.301ms)
+  ✔ legacy fallback keeps synchronous album commands compatible in both services (335.2134ms)
+  ✖ Redis restart preserves waiting jobs and outage does not prevent durable API work (2874.0132ms)
+[Jobs] Redis connection unavailable
+[Jobs] email queue unavailable
+[Jobs] album-sync queue unavailable
+[Jobs] Redis connection unavailable
+[Jobs] Redis connection unavailable
+[Jobs] Redis connection unavailable
+[Jobs] email queue unavailable
+[Jobs] album-sync queue unavailable
+[Jobs] Redis connection unavailable
+[Jobs] email queue unavailable
+[Jobs] album-sync queue unavailable
+[Jobs] Redis connection unavailable
+[Jobs] Redis connection unavailable
+[Jobs] Redis connection unavailable
+[Jobs] email queue unavailable
+[Jobs] album-sync queue unavailable
+[Jobs] Redis connection unavailable
+[Jobs] email queue unavailable
+[Jobs] album-sync queue unavailable
+[Jobs] Redis connection unavailable
+[Jobs] Redis connection unavailable
+[Jobs] Redis connection unavailable
+[Jobs] email queue unavailable
+[Jobs] album-sync queue unavailable
+[Jobs] Redis connection unavailable
+[Jobs] email queue unavailable
+[Jobs] album-sync queue unavailable
+[Jobs] Redis connection unavailable
+[Jobs] Redis connection unavailable
+[Jobs] Redis connection unavailable
+[Jobs] email queue unavailable
+[Jobs] album-sync queue unavailable
+[Jobs] Redis connection unavailable
+[Jobs] email queue unavailable
+[Jobs] album-sync queue unavailable
+[Jobs] Redis connection unavailable
+  ✖ a real worker entrypoint processes jobs and drains on Windows IPC shutdown (12848.9562ms)
+[Jobs] Redis connection unavailable
+[Jobs] Redis connection unavailable
+[Jobs] email queue unavailable
+[Jobs] album-sync queue unavailable
+[Jobs] Redis connection unavailable
+[Jobs] email queue unavailable
+[Jobs] album-sync queue unavailable
+[Jobs] Redis connection unavailable
+[Jobs] Redis connection unavailable
+[Jobs] Redis connection unavailable
+[Jobs] email queue unavailable
+[Jobs] album-sync queue unavailable
+[Jobs] Redis connection unavailable
+[Jobs] email queue unavailable
+[Jobs] album-sync queue unavailable
+[Jobs] Redis connection unavailable
+[Jobs] Redis connection unavailable
+[Jobs] Redis connection unavailable
+[Jobs] email queue unavailable
+[Jobs] album-sync queue unavailable
+✖ tests\background-jobs.cjs (112786.4325ms)
+▶ Drive albums: public selection, isolation, snapshots and workflow regression
+  ✔ Drive parsing/pagination and complete sync before writes (1330.3533ms)
+  ✔ booking owner uses the same selection without a share token; draft and staff tools stay private (304.7655ms)
+  ✔ public DTO, token isolation and image proxy (73.4796ms)
+  ✔ concurrent devices, limits, notes and idempotent set (317.726ms)
+  ✔ missing API key, Drive quotas, interrupted downloads and size limits (41.0951ms)
+  ✔ finalize snapshot and retry, lock, reopen and missing source (485.8529ms)
+  ✔ edited drafts hidden, versioned publish and retained delivery (801.4007ms)
+  ✔ revoke/rotate, reassignment, cancellation and feature switch (392.821ms)
+✔ Drive albums: public selection, isolation, snapshots and workflow regression (11167.6694ms)
+▶ verified email and package approval notifications survive retries without external delivery
+  ✔ verification is authenticated, normalized, single use and never exposes secrets (1437.6404ms)
+  ✔ approval enqueues once, renders safe content and concurrent workers send once (1073.0714ms)
+  ✔ an outbox persistence failure rolls back approval, provider failure never does (1691.5513ms)
+  ✔ cancelled, expired, paid and obsolete bank snapshots suppress queued messages (1197.0044ms)
+  ✔ later verification queues an existing approval, retargets only an unattempted notice and persists cooldowns (717.5718ms)
+  ✔ returning to the original address revives only its unattempted notice (465.8845ms)
+  ✔ expired verification and unknown delivery outside provider retention cannot auto-send (245.5627ms)
+  ✔ lost lease cannot acknowledge a new worker and test mode never enables real sending (238.7842ms)
+✔ verified email and package approval notifications survive retries without external delivery (12925.0087ms)
+ℹ tests 33
+ℹ suites 0
+ℹ pass 30
+ℹ fail 3
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 141591.8334
+
+✖ failing tests:
+
+test at tests\background-jobs.cjs:529:11
+✖ Redis restart preserves waiting jobs and outage does not prevent durable API work (2874.0132ms)
+  AssertionError [ERR_ASSERTION]: Private test Redis restart failed
+  
+  1 !== 0
+  
+      at TestContext.<anonymous> (C:\Users\Admin\studio-manage\backend\tests\background-jobs.cjs:559:14)
+      at processTicksAndRejections (node:internal/process/task_queues:104:5)
+      at async Test.run (node:internal/test_runner/test:1409:7)
+      at async TestContext.<anonymous> (C:\Users\Admin\studio-manage\backend\tests\background-jobs.cjs:529:3)
+      at async Test.run (node:internal/test_runner/test:1409:7)
+      at async startSubtestAfterBootstrap (node:internal/test_runner/harness:387:3) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: 1,
+    expected: 0,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at tests\background-jobs.cjs:576:11
+✖ a real worker entrypoint processes jobs and drains on Windows IPC shutdown (12848.9562ms)
+  Error: Timed out waiting for job
+      at until (C:\Users\Admin\studio-manage\backend\tests\background-jobs.cjs:72:9)
+      at async TestContext.<anonymous> (C:\Users\Admin\studio-manage\backend\tests\background-jobs.cjs:596:9)
+      at async Test.run (node:internal/test_runner/test:1409:7)
+      at async TestContext.<anonymous> (C:\Users\Admin\studio-manage\backend\tests\background-jobs.cjs:576:3)
+      at async Test.run (node:internal/test_runner/test:1409:7)
+      at async startSubtestAfterBootstrap (node:internal/test_runner/harness:387:3)
+
+test at tests\background-jobs.cjs:1:1
+✖ tests\background-jobs.cjs (112786.4325ms)
+  'test failed'

@@ -1,0 +1,294 @@
+{
+  "screenshots": [
+    {
+      "name": "orders-bookings",
+      "width": 1440,
+      "route": "/account/orders?tab=bookings",
+      "overflow": false,
+      "headings": [
+        "Đơn của tôi",
+        "14 đơn chụp ảnh",
+        "Kỷ yếu Sân trường"
+      ]
+    },
+    {
+      "name": "orders-bookings",
+      "width": 390,
+      "route": "/account/orders?tab=bookings",
+      "overflow": false,
+      "headings": [
+        "Đơn của tôi",
+        "14 đơn chụp ảnh",
+        "Kỷ yếu Sân trường"
+      ]
+    },
+    {
+      "name": "orders-concepts",
+      "width": 1440,
+      "route": "/account/orders?tab=concepts",
+      "overflow": false,
+      "headings": [
+        "Đơn của tôi",
+        "0 đơn chụp concept"
+      ]
+    },
+    {
+      "name": "orders-concepts",
+      "width": 390,
+      "route": "/account/orders?tab=concepts",
+      "overflow": false,
+      "headings": [
+        "Đơn của tôi",
+        "0 đơn chụp concept"
+      ]
+    },
+    {
+      "name": "orders-rentals",
+      "width": 1440,
+      "route": "/account/orders?tab=rentals",
+      "overflow": false,
+      "headings": [
+        "Đơn của tôi",
+        "6 đơn thuê trang phục",
+        "Bộ bà ba xanh lá nhạt"
+      ]
+    },
+    {
+      "name": "orders-rentals",
+      "width": 390,
+      "route": "/account/orders?tab=rentals",
+      "overflow": false,
+      "headings": [
+        "Đơn của tôi",
+        "6 đơn thuê trang phục",
+        "Bộ bà ba xanh lá nhạt"
+      ]
+    },
+    {
+      "name": "profile-bookings",
+      "width": 1440,
+      "route": "/account/bookings/43ed9ee9b302dde47c7bb6ac",
+      "overflow": false,
+      "headings": [
+        "[Mẫu mango] 12A01 · Chờ duyệt",
+        "Yêu cầu thêm của khách",
+        "Thợ phụ trách",
+        "Thông tin gói khách đã xác nhận",
+        "Bàn giao ảnh"
+      ]
+    },
+    {
+      "name": "profile-bookings",
+      "width": 390,
+      "route": "/account/bookings/43ed9ee9b302dde47c7bb6ac",
+      "overflow": false,
+      "headings": [
+        "[Mẫu mango] 12A01 · Chờ duyệt",
+        "Yêu cầu thêm của khách",
+        "Thợ phụ trách",
+        "Thông tin gói khách đã xác nhận",
+        "Bàn giao ảnh"
+      ]
+    },
+    {
+      "name": "profile-rentals",
+      "width": 1440,
+      "route": "/account/rentals/6afd513dc17f7d1fdfc50db3",
+      "overflow": false,
+      "headings": [
+        "Khách thuê 01",
+        "Chi tiết giá và điều khoản đã xác nhận",
+        "Thanh toán tiền thuê",
+        "Giao hàng"
+      ]
+    },
+    {
+      "name": "profile-rentals",
+      "width": 390,
+      "route": "/account/rentals/6afd513dc17f7d1fdfc50db3",
+      "overflow": false,
+      "headings": [
+        "Khách thuê 01",
+        "Chi tiết giá và điều khoản đã xác nhận",
+        "Thanh toán tiền thuê",
+        "Giao hàng"
+      ]
+    },
+    {
+      "name": "yearbook-start",
+      "width": 1440,
+      "route": "/account/bookings/new",
+      "overflow": false,
+      "headings": [
+        "Bắt đầu kế hoạch buổi chụp",
+        "Chọn gói chụp phù hợp"
+      ]
+    },
+    {
+      "name": "yearbook-start",
+      "width": 390,
+      "route": "/account/bookings/new",
+      "overflow": false,
+      "headings": [
+        "Bắt đầu kế hoạch buổi chụp",
+        "Chọn gói chụp phù hợp"
+      ]
+    },
+    {
+      "name": "concept-catalog",
+      "width": 1440,
+      "route": "/concept-booking",
+      "overflow": false,
+      "headings": [
+        "Chọn gói chụp phù hợp với bạn",
+        "Chân dung Tự nhiên",
+        "Chân dung Nghệ thuật",
+        "Hẹn hò tại studio",
+        "Khoảnh khắc sum vầy",
+        "Gia đình Trọn vẹn",
+        "Áo dài Thanh lịch"
+      ]
+    },
+    {
+      "name": "concept-catalog",
+      "width": 390,
+      "route": "/concept-booking",
+      "overflow": false,
+      "headings": [
+        "Chọn gói chụp phù hợp với bạn",
+        "Chân dung Tự nhiên",
+        "Chân dung Nghệ thuật",
+        "Hẹn hò tại studio",
+        "Khoảnh khắc sum vầy",
+        "Gia đình Trọn vẹn",
+        "Áo dài Thanh lịch"
+      ]
+    },
+    {
+      "name": "rental-catalog",
+      "width": 1440,
+      "route": "/costumes",
+      "overflow": false,
+      "headings": [
+        "Trang phục & phụ kiện",
+        "Danh mục",
+        "Chọn thời gian thuê để bắt đầu"
+      ]
+    },
+    {
+      "name": "rental-catalog",
+      "width": 390,
+      "route": "/costumes",
+      "overflow": false,
+      "headings": [
+        "Trang phục & phụ kiện",
+        "Danh mục",
+        "Chọn thời gian thuê để bắt đầu"
+      ]
+    },
+    {
+      "name": "pricing",
+      "width": 1440,
+      "route": "/pricing",
+      "overflow": false,
+      "headings": [
+        "Bảng giá dịch vụ",
+        "Gói dịch vụ phù hợp mọi lớp"
+      ]
+    },
+    {
+      "name": "pricing",
+      "width": 390,
+      "route": "/pricing",
+      "overflow": false,
+      "headings": [
+        "Bảng giá dịch vụ",
+        "Gói dịch vụ phù hợp mọi lớp"
+      ]
+    },
+    {
+      "name": "profile",
+      "width": 1440,
+      "route": "/account/profile",
+      "overflow": false,
+      "headings": [
+        "Hồ sơ cá nhân",
+        "Thông tin cá nhân",
+        "Đổi mật khẩu"
+      ]
+    },
+    {
+      "name": "profile",
+      "width": 390,
+      "route": "/account/profile",
+      "overflow": false,
+      "headings": [
+        "Hồ sơ cá nhân",
+        "Thông tin cá nhân",
+        "Đổi mật khẩu"
+      ]
+    },
+    {
+      "name": "concept-package",
+      "width": 1440,
+      "route": "/concept-booking/packages/6af3d2e4cb76d8c243ca857f",
+      "overflow": false,
+      "headings": [
+        "Chân dung Tự nhiên",
+        "Về concept Chân dung cá nhân",
+        "Decor & bối cảnh",
+        "Studio đồng hành cùng bạn",
+        "Phong cách bộ ảnh",
+        "Cảm hứng cho bộ ảnh của bạn",
+        "Bộ ảnh bạn nhận được",
+        "Chuẩn bị cho buổi chụp",
+        "Chi phí và thanh toán",
+        "Đổi và hủy lịch"
+      ]
+    },
+    {
+      "name": "concept-package",
+      "width": 390,
+      "route": "/concept-booking/packages/6af3d2e4cb76d8c243ca857f",
+      "overflow": false,
+      "headings": [
+        "Chân dung Tự nhiên",
+        "Về concept Chân dung cá nhân",
+        "Decor & bối cảnh",
+        "Studio đồng hành cùng bạn",
+        "Phong cách bộ ảnh",
+        "Cảm hứng cho bộ ảnh của bạn",
+        "Bộ ảnh bạn nhận được",
+        "Chuẩn bị cho buổi chụp",
+        "Chi phí và thanh toán",
+        "Đổi và hủy lịch"
+      ]
+    },
+    {
+      "name": "concept-time",
+      "width": 1440,
+      "route": "/concept-booking/packages/6af3d2e4cb76d8c243ca857f/book/date",
+      "overflow": false,
+      "headings": [
+        "Chọn thời gian buổi chụp",
+        "Chân dung Tự nhiên",
+        "Tháng 11, 2026",
+        "Thứ Năm, 19 tháng 11"
+      ]
+    },
+    {
+      "name": "concept-time",
+      "width": 390,
+      "route": "/concept-booking/packages/6af3d2e4cb76d8c243ca857f/book/date",
+      "overflow": false,
+      "headings": [
+        "Chọn thời gian buổi chụp",
+        "Chân dung Tự nhiên",
+        "Tháng 11, 2026",
+        "Thứ Năm, 19 tháng 11"
+      ]
+    }
+  ],
+  "errors": [],
+  "blockedMutations": []
+}

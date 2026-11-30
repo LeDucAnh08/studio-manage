@@ -1,0 +1,214 @@
+@startuml
+' Generated from studio-mysql.dbml. Do not edit generated files.
+' Source SHA-256: 7e5c549a8442d242941c406b4a35e57b359bdd605e93a24fbfb0388d76808ca6
+hide methods
+hide circle
+skinparam classAttributeIconSize 0
+skinparam shadowing false
+skinparam linetype polyline
+skinparam defaultFontName Arial
+skinparam classBackgroundColor #FFFFFF
+skinparam classBorderColor #718096
+skinparam ArrowColor #718096
+top to bottom direction
+title Tổng quan các thực thể chính
+
+enum "service_type" as E_service_type {
+  yearbook
+  concept
+  rental
+}
+
+class "roles" as C_roles <<entity>> {
+  + id : tinyint {PK}
+  + name : varchar(80)
+}
+
+class "users" as C_users <<entity>> {
+  + id : bigint {PK}
+  + role_id : tinyint {FK}
+  + username : varchar(255) {UK}
+  + name : varchar(255) [0..1]
+}
+
+class "orders" as C_orders <<entity>> {
+  + id : bigint {PK}
+  + service_type : service_type
+  + client_id : bigint {FK}
+  + version : int
+}
+
+class "yearbook_orders" as C_yearbook_orders <<entity>> {
+  + order_id : bigint {PK, FK}
+  + service_type : service_type {FK}
+  + class_id : bigint [0..1] {FK}
+}
+
+class "concept_orders" as C_concept_orders <<entity>> {
+  + order_id : bigint {PK, FK}
+  + service_type : service_type {FK}
+  + concept_id : bigint {FK}
+  + start_at : datetime(3)
+  + end_at : datetime(3)
+  + status : varchar(30)
+}
+
+class "rental_orders" as C_rental_orders <<entity>> {
+  + order_id : bigint {PK, FK}
+  + service_type : service_type {FK}
+  + status : varchar(30)
+}
+
+class "classYearbook" as C_classYearbook <<entity>> {
+  + id : bigint {PK}
+}
+
+class "studentYearbook" as C_studentYearbook <<entity>> {
+  + id : bigint {PK}
+  + order_id : bigint [0..1] {FK}
+  + class_id : bigint [0..1] {FK}
+  + request_id : varchar(191) [0..1]
+  + name : varchar(255)
+  + pants_size : varchar(20) [0..1]
+  + shirt_size : varchar(20) [0..1]
+}
+
+class "yearbook_packages" as C_yearbook_packages <<entity>> {
+  + id : bigint {PK}
+  + name : varchar(255)
+  + price_per_member : decimal(18,0)
+}
+
+class "concepts" as C_concepts <<entity>> {
+  + id : bigint {PK}
+  + name : varchar(120)
+  + price : decimal(18,0)
+  + version : int
+}
+
+class "costumes" as C_costumes <<entity>> {
+  + id : bigint {PK}
+  + name : varchar(255)
+}
+
+class "costume_inventory" as C_costume_inventory <<entity>> {
+  + id : bigint {PK}
+  + costume_id : bigint {FK}
+  + size : varchar(20)
+  + quantity : int
+}
+
+class "costume_reservations" as C_costume_reservations <<entity>> {
+  + id : bigint {PK}
+  + order_id : bigint [0..1] {FK}
+  + costume_id : bigint {FK}
+  + size : varchar(20)
+  + quantity : int
+  + status : varchar(20)
+}
+
+class "schedules" as C_schedules <<entity>> {
+  + id : bigint {PK}
+  + order_id : bigint [0..1] {FK, UK}
+  + class_id : bigint [0..1] {FK}
+  + start_at : datetime(3) [0..1]
+  + end_at : datetime(3) [0..1]
+  + status : varchar(20)
+}
+
+class "order_crew" as C_order_crew <<entity>> {
+  + id : bigint {PK}
+  + order_id : bigint {FK}
+  + user_id : bigint {FK}
+  + status : varchar(20) [0..1]
+  + start_at : datetime(3) [0..1]
+  + end_at : datetime(3) [0..1]
+}
+
+class "payment_requests" as C_payment_requests <<entity>> {
+  + id : bigint {PK}
+  + order_id : bigint {FK}
+  + amount : decimal(18,0)
+  + status : varchar(20)
+}
+
+class "payments" as C_payments <<entity>> {
+  + id : bigint {PK}
+  + order_id : bigint {FK}
+  + request_id : bigint [0..1] {FK}
+  + amount : decimal(18,0)
+}
+
+class "sepay_receipts" as C_sepay_receipts <<entity>> {
+  + id : bigint {PK}
+  + amount : decimal(18,0)
+  + order_id : bigint [0..1] {FK}
+  + status : varchar(20)
+}
+
+class "albums" as C_albums <<entity>> {
+  + id : bigint {PK}
+  + order_id : bigint {FK, UK}
+  + service_type : service_type {FK}
+  + title : varchar(255)
+  + status : varchar(30)
+  + version : int
+}
+
+class "deliveries" as C_deliveries <<entity>> {
+  + id : bigint {PK}
+  + order_id : bigint {FK}
+  + version : int
+}
+
+class "photographer_profiles" as C_photographer_profiles <<entity>> {
+  + id : bigint {PK, FK}
+  + photographer_id : bigint {FK, UK}
+  + revision : int
+  + published_content_id : bigint [0..1] {FK}
+}
+
+class "photographer_profile_contents" as C_photographer_profile_contents <<entity>> {
+  + id : bigint {PK}
+  + profile_id : bigint {FK}
+  + revision : int
+  + state : varchar(20)
+}
+
+C_roles "1" -- "0..*" C_users : role_id
+C_classYearbook "0..1" -- "0..*" C_studentYearbook : class_id
+C_yearbook_orders "0..1" -- "0..*" C_studentYearbook : order_id
+C_costumes "1" -- "0..*" C_costume_inventory : costume_id
+C_users "1" -- "0..1" C_photographer_profiles : photographer_id
+C_photographer_profiles "1" -- "0..*" C_photographer_profile_contents : profile_id
+C_users "1" -- "0..*" C_orders : client_id
+C_orders "1" -- "0..1" C_yearbook_orders : order_id + service_type
+C_yearbook_packages "1" -- "0..*" C_yearbook_orders : package_id
+C_classYearbook "0..1" -- "0..*" C_yearbook_orders : class_id
+C_orders "1" -- "0..1" C_concept_orders : order_id + service_type
+C_concepts "1" -- "0..*" C_concept_orders : concept_id
+C_orders "1" -- "0..1" C_rental_orders : order_id + service_type
+C_orders "0..1" -- "0..1" C_schedules : order_id
+C_classYearbook "0..1" -- "0..*" C_schedules : class_id
+C_yearbook_packages "0..1" -- "0..*" C_schedules : yearbook_package_id
+C_orders "1" -- "0..*" C_order_crew : order_id
+C_users "1" -- "0..*" C_order_crew : user_id
+C_orders "0..1" -- "0..*" C_costume_reservations : order_id
+C_schedules "0..1" -- "0..*" C_costume_reservations : schedule_id
+C_costumes "1" -- "0..*" C_costume_reservations : costume_id
+C_orders "1" -- "0..*" C_payment_requests : order_id
+C_orders "0..1" -- "0..*" C_sepay_receipts : order_id
+C_orders "1" -- "0..*" C_payments : order_id
+C_payment_requests "0..1" -- "0..*" C_payments : request_id + order_id
+C_sepay_receipts "0..1" -- "0..1" C_payments : provider_receipt_id + order_id
+C_orders "1" -- "0..1" C_albums : order_id + service_type
+C_orders "1" -- "0..*" C_deliveries : order_id
+
+legend bottom left
+  22 lớp chính; 28 liên kết trong hình.
+  PK: khóa chính; FK: khóa ngoại; UK: khóa duy nhất.
+  [0..1] cạnh thuộc tính: có thể NULL. Bội số cạnh đường nối: số đối tượng liên kết.
+  <<reference>>: chỉ lặp khóa của lớp ở nhóm khác để đọc quan hệ.
+  Liên kết là association; không suy ra kế thừa hoặc xóa cascade từ FK.
+endlegend
+@enduml

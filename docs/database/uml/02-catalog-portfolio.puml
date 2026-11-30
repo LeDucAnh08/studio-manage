@@ -1,0 +1,196 @@
+@startuml
+' Generated from studio-mysql.dbml. Do not edit generated files.
+' Source SHA-256: 7e5c549a8442d242941c406b4a35e57b359bdd605e93a24fbfb0388d76808ca6
+hide methods
+hide circle
+skinparam classAttributeIconSize 0
+skinparam shadowing false
+skinparam linetype polyline
+skinparam defaultFontName Arial
+skinparam classBackgroundColor #FFFFFF
+skinparam classBorderColor #718096
+skinparam ArrowColor #718096
+left to right direction
+title Danh mục và portfolio thợ
+
+class "costume_types" as C_costume_types <<entity>> {
+  + id : bigint {PK}
+  + name : varchar(255)
+  + description : text [0..1]
+  + created_at : datetime(3)
+  + updated_at : datetime(3)
+}
+
+class "costumes" as C_costumes <<entity>> {
+  + id : bigint {PK}
+  + costume_type_id : bigint [0..1] {FK}
+  + name : varchar(255)
+  + description : text [0..1]
+  + image_url : text [0..1]
+  + gender : varchar(10)
+  + item_kind : varchar(20)
+  + is_rental_item : boolean
+  + rental_price : decimal(18,0)
+  + rental_daily_price : decimal(18,0) [0..1]
+  + rental_security_deposit : decimal(18,0) [0..1]
+  + created_at : datetime(3)
+  + updated_at : datetime(3)
+}
+
+class "costume_inventory" as C_costume_inventory <<entity>> {
+  + id : bigint {PK}
+  + costume_id : bigint {FK}
+  + size : varchar(20)
+  + condition : varchar(20)
+  + quantity : int
+  .. Khóa duy nhất ghép ..
+  UK : costume_id + size + condition
+}
+
+class "yearbook_packages" as C_yearbook_packages <<entity>> {
+  + id : bigint {PK}
+  + name : varchar(255)
+  + price_per_member : decimal(18,0)
+  + deposit_percent : int
+  + deposit_hold_hours : int
+  + duration : varchar(30) [0..1]
+  + crew_ratio : varchar(255) [0..1]
+  + editing_scope : varchar(20) [0..1]
+  + delivery_days : int [0..1]
+  + students_per_crew : int [0..1]
+  + description : text [0..1]
+  + is_popular : boolean
+  + details : json [0..1]
+  + details_version : int
+  + created_at : datetime(3)
+  + updated_at : datetime(3)
+}
+
+class "yearbook_package_costume_types" as C_yearbook_package_costume_types <<entity>> {
+  + package_id : bigint {PK, FK}
+  + costume_type_id : bigint {PK, FK}
+  .. Khóa duy nhất ghép ..
+  UK : package_id + costume_type_id
+}
+
+class "concepts" as C_concepts <<entity>> {
+  + id : bigint {PK}
+  + name : varchar(120)
+  + description : text [0..1]
+  + cover_url : text [0..1]
+  + story : text [0..1]
+  + style_summary : varchar(300) [0..1]
+  + audience : text [0..1]
+  + setting : text [0..1]
+  + wardrobe_guidance : text [0..1]
+  + preparation : text [0..1]
+  + gallery : json [0..1]
+  + service_image_url : text [0..1]
+  + content : json [0..1]
+  + price : decimal(18,0)
+  + duration_minutes : int
+  + max_people : int
+  + retouch_quota : int
+  + extra_photo_price : decimal(18,0)
+  + costume_count : int
+  + active : boolean
+  + version : int
+  + deleted_at : datetime(3) [0..1]
+  + created_at : datetime(3)
+  + updated_at : datetime(3)
+}
+
+class "concept_costume_types" as C_concept_costume_types <<entity>> {
+  + concept_id : bigint {PK, FK}
+  + costume_type_id : bigint {PK, FK}
+  .. Khóa duy nhất ghép ..
+  UK : concept_id + costume_type_id
+}
+
+class "photographer_profiles" as C_photographer_profiles <<entity>> {
+  + id : bigint {PK, FK}
+  + photographer_id : bigint {FK, UK}
+  + published : boolean
+  + revision : int
+  + published_content_id : bigint [0..1] {FK}
+  + published_revision : int
+  + created_at : datetime(3)
+  + updated_at : datetime(3)
+}
+
+class "photographer_profile_contents" as C_photographer_profile_contents <<entity>> {
+  + id : bigint {PK}
+  + profile_id : bigint {FK}
+  + revision : int
+  + state : varchar(20)
+  + content : json
+  + submitted_by : bigint [0..1] {FK}
+  + submitted_at : datetime(3) [0..1]
+  + reviewed_by : bigint [0..1] {FK}
+  + reviewed_at : datetime(3) [0..1]
+  + review_note : text [0..1]
+  + created_at : datetime(3) [0..1]
+  + updated_at : datetime(3)
+  .. Khóa duy nhất ghép ..
+  UK : id + profile_id
+  UK : profile_id + revision
+}
+
+class "photographer_portfolio_images" as C_photographer_portfolio_images <<entity>> {
+  + id : bigint {PK}
+  + content_id : bigint {FK}
+  + concept_id : bigint {FK}
+  + url : text
+  + caption : varchar(200) [0..1]
+  + permitted : boolean
+  + position : int
+  .. Khóa duy nhất ghép ..
+  UK : content_id + position
+}
+
+class "photographer_concepts" as C_photographer_concepts <<entity>> {
+  + profile_id : bigint {PK, FK}
+  + concept_id : bigint {PK, FK}
+  .. Khóa duy nhất ghép ..
+  UK : profile_id + concept_id
+}
+
+class "photographer_unavailability" as C_photographer_unavailability <<entity>> {
+  + id : bigint {PK}
+  + photographer_id : bigint {FK}
+  + start_at : datetime(3)
+  + end_at : datetime(3)
+  + note : text [0..1]
+  + created_at : datetime(3)
+  + updated_at : datetime(3)
+}
+
+class "users" as C_users <<reference>> {
+  + id : bigint {PK}
+}
+
+C_costume_types "0..1" -- "0..*" C_costumes : costume_type_id
+C_costumes "1" -- "0..*" C_costume_inventory : costume_id
+C_yearbook_packages "1" -- "0..*" C_yearbook_package_costume_types : package_id
+C_costume_types "1" -- "0..*" C_yearbook_package_costume_types : costume_type_id
+C_concepts "1" -- "0..*" C_concept_costume_types : concept_id
+C_costume_types "1" -- "0..*" C_concept_costume_types : costume_type_id
+C_users "1" -- "0..1" C_photographer_profiles : photographer_id
+C_photographer_profiles "1" -- "0..*" C_photographer_profile_contents : profile_id
+C_photographer_profile_contents "0..1" -- "0..1" C_photographer_profiles : published_content_id + id
+C_users "0..1" -- "0..*" C_photographer_profile_contents : submitted_by
+C_users "0..1" -- "0..*" C_photographer_profile_contents : reviewed_by
+C_photographer_profile_contents "1" -- "0..*" C_photographer_portfolio_images : content_id
+C_concepts "1" -- "0..*" C_photographer_portfolio_images : concept_id
+C_photographer_profiles "1" -- "0..*" C_photographer_concepts : profile_id
+C_concepts "1" -- "0..*" C_photographer_concepts : concept_id
+C_users "1" -- "0..*" C_photographer_unavailability : photographer_id
+
+legend bottom left
+  12 lớp chính; 16 liên kết trong hình.
+  PK: khóa chính; FK: khóa ngoại; UK: khóa duy nhất.
+  [0..1] cạnh thuộc tính: có thể NULL. Bội số cạnh đường nối: số đối tượng liên kết.
+  <<reference>>: chỉ lặp khóa của lớp ở nhóm khác để đọc quan hệ.
+  Liên kết là association; không suy ra kế thừa hoặc xóa cascade từ FK.
+endlegend
+@enduml

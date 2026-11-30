@@ -1,0 +1,28 @@
+{
+  "passed": true,
+  "measurements": {
+    "size": "M",
+    "heightCm": 165.5,
+    "weightKg": 55.2
+  },
+  "mergedContactAndBrief": true,
+  "fixedOnePersonPackage": true,
+  "multiPersonSelector": true,
+  "nativeParticipantSelector": true,
+  "directReviewWithoutBriefStep": true,
+  "legacyBriefRedirect": true,
+  "draftSurvivesReload": true,
+  "viewports": [
+    1487,
+    834,
+    390,
+    320
+  ],
+  "oneStepBack": true,
+  "arrows": true,
+  "noUnderlines": true,
+  "yearbookDesktopMobile": true,
+  "noCostumeCatalogRequests": true,
+  "noOrdersCreated": true,
+  "errors": []
+}

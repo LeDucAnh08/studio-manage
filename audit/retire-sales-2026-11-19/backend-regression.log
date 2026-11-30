@@ -1,0 +1,54 @@
+✔ user periods use Vietnam month boundaries and cap comparisons at the shorter month (4.7648ms)
+✔ user growth fills empty months, counts each account once and handles zero/negative comparisons (2.3445ms)
+✖ dashboard HTTP exposes only aggregate user growth to admins and preserves staff permissions (4822.9465ms)
+✔ class roster keeps existing role permissions and reads only that class booking members (2318.1746ms)
+▶ Client registration and booking permissions over HTTP
+  ✔ feature flag can disable public registration and booking routes (342.5297ms)
+  ✔ public registration cannot assign internal roles (11.569ms)
+  ✔ reject weak password and object username (181.1558ms)
+  ✔ anonymous cannot create booking (7.1612ms)
+  ✔ client cannot read internal staff directory (15.9597ms)
+  ✔ user management rejects unsafe roles and unknown fields (59.4684ms)
+  ✔ internal package endpoints require authentication (5.703ms)
+  ✔ invalid or past time is rejected (12.1829ms)
+  ✔ invalid phone formats return 400 without creating a booking (1013.335ms)
+  ✔ local, country-code and formatted phone numbers are accepted (230.1468ms)
+  ✔ ownership, price and status cannot be supplied by client (3.9381ms)
+  ✔ retry with the same idempotency key does not create another booking (108.1135ms)
+  ✔ student roster saves notes and rejects invalid rows and altered retries (1161.0401ms)
+  ✔ invalid pagination is rejected (84.8578ms)
+  ✔ other client cannot read booking (3.2145ms)
+  ✔ owner can read only customer event audience (6.2435ms)
+  ✔ client and staff cannot review (110.4454ms)
+  ✔ admin must give feedback (57.8394ms)
+  ✔ one review wins and both notification audiences persist with decision (79.5544ms)
+✔ Client registration and booking permissions over HTTP (9798.9954ms)
+✔ personal calendar enforces caller ownership, complete Vietnam-day range and read-only role access (3775.8027ms)
+ℹ tests 25
+ℹ suites 0
+ℹ pass 24
+ℹ fail 1
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 26705.3456
+
+✖ failing tests:
+
+test at tests\admin-dashboard.cjs:45:1
+✖ dashboard HTTP exposes only aggregate user growth to admins and preserves staff permissions (4822.9465ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  401 !== 200
+  
+      at TestContext.<anonymous> (C:\Users\Admin\studio-manage\backend\tests\admin-dashboard.cjs:100:12)
+      at processTicksAndRejections (node:internal/process/task_queues:104:5)
+      at async Test.run (node:internal/test_runner/test:1332:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:911:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 401,
+    expected: 200,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }

@@ -1,0 +1,24 @@
+frontend/src/App.tsx 354ms (unchanged)
+frontend/src/config/navItems.ts 40ms (unchanged)
+frontend/src/types/index.ts 48ms (unchanged)
+frontend/src/utils/staffRole.ts 5ms (unchanged)
+frontend/src/pages/RolesRetirement.test.tsx 34ms
+frontend/src/pages/RegisterRequestPage.tsx 65ms (unchanged)
+frontend/src/pages/UsersPage.tsx 119ms
+frontend/src/pages/SchedulesPage.tsx 584ms (unchanged)
+frontend/src/pages/RentalDetailPage.tsx 467ms (unchanged)
+frontend/src/pages/DashboardPage.tsx 156ms (unchanged)
+frontend/src/services/userService.ts 19ms
+frontend/src/store/slices/usersSlice.ts 17ms
+backend/src/models/User.ts 20ms (unchanged)
+backend/src/models/AccountRequest.ts 12ms (unchanged)
+backend/src/controllers/accountRequestController.ts 27ms
+backend/src/controllers/authController.ts 36ms (unchanged)
+backend/src/controllers/userController.ts 56ms (unchanged)
+backend/src/controllers/scheduleController.ts 408ms
+backend/src/controllers/shootOrdersController.ts 47ms (unchanged)
+backend/src/controllers/rentalController.ts 441ms (unchanged)
+backend/src/routes/conceptOrders.ts 243ms
+backend/src/services/conceptBooking.ts 524ms
+backend/src/types/dto.ts 50ms (unchanged)
+backend/src/middleware/auth.ts 14ms (unchanged)

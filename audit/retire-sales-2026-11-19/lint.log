@@ -1,0 +1,6 @@
+
+C:\Users\Admin\studio-manage\frontend\src\pages\SchedulesPage.tsx
+  459:6  warning  React Hook useEffect has a missing dependency: 'buildFilterParams'. Either include it or remove the dependency array  react-hooks/exhaustive-deps
+
+✖ 1 problem (0 errors, 1 warning)
+

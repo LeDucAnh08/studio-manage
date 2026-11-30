@@ -1,0 +1,4 @@
+npm warn Unknown user config "msvs_version". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+npm warn Unknown user config "network-timeout". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+npm notice run studio-management-backend@1.0.0 build
+npm notice run tsc

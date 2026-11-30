@@ -1,0 +1,29 @@
+{
+  "screenshots": [
+    {
+      "name": "orders-concepts-fixture",
+      "width": 1440,
+      "route": "/account/orders?tab=concepts",
+      "overflow": false,
+      "headings": [
+        "Đơn của tôi",
+        "3 đơn chụp concept",
+        "Chân dung Tự nhiên"
+      ]
+    },
+    {
+      "name": "orders-concepts-fixture",
+      "width": 390,
+      "route": "/account/orders?tab=concepts",
+      "overflow": false,
+      "headings": [
+        "Đơn của tôi",
+        "3 đơn chụp concept",
+        "Chân dung Tự nhiên"
+      ]
+    }
+  ],
+  "errors": [],
+  "blockedMutations": [],
+  "fixture": "GET-only browser response, real package photography, no database changes"
+}

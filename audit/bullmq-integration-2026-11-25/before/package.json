@@ -1,0 +1,38 @@
+{
+  "name": "studio-management",
+  "private": true,
+  "packageManager": "yarn@1.22.22",
+  "workspaces": [
+    "backend",
+    "frontend"
+  ],
+  "resolutions": {
+    "**/@types/express": "^4.17.21"
+  },
+  "scripts": {
+    "dev": "turbo run dev",
+    "db:start": "node ops/mongodb-windows.cjs start",
+    "db:status": "node ops/mongodb-windows.cjs status",
+    "db:stop": "node ops/mongodb-windows.cjs stop",
+    "db:seed": "node ops/seed-realistic.cjs --windows",
+    "db:seed:check": "node ops/seed-realistic.cjs --windows --validate",
+    "sepay:sandbox": "node ops/sepay-sandbox.cjs serve",
+    "demo": "node ops/demo.cjs start",
+    "demo:stop": "node ops/demo.cjs stop",
+    "demo:status": "node ops/demo.cjs status",
+    "demo:smoke": "node ops/demo-smoke.cjs",
+    "demo:seed": "node ops/seed-realistic.cjs",
+    "demo:seed:check": "node ops/seed-realistic.cjs --validate",
+    "demo:seed:smoke": "node ops/realistic-smoke.cjs",
+    "build": "turbo run build",
+    "check": "turbo run check",
+    "test": "turbo run test",
+    "test:e2e": "yarn workspace studio-management-frontend test:e2e",
+    "format": "turbo run format",
+    "format:check": "turbo run format:check",
+    "seed": "yarn workspace studio-management-backend seed"
+  },
+  "devDependencies": {
+    "turbo": "^2.5.0"
+  }
+}

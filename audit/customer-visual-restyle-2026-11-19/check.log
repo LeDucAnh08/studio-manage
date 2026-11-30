@@ -1,0 +1,35 @@
+npm warn Unknown user config "msvs_version". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+npm warn Unknown user config "network-timeout". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+npm notice run studio-management-frontend@0.0.0 check
+npm notice run eslint . && tsc --noEmit && prettier --check "src/**/*.{ts,tsx,css,json}"
+
+C:\Users\Admin\studio-manage\frontend\src\components\ui\badge.tsx
+  41:17  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+
+C:\Users\Admin\studio-manage\frontend\src\components\ui\button.tsx
+  56:18  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+
+C:\Users\Admin\studio-manage\frontend\src\context\AuthContext.tsx
+  161:14  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+
+C:\Users\Admin\studio-manage\frontend\src\context\ThemeContext.tsx
+  77:14  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+
+C:\Users\Admin\studio-manage\frontend\src\pages\FinancePage.tsx
+  115:6  warning  React Hook useEffect has a missing dependency: 'buildListParams'. Either include it or remove the dependency array  react-hooks/exhaustive-deps
+
+C:\Users\Admin\studio-manage\frontend\src\pages\SchedulesPage.tsx
+  459:6  warning  React Hook useEffect has a missing dependency: 'buildFilterParams'. Either include it or remove the dependency array  react-hooks/exhaustive-deps
+
+✖ 6 problems (0 errors, 6 warnings)
+
+Checking formatting...
+[warn] src/services/photographerPortfolioService.ts
+[warn] Code style issues found in the above file. Run Prettier with --write to fix.
+npm error Lifecycle script `check` failed with error:
+npm error code 1
+npm error path C:\Users\Admin\studio-manage\frontend
+npm error workspace studio-management-frontend@0.0.0
+npm error location C:\Users\Admin\studio-manage\frontend
+npm error command failed
+npm error command C:\Windows\system32\cmd.exe /d /s /c eslint . && tsc --noEmit && prettier --check "src/**/*.{ts,tsx,css,json}"

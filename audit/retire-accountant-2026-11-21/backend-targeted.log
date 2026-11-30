@@ -1,0 +1,96 @@
+✔ concept cancellation boundaries, original-date protection and one reschedule (2.9273ms)
+✖ concept HTTP, shared resources, SePay, operations and Drive album (5.8167ms)
+✔ package agreement validates consent, immutable pricing, contact-only and same-day bookings (32.7603ms)
+▶ package checkout, temporary crew holds, automatic confirmation, roster and expiry refunds
+  ✔ approval snapshots the accepted price, holds crew and blocks conflicting bookings/private blocks (767.8179ms)
+  ✔ partial and duplicate payments preserve one transaction; sufficient deposit creates one schedule without a roster (261.7764ms)
+  ✔ admin prepares included costumes after automatic confirmation with stock and role checks (204.035ms)
+  ✖ roster and public member intake work after confirmation and synchronize students without duplicates (151.3147ms)
+  ✔ expired holds release immediately and preserve partial money as refundable (390.953ms)
+  ✔ two approvals with the same preassigned team cannot both reserve the slot (390.0493ms)
+  ✔ accepted price changes confirm a held package when the partial deposit is now sufficient (746.7666ms)
+  ✔ package crew capacity is enforced on approval and subsequent reassignment (489.7668ms)
+✖ package checkout, temporary crew holds, automatic confirmation, roster and expiry refunds (8629.1554ms)
+✔ content validation preserves ordering and rejects malformed references and fields (28.2011ms)
+▶ public details, editor authorization and image updates remain consistent on failures
+  ✔ package viewing requires login and handles invalid or missing packages (104.1431ms)
+  ✔ invalid editor IDs return 400 without querying or crashing the server (7.7751ms)
+  ✔ only roles 0 and 1 can save content (42.6797ms)
+  ✔ saves and publicly returns the three optional package information fields (12.3999ms)
+  ✔ images are decoded, converted and persisted; metadata never leaks original file bytes (32.6268ms)
+  ✔ rejects forged, duplicate, foreign, oversized and excessive image submissions (61.9907ms)
+  ✔ a bad second image or failed database write cleans new files and preserves the old gallery (23.6839ms)
+  ✔ stale saves and simultaneous saves do not overwrite content or remove existing images (15.2419ms)
+  ✔ reordering and clearing images takes effect after successful save (9.9379ms)
+  ✔ a lost write acknowledgement never deletes images already referenced by MongoDB (15.9541ms)
+✔ public details, editor authorization and image updates remain consistent on failures (2116.3062ms)
+▶ automatic SePay package deposits authenticate, deduplicate and confirm atomically
+  ✔ missing configuration rolls approval back; approved QR snapshots agreed money and repeat approval retains reference (816.8454ms)
+  ✔ signature uses raw bytes; forged, old signatures and invalid calendars create no receipt (26.0034ms)
+  ✔ partial payments accumulate; concurrent delivery and different webhook IDs with the same bank reference never duplicate money (409.677ms)
+  ✔ overpayments, wrong accounts, unknown references and outgoing transfers are retained without credit (849.1113ms)
+  ✔ current shortened deadline and expired/cancelled holds cannot be resurrected (448.6378ms)
+  ✔ resource failure preserves money evidence for review; a pending receipt survives a crash before application (433.1914ms)
+  ✔ manual bank deposit cannot race a provider receipt, while manual cash uses the same payment rules (245.1935ms)
+  ✔ exception list is available only to admin/financeAdmin and sandbox cannot be enabled against the operating database (15.1548ms)
+[SePay] webhook failed; provider should retry Error
+  ✔ database failures preserve pending intake for provider retry without duplicating money (245.2992ms)
+  ✔ account rotation suppresses obsolete QR and conflicting signed retries retain evidence without extra credit (315.2897ms)
+  ✔ backfill is explicit, scoped and idempotent and skips paid/expired records (198.7123ms)
+  ✔ webhook racing an accepted cancellation never creates a schedule or restores a released hold (290.8478ms)
+  ✔ local demo button also confirms a booking deposit with ownership and idempotency (229.3797ms)
+✔ automatic SePay package deposits authenticate, deduplicate and confirm atomically (8660.0378ms)
+▶ combined staff shoot orders preserve roles, both services, global pagination and existing summaries
+  ✔ managers see pending yearbooks without workflows and concept orders in a single paginated feed (447.4031ms)
+  ✔ type and status filters apply before count/pagination and share confirmed-window stages (257.1303ms)
+  ✔ retired roles are denied; legacy role combinations cannot broaden photographer assignments (128.7736ms)
+  ✔ validates filters and respects the concept feature gate (62.8095ms)
+✔ combined staff shoot orders preserve roles, both services, global pagination and existing summaries (5741.6958ms)
+ℹ tests 43
+ℹ suites 0
+ℹ pass 40
+ℹ fail 3
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 15137.2158
+
+✖ failing tests:
+
+test at backend\tests\concept-booking.cjs:59:1
+✖ concept HTTP, shared resources, SePay, operations and Drive album (5.8167ms)
+  AssertionError [ERR_ASSERTION]: Run with node ops/run-concept-tests.cjs
+      at TestContext.<anonymous> (C:\Users\Admin\studio-manage\backend\tests\concept-booking.cjs:60:10)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+      at async startSubtestAfterBootstrap (node:internal/test_runner/harness:387:3) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: undefined,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+
+test at backend\tests\package-booking.cjs:280:11
+✖ roster and public member intake work after confirmation and synchronize students without duplicates (151.3147ms)
+  AssertionError [ERR_ASSERTION]: {"message":"Not authenticated"}
+  
+  401 !== 201
+  
+      at TestContext.<anonymous> (C:\Users\Admin\studio-manage\backend\tests\package-booking.cjs:304:14)
+      at processTicksAndRejections (node:internal/process/task_queues:104:5)
+      at async Test.run (node:internal/test_runner/test:1409:7)
+      at async TestContext.<anonymous> (C:\Users\Admin\studio-manage\backend\tests\package-booking.cjs:280:3)
+      at async Test.run (node:internal/test_runner/test:1409:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: 401,
+    expected: 201,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }

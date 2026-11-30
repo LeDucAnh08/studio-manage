@@ -1,0 +1,52 @@
+{
+  "errors": [],
+  "blockedMutations": [],
+  "screens": [
+    {
+      "name": "concept-time",
+      "width": 1440,
+      "overflow": false
+    },
+    {
+      "name": "concept-time",
+      "width": 390,
+      "overflow": false
+    },
+    {
+      "name": "concept-time",
+      "width": 320,
+      "overflow": false
+    },
+    {
+      "name": "concept-photographers",
+      "width": 1440,
+      "overflow": false
+    },
+    {
+      "name": "concept-photographers",
+      "width": 390,
+      "overflow": false
+    },
+    {
+      "name": "concept-photographers",
+      "width": 320,
+      "overflow": false
+    },
+    {
+      "name": "concept-preparation",
+      "width": 1440,
+      "overflow": false
+    },
+    {
+      "name": "concept-preparation",
+      "width": 390,
+      "overflow": false
+    },
+    {
+      "name": "concept-preparation",
+      "width": 320,
+      "overflow": false
+    }
+  ],
+  "draftReload": "passed"
+}

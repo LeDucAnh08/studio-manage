@@ -1,0 +1,97 @@
+@startuml
+' Generated from studio-mysql.dbml. Do not edit generated files.
+' Source SHA-256: 7e5c549a8442d242941c406b4a35e57b359bdd605e93a24fbfb0388d76808ca6
+hide methods
+hide circle
+skinparam classAttributeIconSize 0
+skinparam shadowing false
+skinparam linetype polyline
+skinparam defaultFontName Arial
+skinparam classBackgroundColor #FFFFFF
+skinparam classBorderColor #718096
+skinparam ArrowColor #718096
+left to right direction
+title Tài khoản, lớp và học sinh
+
+class "roles" as C_roles <<entity>> {
+  + id : tinyint {PK}
+  + name : varchar(80)
+}
+
+class "users" as C_users <<entity>> {
+  + id : bigint {PK}
+  + role_id : tinyint {FK}
+  + username : varchar(255) {UK}
+  + name : varchar(255) [0..1]
+  + password_hash : varchar(255)
+  + email : varchar(254) [0..1]
+  + email_verified_at : datetime(3) [0..1]
+  + verification_token_hash : varchar(255) [0..1]
+  + verification_expires_at : datetime(3) [0..1]
+  + verification_requested_at : datetime(3) [0..1]
+  + verification_window_at : datetime(3) [0..1]
+  + verification_count : int [0..1]
+  + notification_read_at : datetime(3) [0..1]
+  + is_active : boolean
+  + created_at : datetime(3)
+  + updated_at : datetime(3)
+}
+
+class "classYearbook" as C_classYearbook <<entity>> {
+  + id : bigint {PK}
+  + class_name : varchar(255)
+  + school : varchar(255) [0..1]
+  + contact_name : varchar(255)
+  + contact_phone : varchar(40)
+  + contact_address : text
+  + total : int
+  + total_male : int
+  + total_female : int
+  + notes : text [0..1]
+  + created_by : bigint [0..1] {FK}
+  + access_token_hash : varchar(255) [0..1]
+  + created_at : datetime(3)
+  + updated_at : datetime(3)
+}
+
+class "studentYearbook" as C_studentYearbook <<entity>> {
+  + id : bigint {PK}
+  + order_id : bigint [0..1] {FK}
+  + class_id : bigint [0..1] {FK}
+  + request_id : varchar(191) [0..1]
+  + request_fingerprint : varchar(255) [0..1]
+  + position : int
+  + name : varchar(255)
+  + gender : varchar(10) [0..1]
+  + contact : varchar(255) [0..1]
+  + height_cm : decimal(6,2) [0..1]
+  + weight_kg : decimal(6,2) [0..1]
+  + pants_size : varchar(20) [0..1]
+  + shirt_size : varchar(20) [0..1]
+  + notes : text [0..1]
+  + created_at : datetime(3) [0..1]
+  + updated_at : datetime(3) [0..1]
+  .. Khóa duy nhất ghép ..
+  UK : order_id + position
+  UK : order_id + request_id
+}
+
+class "yearbook_orders" as C_yearbook_orders <<reference>> {
+  + order_id : bigint {PK, FK}
+  + class_id : bigint [0..1] {FK}
+}
+
+C_roles "1" -- "0..*" C_users : role_id
+C_users "0..1" -- "0..*" C_classYearbook : created_by
+C_classYearbook "0..1" -- "0..*" C_studentYearbook : class_id
+C_yearbook_orders "0..1" -- "0..*" C_studentYearbook : order_id
+C_yearbook_orders "0..1" -- "0..*" C_studentYearbook : order_id + class_id
+
+legend bottom left
+  4 lớp chính; 5 liên kết trong hình.
+  PK: khóa chính; FK: khóa ngoại; UK: khóa duy nhất.
+  [0..1] cạnh thuộc tính: có thể NULL. Bội số cạnh đường nối: số đối tượng liên kết.
+  <<reference>>: chỉ lặp khóa của lớp ở nhóm khác để đọc quan hệ.
+  Liên kết là association; không suy ra kế thừa hoặc xóa cascade từ FK.
+endlegend
+@enduml

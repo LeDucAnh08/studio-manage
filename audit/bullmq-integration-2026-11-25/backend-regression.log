@@ -1,0 +1,73 @@
+▶ background jobs recover durable work, preserve album permissions and stop cleanly
+  ✔ config rejects unsafe namespaces; scope separates databases and legacy remains default (4.449ms)
+  ✔ email committed before enqueue is dispatched once; redis job payload contains only IDs (257.7078ms)
+  ✔ transient retry preserves provider key and original attempt window (324.8997ms)
+  ✔ terminal and uncertain deliveries never get automatically queued again (36.1088ms)
+  ✔ HTTP 202 is durable and does not perform Drive work in API; operation access is scoped (457.8562ms)
+  ✔ lost Redis job is recovered, and selection/notes survive replay (298.5462ms)
+  ✔ version conflict and revoked access do not change published snapshot (553.6026ms)
+  ✔ permission is checked again after loading Drive and before committing (330.3045ms)
+  ✔ Drive outages terminate within budget and retain previous snapshot (322.4575ms)
+  ✔ concept synchronization uses the same durable operation and current assignment checks (160.1235ms)
+  ✔ mode barrier prevents workers from continuing after rollback; maintenance can safely rerun (51.4033ms)
+  ✔ legacy fallback keeps synchronous album commands compatible in both services (344.7853ms)
+  ✔ Redis restart preserves waiting jobs and outage does not prevent durable API work (5818.8162ms)
+  ✔ a real worker entrypoint processes jobs and drains on Windows IPC shutdown (2196.9558ms)
+✔ background jobs recover durable work, preserve album permissions and stop cleanly (15206.6698ms)
+▶ Drive albums: public selection, isolation, snapshots and workflow regression
+  ✔ Drive parsing/pagination and complete sync before writes (1408.6833ms)
+  ✔ booking owner uses the same selection without a share token; draft and staff tools stay private (635.0738ms)
+  ✔ public DTO, token isolation and image proxy (111.0182ms)
+  ✔ concurrent devices, limits, notes and idempotent set (305.531ms)
+  ✔ missing API key, Drive quotas, interrupted downloads and size limits (33.7496ms)
+  ✔ finalize snapshot and retry, lock, reopen and missing source (420.1687ms)
+  ✔ edited drafts hidden, versioned publish and retained delivery (710.1885ms)
+  ✔ revoke/rotate, reassignment, cancellation and feature switch (200.2163ms)
+✔ Drive albums: public selection, isolation, snapshots and workflow regression (10200.9541ms)
+▶ private edited photo uploads, versioned delivery and customer feedback
+  ✔ only assigned studio staff upload; bytes are decoded and normalized privately (2081.8764ms)
+  ✔ publication rejects duplicates/cross-booking IDs and commits one exact snapshot (883.8791ms)
+  ✔ published images remain owner-private, including thumbnail and history (241.2741ms)
+  ✔ feedback reaches the studio and cannot accept a stale delivered version (481.0373ms)
+  ✔ deleted drafts leave tombstones, missing files cannot publish, failed persistence cleans only its own files (551.382ms)
+  ✔ cancellation or reassignment during decoding prevents draft persistence (346.8206ms)
+  ✔ completion records a customer-visible milestone for either payment order (793.2044ms)
+  ✔ cleanup removes stale drafts but keeps every published version (139.6499ms)
+✔ private edited photo uploads, versioned delivery and customer feedback (12061.4739ms)
+✔ package agreement validates consent, immutable pricing, contact-only and same-day bookings (27.8878ms)
+▶ package checkout, temporary crew holds, automatic confirmation, roster and expiry refunds
+  ✔ approval snapshots the accepted price, holds crew and blocks conflicting bookings/private blocks (1293.7837ms)
+  ✔ partial and duplicate payments preserve one transaction; sufficient deposit creates one schedule without a roster (321.1381ms)
+  ✔ admin prepares included costumes after automatic confirmation with stock and role checks (395.5786ms)
+  ✔ roster and public member intake work after confirmation and synchronize students without duplicates (470.3668ms)
+  ✔ expired holds release immediately and preserve partial money as refundable (545.8891ms)
+  ✔ two approvals with the same preassigned team cannot both reserve the slot (272.4836ms)
+  ✔ accepted price changes confirm a held package when the partial deposit is now sufficient (326.8339ms)
+  ✔ package crew capacity is enforced on approval and subsequent reassignment (282.3858ms)
+✔ package checkout, temporary crew holds, automatic confirmation, roster and expiry refunds (9896.6552ms)
+✔ retired roles cannot authenticate, be assigned, register, or escape photographer scope (1060.7178ms)
+✔ an old pending account request cannot recreate a retired role through review defaults (21.5499ms)
+▶ automatic SePay package deposits authenticate, deduplicate and confirm atomically
+  ✔ missing configuration rolls approval back; approved QR snapshots agreed money and repeat approval retains reference (612.3974ms)
+  ✔ signature uses raw bytes; forged, old signatures and invalid calendars create no receipt (29.0628ms)
+  ✔ partial payments accumulate; concurrent delivery and different webhook IDs with the same bank reference never duplicate money (319.0476ms)
+  ✔ overpayments, wrong accounts, unknown references and outgoing transfers are retained without credit (300.3734ms)
+  ✔ current shortened deadline and expired/cancelled holds cannot be resurrected (451.0878ms)
+  ✔ resource failure preserves money evidence for review; a pending receipt survives a crash before application (487.9918ms)
+  ✔ manual bank deposit cannot race a provider receipt, while manual cash uses the same payment rules (298.7858ms)
+  ✔ exception list is available only to administrators and sandbox cannot be enabled against the operating database (16.1138ms)
+[SePay] webhook failed; provider should retry Error
+  ✔ database failures preserve pending intake for provider retry without duplicating money (228.4027ms)
+  ✔ account rotation suppresses obsolete QR and conflicting signed retries retain evidence without extra credit (377.6867ms)
+  ✔ backfill is explicit, scoped and idempotent and skips paid/expired records (173.1889ms)
+  ✔ webhook racing an accepted cancellation never creates a schedule or restores a released hold (332.736ms)
+  ✔ local demo button also confirms a booking deposit with ownership and idempotency (256.4847ms)
+✔ automatic SePay package deposits authenticate, deduplicate and confirm atomically (7822.9134ms)
+ℹ tests 59
+ℹ suites 0
+ℹ pass 59
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 71911.6115

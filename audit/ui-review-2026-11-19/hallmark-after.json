@@ -1,0 +1,700 @@
+{
+  "summary": {
+    "fails": 60,
+    "reflex": 0,
+    "warns": 1,
+    "waived": 0,
+    "rejected": 0,
+    "answered": 0,
+    "dismissed": 0,
+    "notes": 15,
+    "files": 3,
+    "render": "not run: no puppeteer-core found locally, globally or via HALLMARK_PUPPETEER"
+  },
+  "findings": [
+    {
+      "gate": "48",
+      "grade": "FAIL",
+      "tier": "floor",
+      "file": "frontend\\src\\styles\\admin-staff.css",
+      "line": 25,
+      "evidence": "colour literal #5360c8 outside tokens (--staff-primary-hover on html:root[data-app-surface='s…)",
+      "fix": "Lift the value into the token block"
+    },
+    {
+      "gate": "48",
+      "grade": "FAIL",
+      "tier": "floor",
+      "file": "frontend\\src\\styles\\admin-staff.css",
+      "line": 26,
+      "evidence": "colour literal #4d5bc5 outside tokens (--staff-link on html:root[data-app-surface='s…)",
+      "fix": "Lift the value into the token block"
+    },
+    {
+      "gate": "48",
+      "grade": "FAIL",
+      "tier": "floor",
+      "file": "frontend\\src\\styles\\admin-staff.css",
+      "line": 27,
+      "evidence": "colour literal #eef0fc outside tokens (--staff-selection on html:root[data-app-surface='s…)",
+      "fix": "Lift the value into the token block"
+    },
+    {
+      "gate": "48",
+      "grade": "FAIL",
+      "tier": "floor",
+      "file": "frontend\\src\\styles\\admin-staff.css",
+      "line": 28,
+      "evidence": "colour literal #166534 outside tokens (--staff-success-ink on html:root[data-app-surface='s…)",
+      "fix": "Lift the value into the token block"
+    },
+    {
+      "gate": "48",
+      "grade": "FAIL",
+      "tier": "floor",
+      "file": "frontend\\src\\styles\\admin-staff.css",
+      "line": 29,
+      "evidence": "colour literal #ecfdf5 outside tokens (--staff-success-bg on html:root[data-app-surface='s…)",
+      "fix": "Lift the value into the token block"
+    },
+    {
+      "gate": "48",
+      "grade": "FAIL",
+      "tier": "floor",
+      "file": "frontend\\src\\styles\\admin-staff.css",
+      "line": 30,
+      "evidence": "colour literal #a7dfc3 outside tokens (--staff-success-border on html:root[data-app-surface='s…)",
+      "fix": "Lift the value into the token block"
+    },
+    {
+      "gate": "48",
+      "grade": "FAIL",
+      "tier": "floor",
+      "file": "frontend\\src\\styles\\admin-staff.css",
+      "line": 31,
+      "evidence": "colour literal #92400e outside tokens (--staff-warning-ink on html:root[data-app-surface='s…)",
+      "fix": "Lift the value into the token block"
+    },
+    {
+      "gate": "48",
+      "grade": "FAIL",
+      "tier": "floor",
+      "file": "frontend\\src\\styles\\admin-staff.css",
+      "line": 32,
+      "evidence": "colour literal #fffbeb outside tokens (--staff-warning-bg on html:root[data-app-surface='s…)",
+      "fix": "Lift the value into the token block"
+    },
+    {
+      "gate": "48",
+      "grade": "FAIL",
+      "tier": "floor",
+      "file": "frontend\\src\\styles\\admin-staff.css",
+      "line": 33,
+      "evidence": "colour literal #e8cd8f outside tokens (--staff-warning-border on html:root[data-app-surface='s…)",
+      "fix": "Lift the value into the token block"
+    },
+    {
+      "gate": "48",
+      "grade": "FAIL",
+      "tier": "floor",
+      "file": "frontend\\src\\styles\\admin-staff.css",
+      "line": 34,
+      "evidence": "colour literal #3730a3 outside tokens (--staff-info-ink on html:root[data-app-surface='s…)",
+      "fix": "Lift the value into the token block"
+    },
+    {
+      "gate": "48",
+      "grade": "FAIL",
+      "tier": "floor",
+      "file": "frontend\\src\\styles\\admin-staff.css",
+      "line": 35,
+      "evidence": "colour literal #eef2ff outside tokens (--staff-info-bg on html:root[data-app-surface='s…)",
+      "fix": "Lift the value into the token block"
+    },
+    {
+      "gate": "48",
+      "grade": "FAIL",
+      "tier": "floor",
+      "file": "frontend\\src\\styles\\admin-staff.css",
+      "line": 36,
+      "evidence": "colour literal #c7cef5 outside tokens (--staff-info-border on html:root[data-app-surface='s…)",
+      "fix": "Lift the value into the token block"
+    },
+    {
+      "gate": "48",
+      "grade": "FAIL",
+      "tier": "floor",
+      "file": "frontend\\src\\styles\\admin-staff.css",
+      "line": 37,
+      "evidence": "colour literal #991b1b outside tokens (--staff-danger-ink on html:root[data-app-surface='s…)",
+      "fix": "Lift the value into the token block"
+    },
+    {
+      "gate": "48",
+      "grade": "FAIL",
+      "tier": "floor",
+      "file": "frontend\\src\\styles\\admin-staff.css",
+      "line": 38,
+      "evidence": "colour literal #fef2f2 outside tokens (--staff-danger-bg on html:root[data-app-surface='s…)",
+      "fix": "Lift the value into the token block"
+    },
+    {
+      "gate": "48",
+      "grade": "FAIL",
+      "tier": "floor",
+      "file": "frontend\\src\\styles\\admin-staff.css",
+      "line": 39,
+      "evidence": "colour literal #efb7bd outside tokens (--staff-danger-border on html:root[data-app-surface='s…)",
+      "fix": "Lift the value into the token block"
+    },
+    {
+      "gate": "48",
+      "grade": "FAIL",
+      "tier": "floor",
+      "file": "frontend\\src\\styles\\admin-staff.css",
+      "line": 40,
+      "evidence": "colour literal #047857 outside tokens (--staff-chart-income on html:root[data-app-surface='s…)",
+      "fix": "Lift the value into the token block"
+    },
+    {
+      "gate": "48",
+      "grade": "FAIL",
+      "tier": "floor",
+      "file": "frontend\\src\\styles\\admin-staff.css",
+      "line": 41,
+      "evidence": "colour literal #be123c outside tokens (--staff-chart-expense on html:root[data-app-surface='s…)",
+      "fix": "Lift the value into the token block"
+    },
+    {
+      "gate": "48",
+      "grade": "FAIL",
+      "tier": "floor",
+      "file": "frontend\\src\\styles\\admin-staff.css",
+      "line": 42,
+      "evidence": "colour literal #1d4ed8 outside tokens (--staff-chart-difference on html:root[data-app-surface='s…)",
+      "fix": "Lift the value into the token block"
+    },
+    {
+      "gate": "48",
+      "grade": "FAIL",
+      "tier": "floor",
+      "file": "frontend\\src\\styles\\admin-staff.css",
+      "line": 43,
+      "evidence": "colour literal #6d28d9 outside tokens (--staff-chart-cumulative on html:root[data-app-surface='s…)",
+      "fix": "Lift the value into the token block"
+    },
+    {
+      "gate": "48",
+      "grade": "FAIL",
+      "tier": "floor",
+      "file": "frontend\\src\\styles\\admin-staff.css",
+      "line": 71,
+      "evidence": "colour literal rgb(0 0 0 / 16%) outside tokens (--modal-shadow on html:root[data-app-surface='s…)",
+      "fix": "Lift the value into the token block"
+    },
+    {
+      "gate": "48",
+      "grade": "FAIL",
+      "tier": "floor",
+      "file": "frontend\\src\\styles\\admin-staff.css",
+      "line": 104,
+      "evidence": "colour literal #9ca8ff outside tokens (--staff-link on :root.dark[data-app-surface='…)",
+      "fix": "Lift the value into the token block"
+    },
+    {
+      "gate": "48",
+      "grade": "FAIL",
+      "tier": "floor",
+      "file": "frontend\\src\\styles\\admin-staff.css",
+      "line": 105,
+      "evidence": "colour literal #252841 outside tokens (--staff-selection on :root.dark[data-app-surface='…)",
+      "fix": "Lift the value into the token block"
+    },
+    {
+      "gate": "48",
+      "grade": "FAIL",
+      "tier": "floor",
+      "file": "frontend\\src\\styles\\admin-staff.css",
+      "line": 106,
+      "evidence": "colour literal #86efac outside tokens (--staff-success-ink on :root.dark[data-app-surface='…)",
+      "fix": "Lift the value into the token block"
+    },
+    {
+      "gate": "48",
+      "grade": "FAIL",
+      "tier": "floor",
+      "file": "frontend\\src\\styles\\admin-staff.css",
+      "line": 107,
+      "evidence": "colour literal #17372c outside tokens (--staff-success-bg on :root.dark[data-app-surface='…)",
+      "fix": "Lift the value into the token block"
+    },
+    {
+      "gate": "48",
+      "grade": "FAIL",
+      "tier": "floor",
+      "file": "frontend\\src\\styles\\admin-staff.css",
+      "line": 108,
+      "evidence": "colour literal #386c53 outside tokens (--staff-success-border on :root.dark[data-app-surface='…)",
+      "fix": "Lift the value into the token block"
+    },
+    {
+      "gate": "48",
+      "grade": "FAIL",
+      "tier": "floor",
+      "file": "frontend\\src\\styles\\admin-staff.css",
+      "line": 109,
+      "evidence": "colour literal #fcd34d outside tokens (--staff-warning-ink on :root.dark[data-app-surface='…)",
+      "fix": "Lift the value into the token block"
+    },
+    {
+      "gate": "48",
+      "grade": "FAIL",
+      "tier": "floor",
+      "file": "frontend\\src\\styles\\admin-staff.css",
+      "line": 110,
+      "evidence": "colour literal #392d1a outside tokens (--staff-warning-bg on :root.dark[data-app-surface='…)",
+      "fix": "Lift the value into the token block"
+    },
+    {
+      "gate": "48",
+      "grade": "FAIL",
+      "tier": "floor",
+      "file": "frontend\\src\\styles\\admin-staff.css",
+      "line": 111,
+      "evidence": "colour literal #786038 outside tokens (--staff-warning-border on :root.dark[data-app-surface='…)",
+      "fix": "Lift the value into the token block"
+    },
+    {
+      "gate": "48",
+      "grade": "FAIL",
+      "tier": "floor",
+      "file": "frontend\\src\\styles\\admin-staff.css",
+      "line": 112,
+      "evidence": "colour literal #c7d2fe outside tokens (--staff-info-ink on :root.dark[data-app-surface='…)",
+      "fix": "Lift the value into the token block"
+    },
+    {
+      "gate": "48",
+      "grade": "FAIL",
+      "tier": "floor",
+      "file": "frontend\\src\\styles\\admin-staff.css",
+      "line": 113,
+      "evidence": "colour literal #232641 outside tokens (--staff-info-bg on :root.dark[data-app-surface='…)",
+      "fix": "Lift the value into the token block"
+    },
+    {
+      "gate": "48",
+      "grade": "FAIL",
+      "tier": "floor",
+      "file": "frontend\\src\\styles\\admin-staff.css",
+      "line": 114,
+      "evidence": "colour literal #535b8e outside tokens (--staff-info-border on :root.dark[data-app-surface='…)",
+      "fix": "Lift the value into the token block"
+    },
+    {
+      "gate": "48",
+      "grade": "FAIL",
+      "tier": "floor",
+      "file": "frontend\\src\\styles\\admin-staff.css",
+      "line": 115,
+      "evidence": "colour literal #fca5a5 outside tokens (--staff-danger-ink on :root.dark[data-app-surface='…)",
+      "fix": "Lift the value into the token block"
+    },
+    {
+      "gate": "48",
+      "grade": "FAIL",
+      "tier": "floor",
+      "file": "frontend\\src\\styles\\admin-staff.css",
+      "line": 116,
+      "evidence": "colour literal #3c1d24 outside tokens (--staff-danger-bg on :root.dark[data-app-surface='…)",
+      "fix": "Lift the value into the token block"
+    },
+    {
+      "gate": "48",
+      "grade": "FAIL",
+      "tier": "floor",
+      "file": "frontend\\src\\styles\\admin-staff.css",
+      "line": 117,
+      "evidence": "colour literal #87434e outside tokens (--staff-danger-border on :root.dark[data-app-surface='…)",
+      "fix": "Lift the value into the token block"
+    },
+    {
+      "gate": "48",
+      "grade": "FAIL",
+      "tier": "floor",
+      "file": "frontend\\src\\styles\\admin-staff.css",
+      "line": 118,
+      "evidence": "colour literal #34d399 outside tokens (--staff-chart-income on :root.dark[data-app-surface='…)",
+      "fix": "Lift the value into the token block"
+    },
+    {
+      "gate": "48",
+      "grade": "FAIL",
+      "tier": "floor",
+      "file": "frontend\\src\\styles\\admin-staff.css",
+      "line": 119,
+      "evidence": "colour literal #fb7185 outside tokens (--staff-chart-expense on :root.dark[data-app-surface='…)",
+      "fix": "Lift the value into the token block"
+    },
+    {
+      "gate": "48",
+      "grade": "FAIL",
+      "tier": "floor",
+      "file": "frontend\\src\\styles\\admin-staff.css",
+      "line": 120,
+      "evidence": "colour literal #60a5fa outside tokens (--staff-chart-difference on :root.dark[data-app-surface='…)",
+      "fix": "Lift the value into the token block"
+    },
+    {
+      "gate": "48",
+      "grade": "FAIL",
+      "tier": "floor",
+      "file": "frontend\\src\\styles\\admin-staff.css",
+      "line": 121,
+      "evidence": "colour literal #a78bfa outside tokens (--staff-chart-cumulative on :root.dark[data-app-surface='…)",
+      "fix": "Lift the value into the token block"
+    },
+    {
+      "gate": "48",
+      "grade": "FAIL",
+      "tier": "floor",
+      "file": "frontend\\src\\styles\\admin-staff.css",
+      "line": 122,
+      "evidence": "colour literal rgb(0 0 0 / 40%) outside tokens (--modal-shadow on :root.dark[data-app-surface='…)",
+      "fix": "Lift the value into the token block"
+    },
+    {
+      "gate": "48",
+      "grade": "FAIL",
+      "tier": "floor",
+      "file": "frontend\\src\\styles\\admin-staff.css",
+      "line": 876,
+      "evidence": "colour literal rgb(0 0 0 / 45%) outside tokens (background on .staff-drawer-overlay)",
+      "fix": "Lift the value into the token block"
+    },
+    {
+      "gate": "48",
+      "grade": "FAIL",
+      "tier": "floor",
+      "file": "frontend\\src\\styles\\customer.css",
+      "line": 11,
+      "evidence": "colour literal #de2147 outside tokens (--customer-primary on .customer-tokens)",
+      "fix": "Lift the value into the token block"
+    },
+    {
+      "gate": "48",
+      "grade": "FAIL",
+      "tier": "floor",
+      "file": "frontend\\src\\styles\\customer.css",
+      "line": 12,
+      "evidence": "colour literal #c91c41 outside tokens (--customer-primary-hover on .customer-tokens)",
+      "fix": "Lift the value into the token block"
+    },
+    {
+      "gate": "48",
+      "grade": "FAIL",
+      "tier": "floor",
+      "file": "frontend\\src\\styles\\customer.css",
+      "line": 13,
+      "evidence": "colour literal #bc173c outside tokens (--customer-primary-active on .customer-tokens)",
+      "fix": "Lift the value into the token block"
+    },
+    {
+      "gate": "48",
+      "grade": "FAIL",
+      "tier": "floor",
+      "file": "frontend\\src\\styles\\customer.css",
+      "line": 14,
+      "evidence": "colour literal #ffd1da outside tokens (--customer-primary-disabled on .customer-tokens)",
+      "fix": "Lift the value into the token block"
+    },
+    {
+      "gate": "48",
+      "grade": "FAIL",
+      "tier": "floor",
+      "file": "frontend\\src\\styles\\customer.css",
+      "line": 15,
+      "evidence": "colour literal #c13515 outside tokens (--customer-error on .customer-tokens)",
+      "fix": "Lift the value into the token block"
+    },
+    {
+      "gate": "48",
+      "grade": "FAIL",
+      "tier": "floor",
+      "file": "frontend\\src\\styles\\customer.css",
+      "line": 16,
+      "evidence": "colour literal #b32505 outside tokens (--customer-error-hover on .customer-tokens)",
+      "fix": "Lift the value into the token block"
+    },
+    {
+      "gate": "48",
+      "grade": "FAIL",
+      "tier": "floor",
+      "file": "frontend\\src\\styles\\customer.css",
+      "line": 17,
+      "evidence": "colour literal #222222 outside tokens (--customer-ink on .customer-tokens)",
+      "fix": "Lift the value into the token block"
+    },
+    {
+      "gate": "48",
+      "grade": "FAIL",
+      "tier": "floor",
+      "file": "frontend\\src\\styles\\customer.css",
+      "line": 18,
+      "evidence": "colour literal #3f3f3f outside tokens (--customer-body on .customer-tokens)",
+      "fix": "Lift the value into the token block"
+    },
+    {
+      "gate": "48",
+      "grade": "FAIL",
+      "tier": "floor",
+      "file": "frontend\\src\\styles\\customer.css",
+      "line": 19,
+      "evidence": "colour literal #6a6a6a outside tokens (--customer-muted on .customer-tokens)",
+      "fix": "Lift the value into the token block"
+    },
+    {
+      "gate": "48",
+      "grade": "FAIL",
+      "tier": "floor",
+      "file": "frontend\\src\\styles\\customer.css",
+      "line": 20,
+      "evidence": "colour literal #737373 outside tokens (--customer-muted-soft on .customer-tokens)",
+      "fix": "Lift the value into the token block"
+    },
+    {
+      "gate": "48",
+      "grade": "FAIL",
+      "tier": "floor",
+      "file": "frontend\\src\\styles\\customer.css",
+      "line": 21,
+      "evidence": "colour literal #ffffff outside tokens (--customer-canvas on .customer-tokens)",
+      "fix": "Lift the value into the token block"
+    },
+    {
+      "gate": "48",
+      "grade": "FAIL",
+      "tier": "floor",
+      "file": "frontend\\src\\styles\\customer.css",
+      "line": 22,
+      "evidence": "colour literal #f7f7f7 outside tokens (--customer-surface-soft on .customer-tokens)",
+      "fix": "Lift the value into the token block"
+    },
+    {
+      "gate": "48",
+      "grade": "FAIL",
+      "tier": "floor",
+      "file": "frontend\\src\\styles\\customer.css",
+      "line": 23,
+      "evidence": "colour literal #f2f2f2 outside tokens (--customer-surface-strong on .customer-tokens)",
+      "fix": "Lift the value into the token block"
+    },
+    {
+      "gate": "48",
+      "grade": "FAIL",
+      "tier": "floor",
+      "file": "frontend\\src\\styles\\customer.css",
+      "line": 24,
+      "evidence": "colour literal #dddddd outside tokens (--customer-hairline on .customer-tokens)",
+      "fix": "Lift the value into the token block"
+    },
+    {
+      "gate": "48",
+      "grade": "FAIL",
+      "tier": "floor",
+      "file": "frontend\\src\\styles\\customer.css",
+      "line": 25,
+      "evidence": "colour literal #ebebeb outside tokens (--customer-hairline-soft on .customer-tokens)",
+      "fix": "Lift the value into the token block"
+    },
+    {
+      "gate": "48",
+      "grade": "FAIL",
+      "tier": "floor",
+      "file": "frontend\\src\\styles\\customer.css",
+      "line": 26,
+      "evidence": "colour literal #c1c1c1 outside tokens (--customer-border-strong on .customer-tokens)",
+      "fix": "Lift the value into the token block"
+    },
+    {
+      "gate": "48",
+      "grade": "FAIL",
+      "tier": "floor",
+      "file": "frontend\\src\\styles\\customer.css",
+      "line": 27,
+      "evidence": "colour literal #ffffff outside tokens (--customer-on-primary on .customer-tokens)",
+      "fix": "Lift the value into the token block"
+    },
+    {
+      "gate": "48",
+      "grade": "FAIL",
+      "tier": "floor",
+      "file": "frontend\\src\\styles\\customer.css",
+      "line": 41,
+      "evidence": "colour literal rgba(0, 0, 0, 0.02) outside tokens (--customer-shadow on .customer-tokens)",
+      "fix": "Lift the value into the token block"
+    },
+    {
+      "gate": "48",
+      "grade": "FAIL",
+      "tier": "floor",
+      "file": "frontend\\src\\styles\\customer.css",
+      "line": 41,
+      "evidence": "colour literal rgba(0, 0, 0, 0.04) outside tokens (--customer-shadow on .customer-tokens)",
+      "fix": "Lift the value into the token block"
+    },
+    {
+      "gate": "48",
+      "grade": "FAIL",
+      "tier": "floor",
+      "file": "frontend\\src\\styles\\customer.css",
+      "line": 41,
+      "evidence": "colour literal rgba(0, 0, 0, 0.1) outside tokens (--customer-shadow on .customer-tokens)",
+      "fix": "Lift the value into the token block"
+    },
+    {
+      "gate": "F3",
+      "grade": "WARN",
+      "tier": "finish",
+      "file": "frontend\\src\\styles\\admin-staff.css",
+      "line": 289,
+      "evidence": "no text-wrap: balance on any display head (3 head rule(s), e.g. :root[data-app-surface='staff']…)",
+      "fix": "Add text-wrap: balance to h1/h2-level heads"
+    },
+    {
+      "gate": "24b",
+      "grade": "NOTE",
+      "tier": "reflex",
+      "file": "frontend\\src\\styles\\admin-staff.css",
+      "line": 270,
+      "evidence": "padding: 6px 32px 6px 12px (off the 4px scale) on :root[data-app-surface='staff'] [data-ui='native-select']",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "NOTE",
+      "tier": "reflex",
+      "file": "frontend\\src\\styles\\admin-staff.css",
+      "line": 491,
+      "evidence": "padding: 6px (off the 4px scale) on :root[data-app-surface='staff'] .staff-icon-action",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "NOTE",
+      "tier": "reflex",
+      "file": "frontend\\src\\styles\\admin-staff.css",
+      "line": 507,
+      "evidence": "padding-block: 5px (off the 4px scale) on .staff-small-disclosure",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "NOTE",
+      "tier": "reflex",
+      "file": "frontend\\src\\styles\\admin-staff.css",
+      "line": 802,
+      "evidence": "margin-bottom: 6px (off the 4px scale) on .staff-nav-label",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "NOTE",
+      "tier": "reflex",
+      "file": "frontend\\src\\styles\\admin-staff.css",
+      "line": 818,
+      "evidence": "padding: 6px 32px 6px 10px (off the 4px scale) on .staff-season select",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "NOTE",
+      "tier": "reflex",
+      "file": "frontend\\src\\styles\\admin-staff.css",
+      "line": 832,
+      "evidence": "gap: 10px (off the 4px scale) on .staff-profile-link",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "NOTE",
+      "tier": "reflex",
+      "file": "frontend\\src\\styles\\admin-staff.css",
+      "line": 852,
+      "evidence": "padding: 1px 6px (off the 4px scale) on .staff-role",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "NOTE",
+      "tier": "reflex",
+      "file": "frontend\\src\\styles\\admin-staff.css",
+      "line": 941,
+      "evidence": "padding-right: 46px (off the 4px scale) on :root[data-app-surface='staff'] [data-ui='date-trigger']",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "NOTE",
+      "tier": "reflex",
+      "file": "frontend\\src\\styles\\admin-staff.css",
+      "line": 944,
+      "evidence": "padding-right: 46px (off the 4px scale) on :root[data-app-surface='staff'] [data-ui='search-input'] input",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "NOTE",
+      "tier": "reflex",
+      "file": "frontend\\src\\styles\\customer.css",
+      "line": 133,
+      "evidence": "padding: 14px 24px (off the 4px scale) on .customer-button",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "NOTE",
+      "tier": "reflex",
+      "file": "frontend\\src\\styles\\customer.css",
+      "line": 176,
+      "evidence": "padding: 13px 23px (off the 4px scale) on .customer-button--secondary",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "NOTE",
+      "tier": "reflex",
+      "file": "frontend\\src\\styles\\customer.css",
+      "line": 208,
+      "evidence": "padding: 10px 20px (off the 4px scale) on .customer-button--pill",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "NOTE",
+      "tier": "reflex",
+      "file": "frontend\\src\\styles\\customer.css",
+      "line": 224,
+      "evidence": "padding: 14px 12px (off the 4px scale) on .customer-ui .customer-control, :root.dark .customer-ui .customer-control",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "NOTE",
+      "tier": "reflex",
+      "file": "frontend\\src\\styles\\customer.css",
+      "line": 243,
+      "evidence": "padding: 13px 11px (off the 4px scale) on .customer-ui .customer-control:focus, :root.dark .customer-ui .customer-contr…",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "NOTE",
+      "tier": "reflex",
+      "file": "frontend\\src\\styles\\customer.css",
+      "line": 272,
+      "evidence": "padding-right: 39px (off the 4px scale) on .customer-ui select.customer-control:focus, :root.dark .customer-ui select.c…",
+      "fix": "Use the 4px spacing scale"
+    }
+  ]
+}

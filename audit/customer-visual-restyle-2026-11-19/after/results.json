@@ -1,0 +1,70 @@
+{
+  "screenshots": [
+    {
+      "name": "orders-bookings",
+      "width": 1440,
+      "route": "/account/orders?tab=bookings",
+      "overflow": false,
+      "headings": [
+        "Đơn của tôi",
+        "14 đơn chụp ảnh",
+        "Kỷ yếu Sân trường"
+      ]
+    },
+    {
+      "name": "orders-bookings",
+      "width": 390,
+      "route": "/account/orders?tab=bookings",
+      "overflow": false,
+      "headings": [
+        "Đơn của tôi",
+        "14 đơn chụp ảnh",
+        "Kỷ yếu Sân trường"
+      ]
+    },
+    {
+      "name": "orders-concepts",
+      "width": 1440,
+      "route": "/account/orders?tab=concepts",
+      "overflow": false,
+      "headings": [
+        "Đơn của tôi",
+        "0 đơn chụp concept"
+      ]
+    },
+    {
+      "name": "orders-concepts",
+      "width": 390,
+      "route": "/account/orders?tab=concepts",
+      "overflow": false,
+      "headings": [
+        "Đơn của tôi",
+        "0 đơn chụp concept"
+      ]
+    },
+    {
+      "name": "orders-rentals",
+      "width": 1440,
+      "route": "/account/orders?tab=rentals",
+      "overflow": false,
+      "headings": [
+        "Đơn của tôi",
+        "6 đơn thuê trang phục",
+        "Bộ bà ba xanh lá nhạt"
+      ]
+    },
+    {
+      "name": "orders-rentals",
+      "width": 390,
+      "route": "/account/orders?tab=rentals",
+      "overflow": false,
+      "headings": [
+        "Đơn của tôi",
+        "6 đơn thuê trang phục",
+        "Bộ bà ba xanh lá nhạt"
+      ]
+    }
+  ],
+  "errors": [],
+  "blockedMutations": []
+}

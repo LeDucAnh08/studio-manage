@@ -1,0 +1,78 @@
+{
+  "date": "2026-11-25",
+  "scope": "Implemented and enabled locally; no production deployment",
+  "versions": {
+    "bullmq": "5.81.6",
+    "ioredis": "5.11.1",
+    "redisLocal": "7.0.15 (WSL)"
+  },
+  "queues": [
+    "email",
+    "maintenance",
+    "album-sync"
+  ],
+  "backend": {
+    "tests": 97,
+    "pass": 97,
+    "fail": 0,
+    "skipped": 0,
+    "log": "backend-final.log",
+    "providers": "fake",
+    "mongo": "disposable replica set",
+    "redisPort": 6386
+  },
+  "frontend": {
+    "passed": 13,
+    "failed": 0,
+    "log": "frontend-tests.log"
+  },
+  "checks": {
+    "backendBuild": true,
+    "frontendBuild": true,
+    "changedFrontendLint": true,
+    "frontendTypeScript": true,
+    "gitDiffWhitespace": true,
+    "browserMockedApi": {
+      "passed": true,
+      "api": "mocked",
+      "browser": "Chromium",
+      "desktop": "1365x1000",
+      "mobile": "390x844",
+      "states": [
+        "pending",
+        "running",
+        "failed",
+        "succeeded"
+      ],
+      "draftPreserved": true,
+      "sessionStopsPolling": true,
+      "noHorizontalOverflow": true,
+      "consoleErrors": []
+    },
+    "mainConfigurationAndDataPreserved": true,
+    "workerPid": 23508,
+    "liveHealth": "admin 200; photographer/customer 403; failed jobs 0"
+  },
+  "report": {
+    "path": "C:\\Users\\Admin\\Downloads\\Đồ án 2026\\Bao cao Yume Studio\\Bao_cao_do_an_Yume_Studio_v05.docx",
+    "pages": 22,
+    "renderedAndAllPagesVisuallyReviewed": true,
+    "blackHeadings": true,
+    "structuralVerification": true
+  },
+  "limits": [
+    "Full backend suite was not run.",
+    "Browser used real components with mocked API, not full end-to-end through backend.",
+    "Docker/VPS not run; current deployment uses WSL Redis and native Node/MongoDB.",
+    "No real provider fault injection or test messages on studio_db.",
+    "Existing workspace dependency audit has 95 advisories, including two critical; no queue dependency-chain advisories at audit time."
+  ],
+  "correctedDuringVerification": [
+    "Queue fixture reservation.expiresAt",
+    "Legacy accountant role in rental test fixture replaced by admin (ID 1)",
+    "Test preload isolates queue mode and providers from local .env"
+  ],
+  "testEnvironmentNotes": [
+    "Earlier sandboxed Redis-restart test could not restart WSL and was stopped; final elevated isolated test run passed all 97 checks."
+  ]
+}

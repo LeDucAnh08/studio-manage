@@ -1,0 +1,138 @@
+{
+  "screens": [
+    {
+      "width": 1440,
+      "route": "/portfolio",
+      "overflow": false,
+      "headings": [
+        {
+          "text": "Lưu giữ thanh xuânqua từng khung hình",
+          "size": "48px",
+          "weight": "600"
+        },
+        {
+          "text": "Mỗi bộ ảnh là một câu chuyện",
+          "size": "28px",
+          "weight": "500"
+        },
+        {
+          "text": "Chuẩn bị ngày kỷ yếu cùng Yume",
+          "size": "28px",
+          "weight": "500"
+        },
+        {
+          "text": "Lớp đã chụp cùng Yume nói gì?",
+          "size": "28px",
+          "weight": "500"
+        }
+      ],
+      "sections": [
+        {
+          "top": 80,
+          "height": 736
+        },
+        {
+          "top": 816,
+          "height": 788
+        },
+        {
+          "top": 1604,
+          "height": 377
+        },
+        {
+          "top": 1981,
+          "height": 438
+        }
+      ],
+      "missingImages": 0,
+      "heroImageTop": 144,
+      "logoWidth": 48,
+      "mosaicCount": 12,
+      "imageStates": [
+        "loaded",
+        "loaded",
+        "loaded",
+        "loaded",
+        "loaded",
+        "loaded",
+        "loaded",
+        "loaded",
+        "loaded",
+        "loaded",
+        "loaded",
+        "loaded",
+        "loaded",
+        "loaded",
+        "loaded"
+      ]
+    },
+    {
+      "width": 390,
+      "route": "/portfolio",
+      "overflow": false,
+      "headings": [
+        {
+          "text": "Lưu giữ thanh xuânqua từng khung hình",
+          "size": "36px",
+          "weight": "600"
+        },
+        {
+          "text": "Mỗi bộ ảnh là một câu chuyện",
+          "size": "24px",
+          "weight": "500"
+        },
+        {
+          "text": "Chuẩn bị ngày kỷ yếu cùng Yume",
+          "size": "24px",
+          "weight": "500"
+        },
+        {
+          "text": "Lớp đã chụp cùng Yume nói gì?",
+          "size": "24px",
+          "weight": "500"
+        }
+      ],
+      "sections": [
+        {
+          "top": 80,
+          "height": 930
+        },
+        {
+          "top": 1010,
+          "height": 995
+        },
+        {
+          "top": 2005,
+          "height": 661
+        },
+        {
+          "top": 2665,
+          "height": 860
+        }
+      ],
+      "missingImages": 0,
+      "heroImageTop": 426,
+      "logoWidth": 48,
+      "mosaicCount": 12,
+      "imageStates": [
+        "loaded",
+        "loaded",
+        "loaded",
+        "loaded",
+        "loaded",
+        "loaded",
+        "loaded",
+        "loaded",
+        "loaded",
+        "loaded",
+        "loaded",
+        "loaded",
+        "loaded",
+        "loaded",
+        "loaded"
+      ]
+    }
+  ],
+  "errors": [],
+  "blockedMutations": []
+}

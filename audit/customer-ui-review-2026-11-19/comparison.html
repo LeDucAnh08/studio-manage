@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="vi">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Yume — cải tiến giao diện khách hàng</title>
+<style>
+:root{--ink:#222;--muted:#626262;--canvas:#f7f7f7;--line:#ddd;--paper:#fff;color-scheme:light}*{box-sizing:border-box}body{margin:0;padding:32px;background:var(--canvas);color:var(--ink);font:16px/1.5 system-ui,sans-serif}main{max-width:1500px;margin:auto}h1{font-size:28px;font-weight:600}h2{font-size:22px;font-weight:600;margin-top:48px}p{color:var(--muted)}a{color:inherit}a:focus-visible{outline:2px solid currentColor;outline-offset:4px}.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;align-items:start}figure{margin:0;min-width:0}figcaption{padding-block:8px;font-weight:600}img{display:block;width:100%;height:auto;border:1px solid var(--line);background:var(--paper)}.phone img{max-width:390px;margin:auto}@media(max-width:700px){body{padding:16px}.pair{grid-template-columns:minmax(0,1fr)}}
+</style>
+<main>
+<h1>Yume Studio — giao diện khách hàng</h1>
+<p>Audit và polish ngày 19/11/2026. <a href="REPORT.md">Đọc báo cáo và kết quả kiểm chứng</a></p>
+<h2>Đơn của tôi trên điện thoại</h2>
+<div class="pair phone"><figure><figcaption>Trước</figcaption><img src="before/orders-bookings-390.png" alt="Đơn của tôi trước, tab xuống hai hàng"></figure><figure><figcaption>Sau</figcaption><img src="after/orders-bookings-390.png" alt="Đơn của tôi sau, tab một hàng và vùng chọn trung tính"></figure></div>
+<h2>Thanh toán ở 320px</h2>
+<p>Ảnh dùng dữ liệu kiểm thử cô lập. QR và thông tin ngân hàng trong ảnh không dùng để thanh toán.</p>
+<div class="pair phone"><figure><figcaption>Trước</figcaption><img src="before/payment-fixture-320.png" alt="Thanh toán trước, chữ phụ nhỏ"></figure><figure><figcaption>Sau</figcaption><img src="after/payment-fixture-320.png" alt="Thanh toán sau, chữ rõ hơn và nút sao chép 44px"></figure></div>
+<h2>Thanh toán trên desktop</h2>
+<div class="pair"><figure><figcaption>Trước</figcaption><img src="before/payment-fixture-1440.png" alt="Thanh toán desktop trước"></figure><figure><figcaption>Sau</figcaption><img src="after/payment-fixture-1440.png" alt="Thanh toán desktop sau"></figure></div>
+<h2>Luồng concept đã kiểm chứng</h2>
+<div class="pair phone"><figure><figcaption>Lịch trống thực tế</figcaption><img src="after/concept-time-390.png" alt="Chọn ngày và giờ từ lịch trống thật"></figure><figure><figcaption>Thông tin buổi chụp</figcaption><img src="after/concept-preparation-390.png" alt="Màn chuẩn bị gộp với input 16px trên điện thoại"></figure></div>
+</main></html>

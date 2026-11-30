@@ -1,0 +1,188 @@
+{
+  "users": [
+    {
+      "_id": "4eccb948568e6a2593d03d4d",
+      "username": "ctv.khanhvy",
+      "roles": [
+        4
+      ]
+    },
+    {
+      "_id": "6520baeacdf2c381d58e7e29",
+      "username": "sale.ngocan",
+      "roles": [
+        2
+      ]
+    },
+    {
+      "_id": "3a6f559e49bb68af8ad5d3f4",
+      "username": "sale.tuonglinh",
+      "roles": [
+        2
+      ]
+    }
+  ],
+  "references": [
+    {
+      "collection": "users",
+      "id": "6520baeacdf2c381d58e7e29",
+      "fields": [
+        "_id"
+      ]
+    },
+    {
+      "collection": "users",
+      "id": "3a6f559e49bb68af8ad5d3f4",
+      "fields": [
+        "_id"
+      ]
+    },
+    {
+      "collection": "users",
+      "id": "4eccb948568e6a2593d03d4d",
+      "fields": [
+        "_id"
+      ]
+    },
+    {
+      "collection": "customers",
+      "id": "8e0b43aaa33a7d949b9c703a",
+      "fields": [
+        "createdBy"
+      ]
+    },
+    {
+      "collection": "customers",
+      "id": "3dc6449b647bf73e9677b378",
+      "fields": [
+        "createdBy"
+      ]
+    },
+    {
+      "collection": "customers",
+      "id": "4a0c23f1c3df826d860c9f8d",
+      "fields": [
+        "createdBy"
+      ]
+    },
+    {
+      "collection": "customers",
+      "id": "865e197d71aadd7a27e4997b",
+      "fields": [
+        "createdBy"
+      ]
+    },
+    {
+      "collection": "customers",
+      "id": "d18a921bdbbfb37e9a75d011",
+      "fields": [
+        "createdBy"
+      ]
+    },
+    {
+      "collection": "customers",
+      "id": "df6b67081fa8a7cc058809d2",
+      "fields": [
+        "createdBy"
+      ]
+    },
+    {
+      "collection": "customers",
+      "id": "a839a4a172941299171ec8e1",
+      "fields": [
+        "createdBy"
+      ]
+    },
+    {
+      "collection": "customers",
+      "id": "fce70d9869a47648687b8cf6",
+      "fields": [
+        "createdBy"
+      ]
+    },
+    {
+      "collection": "customers",
+      "id": "59c6322ef942cfefe40df482",
+      "fields": [
+        "createdBy"
+      ]
+    },
+    {
+      "collection": "customers",
+      "id": "fce14025224b365f941738f1",
+      "fields": [
+        "createdBy"
+      ]
+    },
+    {
+      "collection": "customers",
+      "id": "8a406156aa80ac4c27f98b86",
+      "fields": [
+        "createdBy"
+      ]
+    },
+    {
+      "collection": "customers",
+      "id": "3191398881cb9b5137d402c1",
+      "fields": [
+        "createdBy"
+      ]
+    },
+    {
+      "collection": "customers",
+      "id": "c5e5e71e60f4fa4671cffbf7",
+      "fields": [
+        "createdBy"
+      ]
+    },
+    {
+      "collection": "customers",
+      "id": "ec6c11203b187924c92e35ff",
+      "fields": [
+        "createdBy"
+      ]
+    },
+    {
+      "collection": "customers",
+      "id": "4c5a212c816f4daa775f4a74",
+      "fields": [
+        "createdBy"
+      ]
+    },
+    {
+      "collection": "customers",
+      "id": "c73df459a81a5f0352f83839",
+      "fields": [
+        "createdBy"
+      ]
+    },
+    {
+      "collection": "customers",
+      "id": "f105682813e1d87f2bf5857f",
+      "fields": [
+        "createdBy"
+      ]
+    },
+    {
+      "collection": "customers",
+      "id": "2faa9cba18848d665ba99566",
+      "fields": [
+        "createdBy"
+      ]
+    },
+    {
+      "collection": "customers",
+      "id": "0cdb57046bba37900b1c7523",
+      "fields": [
+        "createdBy"
+      ]
+    },
+    {
+      "collection": "customers",
+      "id": "24a82d8573583e94b6815da7",
+      "fields": [
+        "createdBy"
+      ]
+    }
+  ]
+}

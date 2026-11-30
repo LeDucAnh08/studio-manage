@@ -1,0 +1,15 @@
+{
+  "passed": true,
+  "measurements": {
+    "size": "M",
+    "heightCm": 165.5,
+    "weightKg": 55.2
+  },
+  "oneStepBack": true,
+  "arrows": true,
+  "noUnderlines": true,
+  "yearbookDesktopMobile": true,
+  "noCostumeCatalogRequests": true,
+  "noOrdersCreated": true,
+  "errors": []
+}

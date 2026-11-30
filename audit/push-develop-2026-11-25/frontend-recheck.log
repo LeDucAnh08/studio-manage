@@ -1,0 +1,17 @@
+
+ RUN  v2.1.9 C:/Users/Admin/studio-manage/frontend
+
+Browserslist: browsers data (caniuse-lite) is 7 months old. Please run:
+  npx update-browserslist-db@latest
+  Why you should do it regularly: https://github.com/browserslist/update-db#readme
+stderr | src/components/Layout/Breadcrumbs.test.tsx > layout breadcrumbs > renders a customer detail breadcrumb above the admin page content
+⚠️ React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_starttransition.
+⚠️ React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_relativesplatpath.
+
+ ✓ src/components/Layout/Breadcrumbs.test.tsx (2 tests) 280ms
+
+ Test Files  1 passed (1)
+      Tests  2 passed (2)
+   Start at  14:39:43
+   Duration  16.95s (transform 2.16s, setup 700ms, collect 11.54s, tests 280ms, environment 2.20s, prepare 190ms)
+

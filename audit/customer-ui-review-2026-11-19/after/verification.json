@@ -1,0 +1,98 @@
+{
+  "responsive": [
+    {
+      "route": "/account/orders?tab=bookings",
+      "width": 320,
+      "overflow": false
+    },
+    {
+      "route": "/account/orders?tab=bookings",
+      "width": 390,
+      "overflow": false
+    },
+    {
+      "route": "/account/orders?tab=bookings",
+      "width": 768,
+      "overflow": false
+    },
+    {
+      "route": "/account/orders?tab=bookings",
+      "width": 1024,
+      "overflow": false
+    },
+    {
+      "route": "/account/orders?tab=bookings",
+      "width": 1440,
+      "overflow": false
+    },
+    {
+      "route": "/account/bookings/new",
+      "width": 320,
+      "overflow": false
+    },
+    {
+      "route": "/account/bookings/new",
+      "width": 390,
+      "overflow": false
+    },
+    {
+      "route": "/account/bookings/new",
+      "width": 768,
+      "overflow": false
+    },
+    {
+      "route": "/account/bookings/new",
+      "width": 1024,
+      "overflow": false
+    },
+    {
+      "route": "/account/bookings/new",
+      "width": 1440,
+      "overflow": false
+    },
+    {
+      "route": "/costumes?receiveDate=2026-12-01&returnDate=2026-12-02",
+      "width": 320,
+      "overflow": false
+    },
+    {
+      "route": "/costumes?receiveDate=2026-12-01&returnDate=2026-12-02",
+      "width": 390,
+      "overflow": false
+    },
+    {
+      "route": "/costumes?receiveDate=2026-12-01&returnDate=2026-12-02",
+      "width": 768,
+      "overflow": false
+    },
+    {
+      "route": "/costumes?receiveDate=2026-12-01&returnDate=2026-12-02",
+      "width": 1024,
+      "overflow": false
+    },
+    {
+      "route": "/costumes?receiveDate=2026-12-01&returnDate=2026-12-02",
+      "width": 1440,
+      "overflow": false
+    }
+  ],
+  "errors": [],
+  "blockedMutations": [],
+  "filterContrast": [
+    {
+      "selected": false,
+      "color": "rgb(34, 34, 34)",
+      "background": "rgb(247, 247, 247)",
+      "ratio": 14.850998569680886
+    },
+    {
+      "selected": true,
+      "color": "rgb(255, 255, 255)",
+      "background": "rgb(34, 34, 34)",
+      "ratio": 15.909984431773273
+    }
+  ],
+  "mobileTabs": "one row; ArrowRight and Enter activate rentals and update URL",
+  "mobileNotifications": "fits 320px viewport",
+  "status": "passed"
+}

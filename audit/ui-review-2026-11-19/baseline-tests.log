@@ -1,0 +1,77 @@
+
+ RUN  v2.1.9 C:/Users/Admin/studio-manage/audit/ui-review-2026-11-19/baseline
+
+stderr | src/pages/StaffFinanceDashboard.test.tsx > Dashboard, finance and reports rollout > shows the approved receipts-only admin dashboard and same-period user growth
+⚠️ React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_starttransition.
+⚠️ React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_relativesplatpath.
+
+ ❯ src/pages/StaffFinanceDashboard.test.tsx (9 tests | 1 failed) 5513ms
+   ✓ Dashboard, finance and reports rollout > shows the approved receipts-only admin dashboard and same-period user growth 1147ms
+   ✓ Dashboard, finance and reports rollout > does not expose finance or admin filters to a photographer 477ms
+   × Dashboard, finance and reports rollout > shows a retry rather than a permanent loader after dashboard failure 129ms
+     → expected last "spy" call to have been called with [ { userId: undefined, …(1) } ]
+   ✓ Dashboard, finance and reports rollout > preserves refund edit permission for role 0 676ms
+   ✓ Dashboard, finance and reports rollout > preserves refund edit permission for role 5 342ms
+   ✓ Dashboard, finance and reports rollout > renders unchanged summary totals inside the table footer and validates the payment form 1316ms
+   ✓ Dashboard, finance and reports rollout > preserves report money values, URL date range, service filter, reference links and pagination 751ms
+   ✓ Dashboard, finance and reports rollout > retains inventory units, over-capacity warnings and sample search parameters 445ms
+stderr | src/components/Layout/Breadcrumbs.test.tsx > layout breadcrumbs > renders a customer detail breadcrumb above the admin page content
+⚠️ React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_starttransition.
+⚠️ React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_relativesplatpath.
+
+ ❯ src/components/Layout/Breadcrumbs.test.tsx (2 tests | 1 failed) 420ms
+   × layout breadcrumbs > renders a customer detail breadcrumb above the admin page content 356ms
+     → expect(element).toHaveTextContent()
+
+Expected element to have text content:
+  Chi tiết khách hàng
+Received:
+  Khách hàngChi tiết lớp học
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 2 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/pages/StaffFinanceDashboard.test.tsx > Dashboard, finance and reports rollout > shows a retry rather than a permanent loader after dashboard failure
+AssertionError: expected last "spy" call to have been called with [ { userId: undefined, …(1) } ]
+
+- Expected
++ Received
+
+  Array [
+    Object {
+-     "season": "season-1",
+      "userId": undefined,
+    },
+  ]
+
+ ❯ src/pages/StaffFinanceDashboard.test.tsx:323:25
+    321|     fireEvent.click(screen.getByRole('button', { name: 'Thử lại' }));
+    322|     await screen.findByRole('heading', { level: 1 });
+    323|     expect(mocks.stats).toHaveBeenLastCalledWith({ userId: undefined, …
+       |                         ^
+    324|   });
+    325|   it.each([
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/2]⎯
+
+ FAIL  src/components/Layout/Breadcrumbs.test.tsx > layout breadcrumbs > renders a customer detail breadcrumb above the admin page content
+Error: expect(element).toHaveTextContent()
+
+Expected element to have text content:
+  Chi tiết khách hàng
+Received:
+  Khách hàngChi tiết lớp học
+ ❯ src/components/Layout/Breadcrumbs.test.tsx:27:24
+     25|     const breadcrumb = screen.getByRole('navigation', { name: 'Đường d…
+     26|     expect(breadcrumb).toHaveTextContent('Khách hàng');
+     27|     expect(breadcrumb).toHaveTextContent('Chi tiết khách hàng');
+       |                        ^
+     28|     expect(screen.getByRole('link', { name: 'Khách hàng' })).toHaveAtt…
+     29|     expect(breadcrumb.compareDocumentPosition(screen.getByText('Nội du…
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[2/2]⎯
+
+ Test Files  2 failed (2)
+      Tests  2 failed | 9 passed (11)
+   Start at  11:41:58
+   Duration  37.45s (transform 16.10s, setup 2.41s, collect 48.42s, tests 5.93s, environment 10.74s, prepare 1.14s)
+

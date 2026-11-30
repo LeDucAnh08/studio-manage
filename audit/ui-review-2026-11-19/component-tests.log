@@ -1,0 +1,26 @@
+
+ RUN  v2.1.9 C:/Users/Admin/studio-manage/frontend
+
+Browserslist: browsers data (caniuse-lite) is 7 months old. Please run:
+  npx update-browserslist-db@latest
+  Why you should do it regularly: https://github.com/browserslist/update-db#readme
+ ✓ src/components/ui/staff-patterns.test.tsx (8 tests) 1504ms
+   ✓ Staff form and table patterns > returns focus to the opener of a controlled modal without a Radix Trigger 873ms
+stderr | src/components/Layout/StaffScope.test.tsx > Staff theme route boundary > scopes portals at the root, cleans up on customer navigation and reapplies on return
+⚠️ React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_starttransition.
+⚠️ React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_relativesplatpath.
+
+ ✓ src/components/Layout/StaffScope.test.tsx (1 test) 258ms
+stderr | src/components/Layout/Sidebar.test.tsx > Sidebar navigation > shows user management once inside Customers for admin role 0
+⚠️ React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_starttransition.
+⚠️ React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_relativesplatpath.
+
+ ✓ src/components/Layout/Sidebar.test.tsx (21 tests) 2163ms
+   ✓ Sidebar navigation > shows user management once inside Customers for admin role 0 361ms
+ ✓ src/components/ui/data-table-keyboard.test.tsx (1 test) 290ms
+
+ Test Files  4 passed (4)
+      Tests  31 passed (31)
+   Start at  11:55:08
+   Duration  36.52s (transform 7.53s, setup 3.93s, collect 41.04s, tests 4.21s, environment 12.89s, prepare 971ms)
+

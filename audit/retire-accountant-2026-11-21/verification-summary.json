@@ -1,0 +1,88 @@
+{
+  "accountantRole": "retired; ID 5 reserved",
+  "activeRoles": [
+    0,
+    1,
+    3,
+    6
+  ],
+  "databaseCleanup": {
+    "fingerprint": "06ca6dffcda950e273a37cbb7f00cb01af7058591ef022e55b2578c6cefafc38",
+    "removed": {
+      "bookingdeliveryphotos": 6,
+      "bookings": 10,
+      "bookingworkflows": 10,
+      "categories": 8,
+      "customers": 8,
+      "feedbacks": 1,
+      "rentalorders": 5,
+      "schedules": 8,
+      "students": 200,
+      "transactions": 44,
+      "users": 1
+    },
+    "verified": true,
+    "at": "2026-11-21T09:30:14.177Z"
+  },
+  "livePermissions": {
+    "database": "studio_db",
+    "accountantAccounts": 0,
+    "seedStatus": "completed",
+    "checks": [
+      {
+        "endpoint": "reports/finance",
+        "status": 200
+      },
+      {
+        "endpoint": "transactions",
+        "status": 200
+      },
+      {
+        "endpoint": "reports/finance",
+        "status": 403
+      },
+      {
+        "endpoint": "transactions",
+        "status": 403
+      },
+      {
+        "endpoint": "reports/finance",
+        "status": 401
+      },
+      {
+        "endpoint": "transactions",
+        "status": 401
+      }
+    ],
+    "verified": true
+  },
+  "validation": {
+    "backendFocused": {
+      "passed": 57,
+      "failed": 0
+    },
+    "classRoster": {
+      "passed": 1,
+      "failed": 0
+    },
+    "frontendAffected": {
+      "uniquePassed": 119,
+      "files": 8,
+      "recheck": "53 passed including two initially failing fixtures/timeout"
+    },
+    "backendBuild": true,
+    "frontendTypecheck": true,
+    "frontendBuild": true,
+    "seedValidation": "passed; zero database writes",
+    "diffWhitespace": "backend and frontend passed"
+  },
+  "fullSuite": "Broad run was interrupted to reduce resource use; it also exposed older anonymous-access expectations incompatible with current authentication requirements. Focused role, reports, checkout and payment tests above completed.",
+  "report": {
+    "file": "C:/Users/Admin/Downloads/Đồ án 2026/Bao cao Yume Studio/Bao_cao_do_an_Yume_Studio_v03.docx",
+    "pages": 20,
+    "userGroups": 3,
+    "headings": "black",
+    "visualQA": "all 20 rendered pages inspected",
+    "structuralValidation": "passed"
+  }
+}

@@ -1,0 +1,1442 @@
+
+ RUN  v2.1.9 C:/Users/Admin/studio-manage/frontend
+
+Browserslist: browsers data (caniuse-lite) is 7 months old. Please run:
+  npx update-browserslist-db@latest
+  Why you should do it regularly: https://github.com/browserslist/update-db#readme
+stderr | src/pages/StaffFinanceDashboard.test.tsx > Dashboard, finance and reports rollout > shows the approved receipts-only admin dashboard and same-period user growth
+⚠️ React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_starttransition.
+⚠️ React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_relativesplatpath.
+
+stderr | src/pages/DailyRentalPricing.test.tsx > date-first daily rental form > opens restored order data in review and preserves later edits through reload
+⚠️ React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_starttransition.
+⚠️ React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_relativesplatpath.
+
+stderr | src/pages/StaffFinanceDashboard.test.tsx > Dashboard, finance and reports rollout > renders unchanged summary totals inside the table footer and validates the payment form
+ReferenceError: ResizeObserver is not defined
+    at file:///C:/Users/Admin/studio-manage/node_modules/@radix-ui/react-use-size/src/use-size.tsx:14:30
+    at commitHookEffectListMount (C:\Users\Admin\studio-manage\node_modules\react-dom\cjs\react-dom.development.js:23189:26)
+    at commitLayoutEffectOnFiber (C:\Users\Admin\studio-manage\node_modules\react-dom\cjs\react-dom.development.js:23312:15)
+    at commitLayoutMountEffects_complete (C:\Users\Admin\studio-manage\node_modules\react-dom\cjs\react-dom.development.js:24727:9)
+    at commitLayoutEffects_begin (C:\Users\Admin\studio-manage\node_modules\react-dom\cjs\react-dom.development.js:24713:7)
+    at commitLayoutEffects (C:\Users\Admin\studio-manage\node_modules\react-dom\cjs\react-dom.development.js:24651:3)
+    at commitRootImpl (C:\Users\Admin\studio-manage\node_modules\react-dom\cjs\react-dom.development.js:26862:5)
+    at commitRoot (C:\Users\Admin\studio-manage\node_modules\react-dom\cjs\react-dom.development.js:26721:5)
+    at performSyncWorkOnRoot (C:\Users\Admin\studio-manage\node_modules\react-dom\cjs\react-dom.development.js:26156:3)
+    at flushSyncCallbacks (C:\Users\Admin\studio-manage\node_modules\react-dom\cjs\react-dom.development.js:12042:22)
+The above error occurred in the <CheckboxBubbleInput> component:
+
+    at file:///C:/Users/Admin/studio-manage/node_modules/@radix-ui/react-checkbox/dist/index.mjs:196:6
+    at Provider (file:///C:/Users/Admin/studio-manage/node_modules/@radix-ui/react-context/dist/index.mjs:27:15)
+    at CheckboxProvider (file:///C:/Users/Admin/studio-manage/node_modules/@radix-ui/react-checkbox/dist/index.mjs:19:5)
+    at file:///C:/Users/Admin/studio-manage/node_modules/@radix-ui/react-checkbox/dist/index.mjs:126:7
+    at C:\Users\Admin\studio-manage\frontend\src\components\ui\checkbox.tsx:11:54
+    at label
+    at Controller (file:///C:/Users/Admin/studio-manage/node_modules/react-hook-form/dist/index.esm.mjs:560:37)
+    at div
+    at div
+    at form
+    at div
+    at div
+    at file:///C:/Users/Admin/studio-manage/node_modules/@radix-ui/react-primitive/dist/index.mjs:28:13
+    at file:///C:/Users/Admin/studio-manage/node_modules/@radix-ui/react-dismissable-layer/dist/index.mjs:24:7
+    at file:///C:/Users/Admin/studio-manage/node_modules/@radix-ui/react-slot/dist/index.mjs:33:13
+    at file:///C:/Users/Admin/studio-manage/node_modules/@radix-ui/react-slot/dist/index.mjs:9:13
+    at file:///C:/Users/Admin/studio-manage/node_modules/@radix-ui/react-primitive/dist/index.mjs:28:13
+    at file:///C:/Users/Admin/studio-manage/node_modules/@radix-ui/react-focus-scope/dist/index.mjs:15:5
+    at file:///C:/Users/Admin/studio-manage/node_modules/@radix-ui/react-dialog/dist/index.mjs:206:13
+    at file:///C:/Users/Admin/studio-manage/node_modules/@radix-ui/react-dialog/dist/index.mjs:132:58
+    at Presence (file:///C:/Users/Admin/studio-manage/node_modules/@radix-ui/react-presence/dist/index.mjs:19:11)
+    at file:///C:/Users/Admin/studio-manage/node_modules/@radix-ui/react-dialog/dist/index.mjs:123:64
+    at file:///C:/Users/Admin/studio-manage/node_modules/@radix-ui/react-slot/dist/index.mjs:33:13
+    at file:///C:/Users/Admin/studio-manage/node_modules/@radix-ui/react-slot/dist/index.mjs:9:13
+    at file:///C:/Users/Admin/studio-manage/node_modules/@radix-ui/react-primitive/dist/index.mjs:28:13
+    at file:///C:/Users/Admin/studio-manage/node_modules/@radix-ui/react-portal/dist/index.mjs:11:22
+    at Presence (file:///C:/Users/Admin/studio-manage/node_modules/@radix-ui/react-presence/dist/index.mjs:19:11)
+    at Provider (file:///C:/Users/Admin/studio-manage/node_modules/@radix-ui/react-context/dist/index.mjs:27:15)
+    at DialogPortal (file:///C:/Users/Admin/studio-manage/node_modules/@radix-ui/react-dialog/dist/index.mjs:85:11)
+    at C:\Users\Admin\studio-manage\frontend\src\components\ui\dialog.tsx:36:59
+    at Provider (file:///C:/Users/Admin/studio-manage/node_modules/@radix-ui/react-context/dist/index.mjs:27:15)
+    at Dialog (file:///C:/Users/Admin/studio-manage/node_modules/@radix-ui/react-dialog/dist/index.mjs:25:5)
+    at Modal (C:\Users\Admin\studio-manage\frontend\src\components\ui\modal.tsx:14:3)
+    at div
+    at FinancePage (C:\Users\Admin\studio-manage\frontend\src\pages\FinancePage.tsx:42:42)
+    at Router (C:\Users\Admin\studio-manage\node_modules\react-router\dist\umd\react-router.development.js:1207:17)
+    at MemoryRouter (C:\Users\Admin\studio-manage\node_modules\react-router\dist\umd\react-router.development.js:1101:7)
+    at Provider (file:///C:/Users/Admin/studio-manage/node_modules/react-redux/dist/react-redux.mjs:875:11)
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://reactjs.org/link/error-boundaries to learn more about error boundaries.
+
+ ❯ src/pages/StaffFinanceDashboard.test.tsx (9 tests | 4 failed) 2191ms
+   ✓ Dashboard, finance and reports rollout > shows the approved receipts-only admin dashboard and same-period user growth 541ms
+   × Dashboard, finance and reports rollout > shows a retry rather than a permanent loader after dashboard failure 55ms
+     → expected last "spy" call to have been called with [ { userId: undefined, …(1) } ]
+   × Dashboard, finance and reports rollout > preserves refund edit permission for role 0 195ms
+     → expect(element).toBeDisabled()
+
+Received element is not disabled:
+  <button
+  aria-checked="false"
+  aria-label="Đã hoàn tiền: 15/10/2026 · Tiền chụp · 500.000 ₫"
+  class="peer h-4 w-4 shrink-0 rounded-sm border border-primary shadow focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring disabled:cursor-not-allowed disabled:opacity-50 data-[state=checked]:bg-primary data-[state=checked]:text-primary-foreground"
+  data-state="unchecked"
+  role="checkbox"
+  type="button"
+  value="on"
+/>
+   × Dashboard, finance and reports rollout > preserves refund edit permission for role 5 109ms
+     → expect(element).toBeEnabled()
+
+Received element is not enabled:
+  <button
+  aria-checked="false"
+  aria-label="Đã hoàn tiền: 15/10/2026 · Tiền chụp · 500.000 ₫"
+  class="peer h-4 w-4 shrink-0 rounded-sm border border-primary shadow focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring disabled:cursor-not-allowed disabled:opacity-50 data-[state=checked]:bg-primary data-[state=checked]:text-primary-foreground"
+  data-disabled=""
+  data-state="unchecked"
+  disabled=""
+  role="checkbox"
+  type="button"
+  value="on"
+/>
+   × Dashboard, finance and reports rollout > renders unchanged summary totals inside the table footer and validates the payment form 364ms
+     → ResizeObserver is not defined
+   ✓ Dashboard, finance and reports rollout > preserves report money values, URL date range, service filter, reference links and pagination 403ms
+stderr | src/components/customer/CustomerHeader.test.tsx > Customer shared navigation > keeps notifications next to the account control for a signed-in customer at /portfolio
+⚠️ React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_starttransition.
+⚠️ React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_relativesplatpath.
+
+ ✓ src/components/customer/CustomerHeader.test.tsx (30 tests) 1879ms
+ ✓ src/pages/DailyRentalPricing.test.tsx (32 tests) 7327ms
+   ✓ date-first daily rental form > opens restored order data in review and preserves later edits through reload 476ms
+   ✓ date-first daily rental form > uses a 30% advance and permits checkout without the old per-item security deposit 511ms
+   ✓ date-first daily rental form > adds a catalog model to an existing draft once, preserves prior quantities, and does not re-add a removed model after repricing 332ms
+   ✓ date-first daily rental form > allows submission by default and preserves guest login drafts (authenticated=true) 386ms
+   ✓ date-first daily rental form > edits the rental period inline, restores the new period and rechecks inventory without reducing quantities 361ms
+   ✓ date-first daily rental form > keeps item totals, quantity bounds and the submitted request in sync while editing multiple items 1211ms
+   ✓ staff costume inventory > filters costumes by category and restores all items when cleared 566ms
+   ✓ staff costume inventory > updates the daily price without overwriting legacy rental settings 362ms
+stderr | src/pages/BookingWorkflowListPage.test.tsx > unified photography workspace > shows new requests and progress without the admin notification section
+⚠️ React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_starttransition.
+⚠️ React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_relativesplatpath.
+
+ ✓ src/pages/BookingWorkflowListPage.test.tsx (10 tests) 1107ms
+   ✓ unified photography workspace > shows new requests and progress without the admin notification section 395ms
+stderr | src/pages/LoginPage.test.tsx > Login appearance preserves authentication and return contracts > explains the guard and resumes a shared link after signing in
+⚠️ React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_starttransition.
+⚠️ React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_relativesplatpath.
+
+ ✓ src/pages/LoginPage.test.tsx (14 tests) 1392ms
+   ✓ Login appearance preserves authentication and return contracts > explains the guard and resumes a shared link after signing in 387ms
+stderr | src/pages/RolesRetirement.test.tsx > Retired staff roles > offers only photographer requests, without requesting admin rights by default
+⚠️ React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_starttransition.
+⚠️ React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_relativesplatpath.
+
+ ✓ src/pages/RolesRetirement.test.tsx (2 tests) 559ms
+stderr | src/components/Layout/Sidebar.test.tsx > Sidebar navigation > shows user management once inside Customers for admin role 0
+⚠️ React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_starttransition.
+⚠️ React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_relativesplatpath.
+
+ ❯ src/components/Layout/Sidebar.test.tsx (21 tests | 2 failed) 1871ms
+   ✓ Sidebar navigation > shows user management once inside Customers for admin role 0 369ms
+   × Sidebar navigation > keeps only one group open and exposes the controlled panel to assistive technology 92ms
+     → Unable to find an accessible element with the role "button" and name "Khách hàng"
+
+Here are the accessible roles:
+
+  complementary:
+
+  Name "Điều hướng nội bộ":
+  [36m<aside[39m
+    [33maria-label[39m=[32m"Điều hướng nội bộ"[39m
+    [33mclass[39m=[32m"staff-sidebar"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  paragraph:
+
+  Name "":
+  [36m<p />[39m
+
+  Name "":
+  [36m<p[39m
+    [33mclass[39m=[32m"truncate font-semibold"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  button:
+
+  Name "Chế độ giao diện":
+  [36m<button[39m
+    [33maria-expanded[39m=[32m"false"[39m
+    [33maria-haspopup[39m=[32m"menu"[39m
+    [33maria-label[39m=[32m"Chế độ giao diện"[39m
+    [33mclass[39m=[32m"staff-icon-button"[39m
+    [33mdata-state[39m=[32m"closed"[39m
+    [33mid[39m=[32m"radix-:r1t:"[39m
+    [33mtype[39m=[32m"button"[39m
+  [36m/>[39m
+
+  Name "Đăng xuất →":
+  [36m<button[39m
+    [33mclass[39m=[32m"staff-logout"[39m
+    [33mtype[39m=[32m"button"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  navigation:
+
+  Name "Chức năng nội bộ":
+  [36m<nav[39m
+    [33maria-label[39m=[32m"Chức năng nội bộ"[39m
+    [33mclass[39m=[32m"staff-sidebar__nav"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  combobox:
+
+  Name "Mùa chụp":
+  [36m<select[39m
+    [33mid[39m=[32m":r1s:"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  option:
+
+  Name "Tất cả mùa":
+  [36m<option[39m
+    [33mvalue[39m=[32m""[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  link:
+
+  Name "Lịch chụp":
+  [36m<a[39m
+    [33mclass[39m=[32m"staff-nav-item"[39m
+    [33mhref[39m=[32m"/schedules"[39m
+  [36m/>[39m
+
+  Name "Quản trị viên":
+  [36m<a[39m
+    [33mclass[39m=[32m"staff-profile-link"[39m
+    [33mhref[39m=[32m"/profile"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+
+Ignored nodes: comments, script, style
+[36m<body[39m
+  [33mstyle[39m=[32m""[39m
+[36m>[39m
+  [36m<div>[39m
+    [36m<aside[39m
+      [33maria-label[39m=[32m"Điều hướng nội bộ"[39m
+      [33mclass[39m=[32m"staff-sidebar"[39m
+    [36m>[39m
+      [36m<div[39m
+        [33mclass[39m=[32m"staff-sidebar__header"[39m
+      [36m>[39m
+        [36m<span[39m
+          [33maria-hidden[39m=[32m"true"[39m
+        [36m/>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"staff-brand"[39m
+        [36m>[39m
+          [0mYume Studio[0m
+          [36m<p>[39m
+            [0mQuản lý chụp ảnh[0m
+          [36m</p>[39m
+        [36m</div>[39m
+        [36m<button[39m
+          [33maria-expanded[39m=[32m"false"[39m
+          [33maria-haspopup[39m=[32m"menu"[39m
+          [33maria-label[39m=[32m"Chế độ giao diện"[39m
+          [33mclass[39m=[32m"staff-icon-button"[39m
+          [33mdata-state[39m=[32m"closed"[39m
+          [33mid[39m=[32m"radix-:r1t:"[39m
+          [33mtype[39m=[32m"button"[39m
+        [36m>[39m
+          [36m<svg[39m
+            [33maria-hidden[39m=[32m"true"[39m
+            [33mclass[39m=[32m"lucide lucide-sun"[39m
+            [33mfill[39m=[32m"none"[39m
+            [33mheight[39m=[32m"18"[39m
+            [33mstroke[39m=[32m"currentColor"[39m
+            [33mstroke-linecap[39m=[32m"round"[39m
+            [33mstroke-linejoin[39m=[32m"round"[39m
+            [33mstroke-width[39m=[32m"2"[39m
+            [33mviewBox[39m=[32m"0 0 24 24"[39m
+            [33mwidth[39m=[32m"18"[39m
+            [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+          [36m>[39m
+            [36m<circle[39m
+              [33mcx[39m=[32m"12"[39m
+              [33mcy[39m=[32m"12"[39m
+              [33mr[39m=[32m"4"[39m
+            [36m/>[39m
+            [36m<path[39m
+              [33md[39m=[32m"M12 2v2"[39m
+            [36m/>[39m
+            [36m<path[39m
+              [33md[39m=[32m"M12 20v2"[39m
+            [36m/>[39m
+            [36m<path[39m
+              [33md[39m=[32m"m4.93 4.93 1.41 1.41"[39m
+            [36m/>[39m
+            [36m<path[39m
+              [33md[39m=[32m"m17.66 17.66 1.41 1.41"[39m
+            [36m/>[39m
+            [36m<path[39m
+              [33md[39m=[32m"M2 12h2"[39m
+            [36m/>[39m
+            [36m<path[39m
+              [33md[39m=[32m"M20 12h2"[39m
+            [36m/>[39m
+            [36m<path[39m
+              [33md[39m=[32m"m6.34 17.66-1.41 1.41"[39m
+            [36m/>[39m
+            [36m<path[39m
+              [33md[39m=[32m"m19.07 4.93-1.41 1.41"[39m
+            [36m/>[39m
+          [36m</svg>[39m
+        [36m</button>[39m
+      [36m</div>[39m
+      [36m<nav[39m
+        [33maria-label[39m=[32m"Chức năng nội bộ"[39m
+        [33mclass[39m=[32m"staff-sidebar__nav"[39m
+      [36m>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"staff-season"[39m
+        [36m>[39m
+          [36m<label[39m
+            [33mclass[39m=[32m"staff-nav-label"[39m
+            [33mfor[39m=[32m":r1s:"[39m
+          [36m>[39m
+            [0mMùa chụp[0m
+          [36m</label>[39m
+          [36m<select[39m
+            [33mid[39m=[32m":r1s:"[39m
+          [36m>[39m
+            [36m<option[39m
+              [33mvalue[39m=[32m""[39m
+            [36m>[39m
+              [0mTất cả mùa[0m
+            [36m</option>[39m
+          [36m</select>[39m
+        [36m</div>[39m
+        [36m<a[39m
+          [33mclass[39m=[32m"staff-nav-item"[39m
+          [33mhref[39m=[32m"/schedules"[39m
+        [36m>[39m
+          [36m<span[39m
+            [33maria-hidden[39m=[32m"true"[39m
+          [36m>[39m
+            [36m<svg[39m
+              [33maria-hidden[39m=[32m"true"[39m
+              [33mclass[39m=[32m"lucide lucide-calendar h-4 w-4 shrink-0"[39m
+              [33mfill[39m=[32m"none"[39m
+              [33mheight[39m=[32m"24"[39m
+              [33mstroke[39m=[32m"currentColor"[39m
+              [33mstroke-linecap[39m=[32m"round"[39m
+              [33mstroke-linejoin[39m=[32m"round"[39m
+              [33mstroke-width[39m=[32m"2"[39m
+              [33mviewBox[39m=[32m"0 0 24 24"[39m
+              [33mwidth[39m=[32m"24"[39m
+              [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+            [36m>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M8 2v4"[39m
+              [36m/>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M16 2v4"[39m
+              [36m/>[39m
+              [36m<rect[39m
+                [33mheight[39m=[32m"18"[39m
+                [33mrx[39m=[32m"2"[39m
+                [33mwidth[39m=[32m"18"[39m
+                [33mx[39m=[32m"3"[39m
+                [33my[39m=[32m"4"[39m
+              [36m/>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M3 10h18"[39m
+              [36m/>[39m
+            [36m</svg>[39m
+          [36m</span>[39m
+          [0mLịch chụp[0m
+        [36m</a>[39m
+      [36m</nav>[39m
+      [36m<div[39m
+        [33mclass[39m=[32m"staff-sidebar__user"[39m
+      [36m>[39m
+        [36m<a[39m
+          [33mclass[39m=[32m"staff-profile-link"[39m
+          [33mhref[39m=[32m"/profile"[39m
+        [36m>[39m
+          [36m<span[39m
+            [33maria-hidden[39m=[32m"true"[39m
+            [33mclass[39m=[32m"staff-avatar"[39m
+          [36m>[39m
+            [0mQ[0m
+          [36m</span>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"min-w-0 flex-1"[39m
+          [36m>[39m
+            [36m<p[39m
+              [33mclass[39m=[32m"truncate font-semibold"[39m
+            [36m>[39m
+              [0mQuản trị viên[0m
+            [36m</p>[39m
+            [36m<span[39m
+              [33mclass[39m=[32m"staff-role"[39m
+            [36m/>[39m
+            [36m<span[39m
+              [33mclass[39m=[32m"staff-role"[39m
+            [36m/>[39m
+          [36m</div>[39m
+          [36m<svg[39m
+            [33maria-hidden[39m=[32m"true"[39m
+            [33mclass[39m=[32m"lucide lucide-circle-user"[39m
+            [33mfill[39m=[32m"none"[39m
+            [33mheight[39m=[32m"16"[39m
+            [33mstroke[39m=[32m"currentColor"[39m
+            [33mstroke-linecap[39m=[32m"round"[39m
+            [33mstroke-linejoin[39m=[32m"round"[39m
+            [33mstroke-width[39m=[32m"2"[39m
+            [33mviewBox[39m=[32m"0 0 24 24"[39m
+            [33mwidth[39m=[32m"16"[39m
+            [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+          [36m>[39m
+            [36m<circle[39m
+              [33mcx[39m=[32m"12"[39m
+              [33mcy[39m=[32m"12"[39m
+              [33mr[39m=[32m"10"[39m
+            [36m/>[39m
+            [36m<circle[39m
+              [33mcx[39m=[32m"12"[39m
+              [33mcy[39m=[32m"10"[39m
+              [33mr[39m=[32m"3"[39m
+            [36m/>[39m
+            [36m<path[39m
+              [33md[39m=[32m"M7 20.662V19a2 2 0 0 1 2-2h6a2 2 0 0 1 2 2v1.662"[39m
+            [36m/>[39m
+          [36m</svg>[39m
+        [36m</a>[39m
+        [36m<button[39m
+          [33mclass[39m=[32m"staff-logout"[39m
+          [33mtype[39m=[32m"button"[39m
+        [36m>[39m
+          [0mĐăng xuất →[0m
+        [36m</button>[39m
+      [36m</div>[39m
+    [36m</aside>[39m
+  [36m</div>[39m
+[36m</body>[39m
+   × Sidebar navigation > opens the group for the current route and scrolls its active link into view 72ms
+     → Unable to find an accessible element with the role "button" and name "Quản lý"
+
+Here are the accessible roles:
+
+  complementary:
+
+  Name "Điều hướng nội bộ":
+  [36m<aside[39m
+    [33maria-label[39m=[32m"Điều hướng nội bộ"[39m
+    [33mclass[39m=[32m"staff-sidebar"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  paragraph:
+
+  Name "":
+  [36m<p />[39m
+
+  Name "":
+  [36m<p[39m
+    [33mclass[39m=[32m"truncate font-semibold"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  button:
+
+  Name "Chế độ giao diện":
+  [36m<button[39m
+    [33maria-expanded[39m=[32m"false"[39m
+    [33maria-haspopup[39m=[32m"menu"[39m
+    [33maria-label[39m=[32m"Chế độ giao diện"[39m
+    [33mclass[39m=[32m"staff-icon-button"[39m
+    [33mdata-state[39m=[32m"closed"[39m
+    [33mid[39m=[32m"radix-:r20:"[39m
+    [33mtype[39m=[32m"button"[39m
+  [36m/>[39m
+
+  Name "Đăng xuất →":
+  [36m<button[39m
+    [33mclass[39m=[32m"staff-logout"[39m
+    [33mtype[39m=[32m"button"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  navigation:
+
+  Name "Chức năng nội bộ":
+  [36m<nav[39m
+    [33maria-label[39m=[32m"Chức năng nội bộ"[39m
+    [33mclass[39m=[32m"staff-sidebar__nav"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  combobox:
+
+  Name "Mùa chụp":
+  [36m<select[39m
+    [33mid[39m=[32m":r1v:"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  option:
+
+  Name "Tất cả mùa":
+  [36m<option[39m
+    [33mvalue[39m=[32m""[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  link:
+
+  Name "Lịch chụp":
+  [36m<a[39m
+    [33mclass[39m=[32m"staff-nav-item"[39m
+    [33mhref[39m=[32m"/schedules"[39m
+  [36m/>[39m
+
+  Name "Quản trị viên":
+  [36m<a[39m
+    [33mclass[39m=[32m"staff-profile-link"[39m
+    [33mhref[39m=[32m"/profile"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+
+Ignored nodes: comments, script, style
+[36m<body[39m
+  [33mstyle[39m=[32m""[39m
+[36m>[39m
+  [36m<div>[39m
+    [36m<aside[39m
+      [33maria-label[39m=[32m"Điều hướng nội bộ"[39m
+      [33mclass[39m=[32m"staff-sidebar"[39m
+    [36m>[39m
+      [36m<div[39m
+        [33mclass[39m=[32m"staff-sidebar__header"[39m
+      [36m>[39m
+        [36m<span[39m
+          [33maria-hidden[39m=[32m"true"[39m
+        [36m/>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"staff-brand"[39m
+        [36m>[39m
+          [0mYume Studio[0m
+          [36m<p>[39m
+            [0mQuản lý chụp ảnh[0m
+          [36m</p>[39m
+        [36m</div>[39m
+        [36m<button[39m
+          [33maria-expanded[39m=[32m"false"[39m
+          [33maria-haspopup[39m=[32m"menu"[39m
+          [33maria-label[39m=[32m"Chế độ giao diện"[39m
+          [33mclass[39m=[32m"staff-icon-button"[39m
+          [33mdata-state[39m=[32m"closed"[39m
+          [33mid[39m=[32m"radix-:r20:"[39m
+          [33mtype[39m=[32m"button"[39m
+        [36m>[39m
+          [36m<svg[39m
+            [33maria-hidden[39m=[32m"true"[39m
+            [33mclass[39m=[32m"lucide lucide-sun"[39m
+            [33mfill[39m=[32m"none"[39m
+            [33mheight[39m=[32m"18"[39m
+            [33mstroke[39m=[32m"currentColor"[39m
+            [33mstroke-linecap[39m=[32m"round"[39m
+            [33mstroke-linejoin[39m=[32m"round"[39m
+            [33mstroke-width[39m=[32m"2"[39m
+            [33mviewBox[39m=[32m"0 0 24 24"[39m
+            [33mwidth[39m=[32m"18"[39m
+            [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+          [36m>[39m
+            [36m<circle[39m
+              [33mcx[39m=[32m"12"[39m
+              [33mcy[39m=[32m"12"[39m
+              [33mr[39m=[32m"4"[39m
+            [36m/>[39m
+            [36m<path[39m
+              [33md[39m=[32m"M12 2v2"[39m
+            [36m/>[39m
+            [36m<path[39m
+              [33md[39m=[32m"M12 20v2"[39m
+            [36m/>[39m
+            [36m<path[39m
+              [33md[39m=[32m"m4.93 4.93 1.41 1.41"[39m
+            [36m/>[39m
+            [36m<path[39m
+              [33md[39m=[32m"m17.66 17.66 1.41 1.41"[39m
+            [36m/>[39m
+            [36m<path[39m
+              [33md[39m=[32m"M2 12h2"[39m
+            [36m/>[39m
+            [36m<path[39m
+              [33md[39m=[32m"M20 12h2"[39m
+            [36m/>[39m
+            [36m<path[39m
+              [33md[39m=[32m"m6.34 17.66-1.41 1.41"[39m
+            [36m/>[39m
+            [36m<path[39m
+              [33md[39m=[32m"m19.07 4.93-1.41 1.41"[39m
+            [36m/>[39m
+          [36m</svg>[39m
+        [36m</button>[39m
+      [36m</div>[39m
+      [36m<nav[39m
+        [33maria-label[39m=[32m"Chức năng nội bộ"[39m
+        [33mclass[39m=[32m"staff-sidebar__nav"[39m
+      [36m>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"staff-season"[39m
+        [36m>[39m
+          [36m<label[39m
+            [33mclass[39m=[32m"staff-nav-label"[39m
+            [33mfor[39m=[32m":r1v:"[39m
+          [36m>[39m
+            [0mMùa chụp[0m
+          [36m</label>[39m
+          [36m<select[39m
+            [33mid[39m=[32m":r1v:"[39m
+          [36m>[39m
+            [36m<option[39m
+              [33mvalue[39m=[32m""[39m
+            [36m>[39m
+              [0mTất cả mùa[0m
+            [36m</option>[39m
+          [36m</select>[39m
+        [36m</div>[39m
+        [36m<a[39m
+          [33mclass[39m=[32m"staff-nav-item"[39m
+          [33mhref[39m=[32m"/schedules"[39m
+        [36m>[39m
+          [36m<span[39m
+            [33maria-hidden[39m=[32m"true"[39m
+          [36m>[39m
+            [36m<svg[39m
+              [33maria-hidden[39m=[32m"true"[39m
+              [33mclass[39m=[32m"lucide lucide-calendar h-4 w-4 shrink-0"[39m
+              [33mfill[39m=[32m"none"[39m
+              [33mheight[39m=[32m"24"[39m
+              [33mstroke[39m=[32m"currentColor"[39m
+              [33mstroke-linecap[39m=[32m"round"[39m
+              [33mstroke-linejoin[39m=[32m"round"[39m
+              [33mstroke-width[39m=[32m"2"[39m
+              [33mviewBox[39m=[32m"0 0 24 24"[39m
+              [33mwidth[39m=[32m"24"[39m
+              [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+            [36m>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M8 2v4"[39m
+              [36m/>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M16 2v4"[39m
+              [36m/>[39m
+              [36m<rect[39m
+                [33mheight[39m=[32m"18"[39m
+                [33mrx[39m=[32m"2"[39m
+                [33mwidth[39m=[32m"18"[39m
+                [33mx[39m=[32m"3"[39m
+                [33my[39m=[32m"4"[39m
+              [36m/>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M3 10h18"[39m
+              [36m/>[39m
+            [36m</svg>[39m
+          [36m</span>[39m
+          [0mLịch chụp[0m
+        [36m</a>[39m
+      [36m</nav>[39m
+      [36m<div[39m
+        [33mclass[39m=[32m"staff-sidebar__user"[39m
+      [36m>[39m
+        [36m<a[39m
+          [33mclass[39m=[32m"staff-profile-link"[39m
+          [33mhref[39m=[32m"/profile"[39m
+        [36m>[39m
+          [36m<span[39m
+            [33maria-hidden[39m=[32m"true"[39m
+            [33mclass[39m=[32m"staff-avatar"[39m
+          [36m>[39m
+            [0mQ[0m
+          [36m</span>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"min-w-0 flex-1"[39m
+          [36m>[39m
+            [36m<p[39m
+              [33mclass[39m=[32m"truncate font-semibold"[39m
+            [36m>[39m
+              [0mQuản trị viên[0m
+            [36m</p>[39m
+            [36m<span[39m
+              [33mclass[39m=[32m"staff-role"[39m
+            [36m/>[39m
+            [36m<span[39m
+              [33mclass[39m=[32m"staff-role"[39m
+            [36m/>[39m
+          [36m</div>[39m
+          [36m<svg[39m
+            [33maria-hidden[39m=[32m"true"[39m
+            [33mclass[39m=[32m"lucide lucide-circle-user"[39m
+            [33mfill[39m=[32m"none"[39m
+            [33mheight[39m=[32m"16"[39m
+            [33mstroke[39m=[32m"currentColor"[39m
+            [33mstroke-linecap[39m=[32m"round"[39m
+            [33mstroke-linejoin[39m=[32m"round"[39m
+            [33mstroke-width[39m=[32m"2"[39m
+            [33mviewBox[39m=[32m"0 0 24 24"[39m
+            [33mwidth[39m=[32m"16"[39m
+            [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+          [36m>[39m
+            [36m<circle[39m
+              [33mcx[39m=[32m"12"[39m
+              [33mcy[39m=[32m"12"[39m
+              [33mr[39m=[32m"10"[39m
+            [36m/>[39m
+            [36m<circle[39m
+              [33mcx[39m=[32m"12"[39m
+              [33mcy[39m=[32m"10"[39m
+              [33mr[39m=[32m"3"[39m
+            [36m/>[39m
+            [36m<path[39m
+              [33md[39m=[32m"M7 20.662V19a2 2 0 0 1 2-2h6a2 2 0 0 1 2 2v1.662"[39m
+            [36m/>[39m
+          [36m</svg>[39m
+        [36m</a>[39m
+        [36m<button[39m
+          [33mclass[39m=[32m"staff-logout"[39m
+          [33mtype[39m=[32m"button"[39m
+        [36m>[39m
+          [0mĐăng xuất →[0m
+        [36m</button>[39m
+      [36m</div>[39m
+    [36m</aside>[39m
+  [36m</div>[39m
+[36m</body>[39m
+stderr | src/pages/PortfolioPage.test.tsx > Portfolio session navigation > removes all service links and both navigation menus when the session ends
+⚠️ React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_starttransition.
+⚠️ React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_relativesplatpath.
+
+ ✓ src/pages/PortfolioPage.test.tsx (1 test) 539ms
+   ✓ Portfolio session navigation > removes all service links and both navigation menus when the session ends 537ms
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 6 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/pages/StaffFinanceDashboard.test.tsx > Dashboard, finance and reports rollout > shows a retry rather than a permanent loader after dashboard failure
+AssertionError: expected last "spy" call to have been called with [ { userId: undefined, …(1) } ]
+
+- Expected
++ Received
+
+  Array [
+    Object {
+-     "season": "season-1",
+      "userId": undefined,
+    },
+  ]
+
+ ❯ src/pages/StaffFinanceDashboard.test.tsx:323:25
+    321|     fireEvent.click(screen.getByRole('button', { name: 'Thử lại' }));
+    322|     await screen.findByRole('heading', { level: 1 });
+    323|     expect(mocks.stats).toHaveBeenLastCalledWith({ userId: undefined, …
+       |                         ^
+    324|   });
+    325|   it.each([
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/6]⎯
+
+ FAIL  src/pages/StaffFinanceDashboard.test.tsx > Dashboard, finance and reports rollout > preserves refund edit permission for role 0
+Error: expect(element).toBeDisabled()
+
+Received element is not disabled:
+  <button
+  aria-checked="false"
+  aria-label="Đã hoàn tiền: 15/10/2026 · Tiền chụp · 500.000 ₫"
+  class="peer h-4 w-4 shrink-0 rounded-sm border border-primary shadow focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring disabled:cursor-not-allowed disabled:opacity-50 data-[state=checked]:bg-primary data-[state=checked]:text-primary-foreground"
+  data-state="unchecked"
+  role="checkbox"
+  type="button"
+  value="on"
+/>
+ ❯ src/pages/StaffFinanceDashboard.test.tsx:334:25
+    332|     const refund = within(table).getByRole('checkbox', { name: /Đã hoà…
+    333|     if (enabled) expect(refund).toBeEnabled();
+    334|     else expect(refund).toBeDisabled();
+       |                         ^
+    335|     expect(mocks.update).not.toHaveBeenCalled();
+    336|   });
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[2/6]⎯
+
+ FAIL  src/pages/StaffFinanceDashboard.test.tsx > Dashboard, finance and reports rollout > preserves refund edit permission for role 5
+Error: expect(element).toBeEnabled()
+
+Received element is not enabled:
+  <button
+  aria-checked="false"
+  aria-label="Đã hoàn tiền: 15/10/2026 · Tiền chụp · 500.000 ₫"
+  class="peer h-4 w-4 shrink-0 rounded-sm border border-primary shadow focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring disabled:cursor-not-allowed disabled:opacity-50 data-[state=checked]:bg-primary data-[state=checked]:text-primary-foreground"
+  data-disabled=""
+  data-state="unchecked"
+  disabled=""
+  role="checkbox"
+  type="button"
+  value="on"
+/>
+ ❯ src/pages/StaffFinanceDashboard.test.tsx:333:33
+    331|     const table = await screen.findByRole('table', { name: 'Danh sách …
+    332|     const refund = within(table).getByRole('checkbox', { name: /Đã hoà…
+    333|     if (enabled) expect(refund).toBeEnabled();
+       |                                 ^
+    334|     else expect(refund).toBeDisabled();
+    335|     expect(mocks.update).not.toHaveBeenCalled();
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[3/6]⎯
+
+ FAIL  src/pages/StaffFinanceDashboard.test.tsx > Dashboard, finance and reports rollout > renders unchanged summary totals inside the table footer and validates the payment form
+ReferenceError: ResizeObserver is not defined
+ ❯ ../node_modules/@radix-ui/react-use-size/src/use-size.tsx:14:30
+ ❯ commitHookEffectListMount ../node_modules/react-dom/cjs/react-dom.development.js:23189:26
+ ❯ commitLayoutEffectOnFiber ../node_modules/react-dom/cjs/react-dom.development.js:23312:15
+ ❯ commitLayoutMountEffects_complete ../node_modules/react-dom/cjs/react-dom.development.js:24727:9
+ ❯ commitLayoutEffects_begin ../node_modules/react-dom/cjs/react-dom.development.js:24713:7
+ ❯ commitLayoutEffects ../node_modules/react-dom/cjs/react-dom.development.js:24651:3
+ ❯ commitRootImpl ../node_modules/react-dom/cjs/react-dom.development.js:26862:5
+ ❯ commitRoot ../node_modules/react-dom/cjs/react-dom.development.js:26721:5
+ ❯ performSyncWorkOnRoot ../node_modules/react-dom/cjs/react-dom.development.js:26156:3
+ ❯ flushSyncCallbacks ../node_modules/react-dom/cjs/react-dom.development.js:12042:22
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[4/6]⎯
+
+ FAIL  src/components/Layout/Sidebar.test.tsx > Sidebar navigation > keeps only one group open and exposes the controlled panel to assistive technology
+TestingLibraryElementError: Unable to find an accessible element with the role "button" and name "Khách hàng"
+
+Here are the accessible roles:
+
+  complementary:
+
+  Name "Điều hướng nội bộ":
+  <aside
+    aria-label="Điều hướng nội bộ"
+    class="staff-sidebar"
+  />
+
+  --------------------------------------------------
+  paragraph:
+
+  Name "":
+  <p />
+
+  Name "":
+  <p
+    class="truncate font-semibold"
+  />
+
+  --------------------------------------------------
+  button:
+
+  Name "Chế độ giao diện":
+  <button
+    aria-expanded="false"
+    aria-haspopup="menu"
+    aria-label="Chế độ giao diện"
+    class="staff-icon-button"
+    data-state="closed"
+    id="radix-:r1t:"
+    type="button"
+  />
+
+  Name "Đăng xuất →":
+  <button
+    class="staff-logout"
+    type="button"
+  />
+
+  --------------------------------------------------
+  navigation:
+
+  Name "Chức năng nội bộ":
+  <nav
+    aria-label="Chức năng nội bộ"
+    class="staff-sidebar__nav"
+  />
+
+  --------------------------------------------------
+  combobox:
+
+  Name "Mùa chụp":
+  <select
+    id=":r1s:"
+  />
+
+  --------------------------------------------------
+  option:
+
+  Name "Tất cả mùa":
+  <option
+    value=""
+  />
+
+  --------------------------------------------------
+  link:
+
+  Name "Lịch chụp":
+  <a
+    class="staff-nav-item"
+    href="/schedules"
+  />
+
+  Name "Quản trị viên":
+  <a
+    class="staff-profile-link"
+    href="/profile"
+  />
+
+  --------------------------------------------------
+
+Ignored nodes: comments, script, style
+<body
+  style=""
+>
+  <div>
+    <aside
+      aria-label="Điều hướng nội bộ"
+      class="staff-sidebar"
+    >
+      <div
+        class="staff-sidebar__header"
+      >
+        <span
+          aria-hidden="true"
+        />
+        <div
+          class="staff-brand"
+        >
+          Yume Studio
+          <p>
+            Quản lý chụp ảnh
+          </p>
+        </div>
+        <button
+          aria-expanded="false"
+          aria-haspopup="menu"
+          aria-label="Chế độ giao diện"
+          class="staff-icon-button"
+          data-state="closed"
+          id="radix-:r1t:"
+          type="button"
+        >
+          <svg
+            aria-hidden="true"
+            class="lucide lucide-sun"
+            fill="none"
+            height="18"
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+            width="18"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <circle
+              cx="12"
+              cy="12"
+              r="4"
+            />
+            <path
+              d="M12 2v2"
+            />
+            <path
+              d="M12 20v2"
+            />
+            <path
+              d="m4.93 4.93 1.41 1.41"
+            />
+            <path
+              d="m17.66 17.66 1.41 1.41"
+            />
+            <path
+              d="M2 12h2"
+            />
+            <path
+              d="M20 12h2"
+            />
+            <path
+              d="m6.34 17.66-1.41 1.41"
+            />
+            <path
+              d="m19.07 4.93-1.41 1.41"
+            />
+          </svg>
+        </button>
+      </div>
+      <nav
+        aria-label="Chức năng nội bộ"
+        class="staff-sidebar__nav"
+      >
+        <div
+          class="staff-season"
+        >
+          <label
+            class="staff-nav-label"
+            for=":r1s:"
+          >
+            Mùa chụp
+          </label>
+          <select
+            id=":r1s:"
+          >
+            <option
+              value=""
+            >
+              Tất cả mùa
+            </option>
+          </select>
+        </div>
+        <a
+          class="staff-nav-item"
+          href="/schedules"
+        >
+          <span
+            aria-hidden="true"
+          >
+            <svg
+              aria-hidden="true"
+              class="lucide lucide-calendar h-4 w-4 shrink-0"
+              fill="none"
+              height="24"
+              stroke="currentColor"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+              viewBox="0 0 24 24"
+              width="24"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <path
+                d="M8 2v4"
+              />
+              <path
+                d="M16 2v4"
+              />
+              <rect
+                height="18"
+                rx="2"
+                width="18"
+                x="3"
+                y="4"
+              />
+              <path
+                d="M3 10h18"
+              />
+            </svg>
+          </span>
+          Lịch chụp
+        </a>
+      </nav>
+      <div
+        class="staff-sidebar__user"
+      >
+        <a
+          class="staff-profile-link"
+          href="/profile"
+        >
+          <span
+            aria-hidden="true"
+            class="staff-avatar"
+          >
+            Q
+          </span>
+          <div
+            class="min-w-0 flex-1"
+          >
+            <p
+              class="truncate font-semibold"
+            >
+              Quản trị viên
+            </p>
+            <span
+              class="staff-role"
+            />
+            <span
+              class="staff-role"
+            />
+          </div>
+          <svg
+            aria-hidden="true"
+            class="lucide lucide-circle-user"
+            fill="none"
+            height="16"
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+            width="16"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <circle
+              cx="12"
+              cy="12"
+              r="10"
+            />
+            <circle
+              cx="12"
+              cy="10"
+              r="3"
+            />
+            <path
+              d="M7 20.662V19a2 2 0 0 1 2-2h6a2 2 0 0 1 2 2v1.662"
+            />
+          </svg>
+        </a>
+        <button
+          class="staff-logout"
+          type="button"
+        >
+          Đăng xuất →
+        </button>
+      </div>
+    </aside>
+  </div>
+</body>
+ ❯ Object.getElementError ../node_modules/@testing-library/dom/dist/config.js:37:19
+ ❯ ../node_modules/@testing-library/dom/dist/query-helpers.js:76:38
+ ❯ ../node_modules/@testing-library/dom/dist/query-helpers.js:52:17
+ ❯ ../node_modules/@testing-library/dom/dist/query-helpers.js:95:19
+ ❯ src/components/Layout/Sidebar.test.tsx:252:30
+    250|     );
+    251| 
+    252|     const customers = screen.getByRole('button', { name: 'Khách hàng' …
+       |                              ^
+    253|     const manage = screen.getByRole('button', { name: 'Quản lý' });
+    254|     const customersPanel = document.getElementById(customers.getAttrib…
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[5/6]⎯
+
+ FAIL  src/components/Layout/Sidebar.test.tsx > Sidebar navigation > opens the group for the current route and scrolls its active link into view
+TestingLibraryElementError: Unable to find an accessible element with the role "button" and name "Quản lý"
+
+Here are the accessible roles:
+
+  complementary:
+
+  Name "Điều hướng nội bộ":
+  <aside
+    aria-label="Điều hướng nội bộ"
+    class="staff-sidebar"
+  />
+
+  --------------------------------------------------
+  paragraph:
+
+  Name "":
+  <p />
+
+  Name "":
+  <p
+    class="truncate font-semibold"
+  />
+
+  --------------------------------------------------
+  button:
+
+  Name "Chế độ giao diện":
+  <button
+    aria-expanded="false"
+    aria-haspopup="menu"
+    aria-label="Chế độ giao diện"
+    class="staff-icon-button"
+    data-state="closed"
+    id="radix-:r20:"
+    type="button"
+  />
+
+  Name "Đăng xuất →":
+  <button
+    class="staff-logout"
+    type="button"
+  />
+
+  --------------------------------------------------
+  navigation:
+
+  Name "Chức năng nội bộ":
+  <nav
+    aria-label="Chức năng nội bộ"
+    class="staff-sidebar__nav"
+  />
+
+  --------------------------------------------------
+  combobox:
+
+  Name "Mùa chụp":
+  <select
+    id=":r1v:"
+  />
+
+  --------------------------------------------------
+  option:
+
+  Name "Tất cả mùa":
+  <option
+    value=""
+  />
+
+  --------------------------------------------------
+  link:
+
+  Name "Lịch chụp":
+  <a
+    class="staff-nav-item"
+    href="/schedules"
+  />
+
+  Name "Quản trị viên":
+  <a
+    class="staff-profile-link"
+    href="/profile"
+  />
+
+  --------------------------------------------------
+
+Ignored nodes: comments, script, style
+<body
+  style=""
+>
+  <div>
+    <aside
+      aria-label="Điều hướng nội bộ"
+      class="staff-sidebar"
+    >
+      <div
+        class="staff-sidebar__header"
+      >
+        <span
+          aria-hidden="true"
+        />
+        <div
+          class="staff-brand"
+        >
+          Yume Studio
+          <p>
+            Quản lý chụp ảnh
+          </p>
+        </div>
+        <button
+          aria-expanded="false"
+          aria-haspopup="menu"
+          aria-label="Chế độ giao diện"
+          class="staff-icon-button"
+          data-state="closed"
+          id="radix-:r20:"
+          type="button"
+        >
+          <svg
+            aria-hidden="true"
+            class="lucide lucide-sun"
+            fill="none"
+            height="18"
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+            width="18"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <circle
+              cx="12"
+              cy="12"
+              r="4"
+            />
+            <path
+              d="M12 2v2"
+            />
+            <path
+              d="M12 20v2"
+            />
+            <path
+              d="m4.93 4.93 1.41 1.41"
+            />
+            <path
+              d="m17.66 17.66 1.41 1.41"
+            />
+            <path
+              d="M2 12h2"
+            />
+            <path
+              d="M20 12h2"
+            />
+            <path
+              d="m6.34 17.66-1.41 1.41"
+            />
+            <path
+              d="m19.07 4.93-1.41 1.41"
+            />
+          </svg>
+        </button>
+      </div>
+      <nav
+        aria-label="Chức năng nội bộ"
+        class="staff-sidebar__nav"
+      >
+        <div
+          class="staff-season"
+        >
+          <label
+            class="staff-nav-label"
+            for=":r1v:"
+          >
+            Mùa chụp
+          </label>
+          <select
+            id=":r1v:"
+          >
+            <option
+              value=""
+            >
+              Tất cả mùa
+            </option>
+          </select>
+        </div>
+        <a
+          class="staff-nav-item"
+          href="/schedules"
+        >
+          <span
+            aria-hidden="true"
+          >
+            <svg
+              aria-hidden="true"
+              class="lucide lucide-calendar h-4 w-4 shrink-0"
+              fill="none"
+              height="24"
+              stroke="currentColor"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+              viewBox="0 0 24 24"
+              width="24"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <path
+                d="M8 2v4"
+              />
+              <path
+                d="M16 2v4"
+              />
+              <rect
+                height="18"
+                rx="2"
+                width="18"
+                x="3"
+                y="4"
+              />
+              <path
+                d="M3 10h18"
+              />
+            </svg>
+          </span>
+          Lịch chụp
+        </a>
+      </nav>
+      <div
+        class="staff-sidebar__user"
+      >
+        <a
+          class="staff-profile-link"
+          href="/profile"
+        >
+          <span
+            aria-hidden="true"
+            class="staff-avatar"
+          >
+            Q
+          </span>
+          <div
+            class="min-w-0 flex-1"
+          >
+            <p
+              class="truncate font-semibold"
+            >
+              Quản trị viên
+            </p>
+            <span
+              class="staff-role"
+            />
+            <span
+              class="staff-role"
+            />
+          </div>
+          <svg
+            aria-hidden="true"
+            class="lucide lucide-circle-user"
+            fill="none"
+            height="16"
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+            width="16"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <circle
+              cx="12"
+              cy="12"
+              r="10"
+            />
+            <circle
+              cx="12"
+              cy="10"
+              r="3"
+            />
+            <path
+              d="M7 20.662V19a2 2 0 0 1 2-2h6a2 2 0 0 1 2 2v1.662"
+            />
+          </svg>
+        </a>
+        <button
+          class="staff-logout"
+          type="button"
+        >
+          Đăng xuất →
+        </button>
+      </div>
+    </aside>
+  </div>
+</body>
+ ❯ Object.getElementError ../node_modules/@testing-library/dom/dist/config.js:37:19
+ ❯ ../node_modules/@testing-library/dom/dist/query-helpers.js:76:38
+ ❯ ../node_modules/@testing-library/dom/dist/query-helpers.js:52:17
+ ❯ ../node_modules/@testing-library/dom/dist/query-helpers.js:95:19
+ ❯ src/components/Layout/Sidebar.test.tsx:288:28
+    286|     );
+    287| 
+    288|     fireEvent.click(screen.getByRole('button', { name: 'Quản lý' }));
+       |                            ^
+    289|     fireEvent.click(screen.getByRole('link', { name: 'Tài chính' }));
+    290| 
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[6/6]⎯
+
+ Test Files  2 failed | 6 passed (8)
+      Tests  6 failed | 113 passed (119)
+   Start at  16:23:26
+   Duration  106.26s (transform 3.70s, setup 19.93s, collect 99.06s, tests 16.87s, environment 65.44s, prepare 3.01s)
+

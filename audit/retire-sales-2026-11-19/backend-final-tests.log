@@ -1,0 +1,55 @@
+▶ Staff account requests are validated and reviewed once
+  ✔ submission normalizes identity and cannot request an admin role (1661.1811ms)
+  ✔ staff cannot review and rejection requires a reason (196.0339ms)
+  ✔ concurrent approvals create one user and one reviewer wins (20.2586ms)
+✔ Staff account requests are validated and reviewed once (2210.758ms)
+✔ user periods use Vietnam month boundaries and cap comparisons at the shorter month (6.0238ms)
+✔ user growth fills empty months, counts each account once and handles zero/negative comparisons (3.7831ms)
+✔ dashboard HTTP exposes only aggregate user growth to admins and preserves staff permissions (1545.8314ms)
+✔ class roster keeps existing role permissions and reads only that class booking members (867.7443ms)
+▶ Client registration and booking permissions over HTTP
+  ✔ feature flag can disable public registration and booking routes (312.1934ms)
+  ✔ public registration cannot assign internal roles (14.4594ms)
+  ✔ reject weak password and object username (6.6127ms)
+  ✔ anonymous cannot create booking (61.1931ms)
+  ✔ client cannot read internal staff directory (6.3758ms)
+  ✔ user management rejects unsafe roles and unknown fields (33.8923ms)
+  ✔ internal package endpoints require authentication (3.1727ms)
+  ✔ invalid or past time is rejected (67.6924ms)
+  ✔ invalid phone formats return 400 without creating a booking (712.2584ms)
+  ✔ local, country-code and formatted phone numbers are accepted (274.1316ms)
+  ✔ ownership, price and status cannot be supplied by client (4.9999ms)
+  ✔ retry with the same idempotency key does not create another booking (79.4895ms)
+  ✔ student roster saves notes and rejects invalid rows and altered retries (736.9089ms)
+  ✔ invalid pagination is rejected (101.0631ms)
+  ✔ other client cannot read booking (8.1087ms)
+  ✔ owner can read only customer event audience (8.8956ms)
+  ✔ client and staff cannot review (72.5164ms)
+  ✔ admin must give feedback (3.9644ms)
+  ✔ one review wins and both notification audiences persist with decision (13.7629ms)
+✔ Client registration and booking permissions over HTTP (6535.3008ms)
+✔ customer data and shared links require an active session; only portfolio counts remain anonymous (5704.1182ms)
+✔ content validation preserves ordering and rejects malformed references and fields (25.3127ms)
+▶ public details, editor authorization and image updates remain consistent on failures
+  ✔ package viewing requires login and handles invalid or missing packages (262.1971ms)
+  ✔ invalid editor IDs return 400 without querying or crashing the server (4.4835ms)
+  ✔ only roles 0 and 1 can save content (146.6249ms)
+  ✔ saves and publicly returns the three optional package information fields (41.6245ms)
+  ✔ images are decoded, converted and persisted; metadata never leaks original file bytes (64.3609ms)
+  ✔ rejects forged, duplicate, foreign, oversized and excessive image submissions (232.7863ms)
+  ✔ a bad second image or failed database write cleans new files and preserves the old gallery (32.02ms)
+  ✔ stale saves and simultaneous saves do not overwrite content or remove existing images (26.7478ms)
+  ✔ reordering and clearing images takes effect after successful save (23.732ms)
+  ✔ a lost write acknowledgement never deletes images already referenced by MongoDB (31.5195ms)
+✔ public details, editor authorization and image updates remain consistent on failures (3068.9578ms)
+✔ rentals are open by default and ignore the removed switch while enforcing access and validation (1121.7388ms)
+✔ retired roles cannot authenticate, be assigned, register, or escape photographer scope (1155.1444ms)
+✔ an old pending account request cannot recreate a retired role through review defaults (24.8795ms)
+ℹ tests 44
+ℹ suites 0
+ℹ pass 44
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 49155.4155

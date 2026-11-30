@@ -1,0 +1,24 @@
+✔ user periods use Vietnam month boundaries and cap comparisons at the shorter month (5.0176ms)
+✔ user growth fills empty months, counts each account once and handles zero/negative comparisons (2.0403ms)
+✔ dashboard HTTP exposes only aggregate user growth to admins and preserves staff permissions (2489.0525ms)
+✔ content validation preserves ordering and rejects malformed references and fields (59.4755ms)
+▶ public details, editor authorization and image updates remain consistent on failures
+  ✔ package viewing requires login and handles invalid or missing packages (325.2209ms)
+  ✔ invalid editor IDs return 400 without querying or crashing the server (7.5813ms)
+  ✔ only roles 0 and 1 can save content (176.8411ms)
+  ✔ saves and publicly returns the three optional package information fields (39.5722ms)
+  ✔ images are decoded, converted and persisted; metadata never leaks original file bytes (73.687ms)
+  ✔ rejects forged, duplicate, foreign, oversized and excessive image submissions (159.9969ms)
+  ✔ a bad second image or failed database write cleans new files and preserves the old gallery (115.6641ms)
+  ✔ stale saves and simultaneous saves do not overwrite content or remove existing images (35.661ms)
+  ✔ reordering and clearing images takes effect after successful save (45.1288ms)
+  ✔ a lost write acknowledgement never deletes images already referenced by MongoDB (54.0808ms)
+✔ public details, editor authorization and image updates remain consistent on failures (4446.9085ms)
+ℹ tests 15
+ℹ suites 0
+ℹ pass 15
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 8279.0401

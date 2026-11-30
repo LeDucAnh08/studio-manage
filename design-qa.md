@@ -1,3 +1,14 @@
+# Bàn giao ảnh kỉ yếu của thợ — 26/11/2026
+
+**final result: passed**
+
+- Đối chiếu bước xem trước trong mockup 1663 × 945 và ứng dụng tại viewport 1900 × 945, giao diện tối. Ảnh so sánh cắt vùng hồ sơ để giữ thanh điều hướng của ứng dụng ngoài vùng đối chiếu. [Toàn cảnh](audit/photographer-delivery-2026-11-26/comparison-preview.png) · [Chi tiết](audit/photographer-delivery-2026-11-26/comparison-focus.png).
+- Lần đầu, số ảnh và nút cập nhật nguồn xuống hàng riêng và mục tải trực tiếp còn hiện ở màn xem trước. Đã đưa số ảnh và nút lên cùng hàng tiêu đề khi đủ chỗ, chuyển mục tải trực tiếp về màn chuẩn bị nguồn và nới cột các bước. Ảnh sau sửa cho thấy tiến độ đơn cao 24 px và nút gửi hiện đầy đủ trong màn desktop. [So sánh trước khi chỉnh](audit/photographer-delivery-2026-11-26/comparison-before.png).
+- Chữ, nút, viền và màu trạng thái dùng hệ thống giao diện thợ hiện có. Ảnh xem trước lấy từ API album, cùng tỉ lệ hiển thị và kiểm tra được trong trình xem ảnh. Phiên bản và số lượng lấy từ dữ liệu, vì vậy ảnh thử hiển thị bản 2 với 3 ảnh thay cho bản 1 với 30 ảnh minh họa trong mockup. Nút dùng kích thước của ứng dụng.
+- Ở 390 px, danh sách bước thành hai cột, các ảnh và nút gửi nằm trong chiều rộng màn. Trình duyệt đã đi từ danh sách có bộ lọc tới hồ sơ, mở album, đồng bộ, xuất bản, tạo link, đọc danh sách khách chốt, xem ảnh, gửi, chờ nghiệm thu và bắt đầu chỉnh bản tiếp theo. Đường quay lại giữ bộ lọc, trang và tab hồ sơ. [Ảnh mobile](audit/photographer-delivery-2026-11-26/mobile-preview.jpg) · [Kết quả trình duyệt](audit/photographer-delivery-2026-11-26/browser-result.json).
+
+Thử các thao tác bằng API mô phỏng trên loopback và ảnh minh họa. Kiểm tra riêng frontend chính và API health trên cổng 4001/5002.
+
 # Hồ sơ đơn chụp của thợ ảnh — 18/11/2026
 
 **final result: passed**

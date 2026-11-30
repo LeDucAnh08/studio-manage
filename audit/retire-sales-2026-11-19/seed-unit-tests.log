@@ -1,0 +1,11 @@
+✔ new availability fixtures preserve daily pricing, inclusive periods and linked deposits (146.1ms)
+✔ fixture windows exercise actual availability, inclusive boundaries and disjoint holds (15.294ms)
+✔ invalid calendar anchors are rejected before any fixture is built (0.7779ms)
+ℹ tests 3
+ℹ suites 0
+ℹ pass 3
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 9146.2997

@@ -1,0 +1,72 @@
+▶ service and inventory reports reconcile read-only snapshots on real MongoDB
+  ✔ only administrators can read either report (4001.6497ms)
+  ✔ cash by linked service, Vietnam inclusive boundaries and ambiguous legacy links (967.6455ms)
+  ✔ current contract, debt, refund and security differ from period cash and proposed charges (916.5783ms)
+  ✔ drilldowns match service, date or global debt and disclose no private payload (2313.8181ms)
+  ✔ shared stock counts only Schedule, actual inclusive returns and overdue held units (1732.893ms)
+  ✔ invalid dates, reversed/long periods, duplicate filters and malformed page rejected (1829.1494ms)
+  ✔ null source dates are skipped and make the affected utilization incomplete (1423.1475ms)
+  ✔ paged cash detail has stable totals and reports perform no source writes (1776.0607ms)
+✔ service and inventory reports reconcile read-only snapshots on real MongoDB (34176.4985ms)
+▶ Staff account requests are validated and reviewed once
+  ✔ submission normalizes identity and cannot request an admin role (3587.3511ms)
+  ✔ staff cannot review and rejection requires a reason (22.4757ms)
+  ✔ concurrent approvals create one user and one reviewer wins (107.6969ms)
+✔ Staff account requests are validated and reviewed once (4548.959ms)
+✔ package agreement validates consent, immutable pricing, contact-only and same-day bookings (181.0599ms)
+▶ package checkout, temporary crew holds, automatic confirmation, roster and expiry refunds
+  ✔ approval snapshots the accepted price, holds crew and blocks conflicting bookings/private blocks (26805.1142ms)
+  ✔ partial and duplicate payments preserve one transaction; sufficient deposit creates one schedule without a roster (16949.0366ms)
+  ✔ admin prepares included costumes after automatic confirmation with stock and role checks (13986.0044ms)
+  ✔ roster and public member intake work after confirmation and synchronize students without duplicates (14011.245ms)
+  ✔ expired holds release immediately and preserve partial money as refundable (21173.892ms)
+  ✔ two approvals with the same preassigned team cannot both reserve the slot (18027.5711ms)
+  ✔ accepted price changes confirm a held package when the partial deposit is now sufficient (14377.4181ms)
+  ✔ package crew capacity is enforced on approval and subsequent reassignment (5665.4186ms)
+✔ package checkout, temporary crew holds, automatic confirmation, roster and expiry refunds (158921.6578ms)
+✔ content validation preserves ordering and rejects malformed references and fields (39.0076ms)
+▶ public details, editor authorization and image updates remain consistent on failures
+  ✔ package viewing requires login and handles invalid or missing packages (339.2861ms)
+  ✔ invalid editor IDs return 400 without querying or crashing the server (10.5085ms)
+  ✔ only roles 0 and 1 can save content (219.2817ms)
+  ✔ saves and publicly returns the three optional package information fields (22.2703ms)
+  ✔ images are decoded, converted and persisted; metadata never leaks original file bytes (267.1827ms)
+  ✔ rejects forged, duplicate, foreign, oversized and excessive image submissions (268.4989ms)
+  ✔ a bad second image or failed database write cleans new files and preserves the old gallery (183.4963ms)
+  ✔ stale saves and simultaneous saves do not overwrite content or remove existing images (107.1538ms)
+  ✔ reordering and clearing images takes effect after successful save (93.4924ms)
+  ✔ a lost write acknowledgement never deletes images already referenced by MongoDB (380.2263ms)
+✔ public details, editor authorization and image updates remain consistent on failures (6197.5835ms)
+✔ rentals are open by default and ignore the removed switch while enforcing access and validation (3000.8623ms)
+✔ retired roles cannot authenticate, be assigned, register, or escape photographer scope (2089.267ms)
+✔ an old pending account request cannot recreate a retired role through review defaults (25.6873ms)
+▶ automatic SePay package deposits authenticate, deduplicate and confirm atomically
+  ✔ missing configuration rolls approval back; approved QR snapshots agreed money and repeat approval retains reference (3794.1978ms)
+  ✔ signature uses raw bytes; forged, old signatures and invalid calendars create no receipt (187.5304ms)
+  ✔ partial payments accumulate; concurrent delivery and different webhook IDs with the same bank reference never duplicate money (3523.9727ms)
+  ✔ overpayments, wrong accounts, unknown references and outgoing transfers are retained without credit (1530.104ms)
+  ✔ current shortened deadline and expired/cancelled holds cannot be resurrected (1951.8392ms)
+  ✔ resource failure preserves money evidence for review; a pending receipt survives a crash before application (1299.079ms)
+  ✔ manual bank deposit cannot race a provider receipt, while manual cash uses the same payment rules (552.3382ms)
+  ✔ exception list is available only to admin/financeAdmin and sandbox cannot be enabled against the operating database (26.8951ms)
+[SePay] webhook failed; provider should retry Error
+  ✔ database failures preserve pending intake for provider retry without duplicating money (819.1242ms)
+  ✔ account rotation suppresses obsolete QR and conflicting signed retries retain evidence without extra credit (840.5321ms)
+  ✔ backfill is explicit, scoped and idempotent and skips paid/expired records (397.8718ms)
+  ✔ webhook racing an accepted cancellation never creates a schedule or restores a released hold (726.5078ms)
+  ✔ local demo button also confirms a booking deposit with ownership and idempotency (552.5323ms)
+✔ automatic SePay package deposits authenticate, deduplicate and confirm atomically (28927.2218ms)
+▶ combined staff shoot orders preserve roles, both services, global pagination and existing summaries
+  ✔ managers see pending yearbooks without workflows and concept orders in a single paginated feed (3002.7089ms)
+  ✔ type and status filters apply before count/pagination and share confirmed-window stages (1098.8872ms)
+  ✔ retired roles are denied; legacy role combinations cannot broaden photographer assignments (1208.1264ms)
+  ✔ validates filters and respects the concept feature gate (420.3408ms)
+✔ combined staff shoot orders preserve roles, both services, global pagination and existing summaries (15729.6934ms)
+ℹ tests 57
+ℹ suites 0
+ℹ pass 57
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 328689.2692

@@ -1,0 +1,76 @@
+{
+  "passed": true,
+  "report": [
+    {
+      "role": "client",
+      "view": "all",
+      "total": 1
+    },
+    {
+      "role": "client",
+      "view": "awaiting_confirmation",
+      "total": 0
+    },
+    {
+      "role": "client",
+      "view": "ready_for_pickup",
+      "total": 0
+    },
+    {
+      "role": "client",
+      "view": "renting",
+      "total": 0
+    },
+    {
+      "role": "client",
+      "view": "settling",
+      "total": 0
+    },
+    {
+      "role": "client",
+      "view": "completed",
+      "total": 0
+    },
+    {
+      "role": "client",
+      "view": "cancelled",
+      "total": 1
+    },
+    {
+      "role": "studio",
+      "view": "all",
+      "total": 1
+    },
+    {
+      "role": "studio",
+      "view": "awaiting_confirmation",
+      "total": 0
+    },
+    {
+      "role": "studio",
+      "view": "ready_for_pickup",
+      "total": 0
+    },
+    {
+      "role": "studio",
+      "view": "renting",
+      "total": 0
+    },
+    {
+      "role": "studio",
+      "view": "settling",
+      "total": 0
+    },
+    {
+      "role": "studio",
+      "view": "completed",
+      "total": 0
+    },
+    {
+      "role": "studio",
+      "view": "cancelled",
+      "total": 1
+    }
+  ],
+  "errors": []
+}

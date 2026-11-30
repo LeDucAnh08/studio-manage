@@ -1,0 +1,88 @@
+
+ RUN  v2.1.9 C:/Users/Admin/studio-manage/frontend
+
+Browserslist: browsers data (caniuse-lite) is 7 months old. Please run:
+  npx update-browserslist-db@latest
+  Why you should do it regularly: https://github.com/browserslist/update-db#readme
+stderr | src/pages/ConceptBookingPage.test.tsx > concept booking contract > blocks continuing with a stale photographer during loading, errors or changed availability
+⚠️ React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_starttransition.
+⚠️ React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_relativesplatpath.
+
+stderr | src/pages/CustomerOrders.test.tsx > Customer order presentation preserves workflow contracts > returns from a staff order to its class detail with the original class-list context
+⚠️ React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_starttransition.
+⚠️ React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_relativesplatpath.
+
+ ✓ src/pages/CustomerOrders.test.tsx (31 tests) 10743ms
+   ✓ Customer order presentation preserves workflow contracts > returns from a staff order to its class detail with the original class-list context 643ms
+   ✓ Customer order presentation preserves workflow contracts > lets admin approve a package hold without presenting a manual quote form 315ms
+   ✓ Customer order presentation preserves workflow contracts > notifies the exact approval failure beside the button and permits retry after assignment 759ms
+   ✓ Customer order presentation preserves workflow contracts > shows the deposit deadline for a package and does not ask the client to accept another quote 318ms
+   ✓ Customer order presentation preserves workflow contracts > lets the client complete the member roster after the package schedule is confirmed 3294ms
+   ✓ Customer order presentation preserves workflow contracts > lets admin prepare package costumes after automatic confirmation without confirming the schedule again 378ms
+   ✓ Customer order presentation preserves workflow contracts > keeps pending admin requests on the legacy approval form and its required feedback gate 372ms
+   ✓ Customer order presentation preserves workflow contracts > retains legacy admin fields and native controls outside customer appearance 306ms
+   ✓ Customer order presentation preserves workflow contracts > keeps new rental drafts through a guest login redirect and reuses a failed submission key 580ms
+ ✓ src/pages/ConceptBookingPage.test.tsx (30 tests) 14370ms
+   ✓ concept booking contract > blocks continuing with a stale photographer during loading, errors or changed availability 503ms
+   ✓ concept booking contract > restores a concept review, rechecks availability and keeps edits after reload 633ms
+   ✓ concept booking contract > shows the dedicated deposit screen for awaiting_deposit / pending 472ms
+   ✓ concept booking contract > shows the dedicated deposit screen for confirmed / paid 337ms
+   ✓ concept booking contract > returns a direct review link with invalid contact details to the merged form 406ms
+   ✓ concept booking contract > collects size, height and weight per person and submits them without catalog choices 851ms
+   ✓ concept booking contract > requires the details screen before selecting a package and does not reserve from the cards 1344ms
+   ✓ concept booking contract > does not create an order while choosing a package, date, photographer and brief 904ms
+   ✓ concept booking contract > preserves the draft but blocks QR creation for an unverified account 1373ms
+   ✓ concept booking contract > submits the agreed package version without trusting client prices and reuses retry identity 1086ms
+   ✓ concept booking contract > respects the booking horizon and clears an old time when selecting another date 1290ms
+   ✓ concept booking contract > navigates months across the year and stops at the last bookable month 1640ms
+   ✓ concept booking contract > retries failed availability without allowing a stale time to continue 719ms
+   ✓ concept booking contract > refreshes availability if the selected time passes before continuing 571ms
+stderr | src/pages/CustomerOrdersPage.test.tsx > Unified orders tabs > loads only the active list, resets filters on switching and restores the previous view with Back
+⚠️ React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_starttransition.
+⚠️ React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_relativesplatpath.
+
+stderr | src/components/customer/CustomerHeader.test.tsx > Customer shared navigation > keeps notifications next to the account control for a signed-in customer at /portfolio
+⚠️ React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_starttransition.
+⚠️ React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_relativesplatpath.
+
+ ✓ src/components/customer/CustomerHeader.test.tsx (27 tests) 1899ms
+   ✓ Customer shared navigation > keeps notifications next to the account control for a signed-in customer at /portfolio 311ms
+ ✓ src/pages/CustomerOrdersPage.test.tsx (47 tests) 3255ms
+   ✓ Unified orders tabs > loads only the active list, resets filters on switching and restores the previous view with Back 523ms
+ ✓ src/components/customer/CustomerValidation.test.tsx (8 tests) 752ms
+   ✓ customer input validation messages > defers blur feedback while focusing a submit action, then reports errors on that first submit 468ms
+stderr | src/pages/CustomerConceptOrders.test.tsx > Customer concept orders > uses the shared list, selection, progress and four customer statuses
+⚠️ React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_starttransition.
+⚠️ React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_relativesplatpath.
+
+stderr | src/pages/RentalDepositCheckout.test.tsx > direct rental deposit checkout > restores the expired order into a fresh rental review when rebooking
+⚠️ React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_starttransition.
+⚠️ React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_relativesplatpath.
+
+ ✓ src/pages/CustomerConceptOrders.test.tsx (5 tests) 1265ms
+   ✓ Customer concept orders > uses the shared list, selection, progress and four customer statuses 617ms
+   ✓ Customer concept orders > filters and paginates on the server, clears selection and retries failures 355ms
+ ✓ src/pages/RentalDepositCheckout.test.tsx (7 tests) 1104ms
+   ✓ direct rental deposit checkout > restores the expired order into a fresh rental review when rebooking 318ms
+stderr | src/components/customer/DepositCheckout.test.tsx > shared deposit checkout > uses order payment data for rental without preview controls
+⚠️ React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_starttransition.
+⚠️ React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_relativesplatpath.
+
+ ✓ src/components/customer/DepositCheckout.test.tsx (10 tests) 1299ms
+   ✓ shared deposit checkout > uses order payment data for rental without preview controls 557ms
+stderr | src/pages/ConceptOrderPayment.test.tsx > concept payment countdowns > returns photographer concept records to the unified filtered list: /?period=previous&service=concept&metric=editing
+⚠️ React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_starttransition.
+⚠️ React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_relativesplatpath.
+
+ ✓ src/pages/ConceptOrderPayment.test.tsx (10 tests) 763ms
+stderr | src/components/customer/CustomerControls.test.tsx > Customer controls > blocks a disabled link before its own handler and permits navigation when enabled
+⚠️ React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_starttransition.
+⚠️ React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_relativesplatpath.
+
+ ✓ src/components/customer/CustomerControls.test.tsx (3 tests) 332ms
+
+ Test Files  10 passed (10)
+      Tests  178 passed (178)
+   Start at  12:07:42
+   Duration  67.25s (transform 9.42s, setup 6.98s, collect 52.34s, tests 35.78s, environment 25.44s, prepare 1.86s)
+
