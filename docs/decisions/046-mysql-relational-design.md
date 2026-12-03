@@ -2,7 +2,7 @@
 
 ## Trạng thái và ngày
 
-Proposed — 30/11/2026, Asia/Bangkok. Người dùng yêu cầu lập bản thiết kế và quan hệ trước khi chuyển hệ thống từ MongoDB sang MySQL. Đây là đề xuất thiết kế; chưa triển khai chuyển đổi.
+Accepted — thiết kế ngày 30/11/2026, Asia/Bangkok; người dùng đã phê duyệt triển khai. Quyết định runtime/cutover và cấu hình chung ngày 02/12/2026 được ghi tại [ADR-047](047-mysql-runtime-cutover.md); trạng thái nghiệm thu được theo dõi riêng, không suy ra chỉ từ bản thiết kế.
 
 Đổi số từ bản nháp ADR-040 sang ADR-046 khi đồng bộ develop ngày 30/11/2026, vì remote đã có ADR-040–045 cho các thay đổi mô hình MongoDB. Giữ nguyên nội dung thiết kế MySQL; các quyết định nguồn mới phải được đối chiếu trước khi triển khai, không khôi phục collection đã đổi tên hoặc cơ chế đã bỏ.
 

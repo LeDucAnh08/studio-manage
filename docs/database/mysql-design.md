@@ -1,6 +1,12 @@
 # Thiết kế cơ sở dữ liệu MySQL cho hệ thống quản lý studio
 
-Ngày lập: 30/11/2026. Trạng thái: **đề xuất thiết kế, chưa chuyển đổi dữ liệu**.
+Ngày lập: 30/11/2026. Trạng thái: **đã triển khai và cutover ngày 02/12/2026** theo [ADR-047](../decisions/047-mysql-runtime-cutover.md).
+
+Cập nhật 02/12/2026: persistence SQL và moderation portfolio đã triển khai; dữ liệu Atlas đã diễn tập trên MySQL local/Railway 8.4, nạp và verify từng trường/JSON/alias trước mở ghi. API/worker chính hiện dùng MySQL; frontend/Redis vẫn local. Cấu hình dùng chung `backend/.env`. Xem [nghiệm thu và giới hạn](mysql-cutover-report.md), [tiến độ](../../tasks/mysql-refactor/todo.md) và [quy trình cutover](mysql-cutover.md).
+
+DBML/UML và SQL 001 là baseline bất biến. Runtime bổ sung qua [002-source-compatibility.sql](mysql/002-source-compatibility.sql): metadata role, photo version `-1`, giao dịch tài chính bằng 0, payment `unallocated`, revision `awaiting_payment`/`accepted_at`, nguồn delivery, góp ý Drive/local/general và các trường điều khiển worker. Bản sau 002 vẫn có 57 bảng; FK/CHECK lần lượt là 103/196.
+
+Mốc lịch sử 01/12/2026: tạo [SQL khởi tạo](mysql/001-initial-schema.sql), dựng [MySQL local riêng](mysql-local.md) 8.0.43 và nạp baseline lên [Railway MySQL 8.4.13](railway.md). Trạng thái vận hành sau bước này được cập nhật tại báo cáo ngày 02/12/2026 phía trên.
 
 Mã nguồn đối chiếu ban đầu: root 31bafe2, backend 318f3e9, frontend 9125343. Các tên model trong bảng ánh xạ giữ dấu nguồn tại thời điểm lập; khi triển khai phải đối chiếu thêm các cập nhật develop theo ADR-040–045 (Role, Class, PackageDetail, ConceptDetail, Album/Photo dùng chung và bỏ mùa vụ), không khôi phục collection cũ. Xem ghi chú cập nhật nguồn trong refactor-notes.md.
 

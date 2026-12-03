@@ -1,6 +1,14 @@
 # Ghi chú refactor cấu trúc DB MySQL
 
-Cập nhật ngày 30/11/2026. Các mục dưới đây là **việc cần sửa khi triển khai**, chưa phải thay đổi đã có trong ứng dụng. Hiện chỉ đang thiết kế DB; chưa đổi database, cấu hình, provider mode hoặc background job mode.
+Cập nhật ngày 02/12/2026: đã refactor và cutover MySQL theo ADR-047. [Báo cáo nghiệm thu](mysql-cutover-report.md) và [checklist triển khai hiện tại](../../tasks/mysql-refactor/todo.md) ghi bằng chứng, phạm vi kiểm thử và giới hạn còn quan sát được. Các mục chi tiết bên dưới giữ danh mục đối chiếu của giai đoạn thiết kế để truy vết yêu cầu; trạng thái triển khai hiện hành được chốt ở hai tài liệu trên.
+
+## MySQL local đã dựng
+
+- [x] Instance riêng `127.0.0.1:3307/studio_mysql`, MySQL 8.0.43; credential chỉ lưu local, app user quyền DML và kết nối TLS.
+- [x] Nạp 57 bảng, 102 FK, 193 CHECK và 7 generated unique columns; chỉ seed role 0/1/3/6 và resource lock. Các mục bên dưới về nghiệp vụ/API/migration dữ liệu vẫn chưa hoàn tất.
+- [x] Kiểm thử ràng buộc bằng transaction rollback và kiểm tra quyền/TLS. Xem [mysql-local.md](mysql-local.md) để khởi động, dừng và chạy lại.
+- [x] Nạp SQL ban đầu vào Railway MySQL 8.4.13, đối chiếu đủ 57 bảng, 102 FK, 193 CHECK enforced và 7 generated unique; xem [bằng chứng Railway](railway.md).
+- [x] Diễn tập/import transaction và verify từng trường trên Railway 8.4/case=0; 66 API/guard/ảnh, 8 màn hình dữ liệu thật và worker thật đạt. Moderation ghi nghiệp vụ được kiểm thử với SQL fixture cô lập. Xem phạm vi trong báo cáo nghiệm thu.
 
 Nguồn thiết kế: [MySQL](mysql-design.md), [DBML](studio-mysql.dbml), [ADR-046](../decisions/046-mysql-relational-design.md). Dấu `[ ]` thể hiện chưa triển khai/chưa kiểm chứng. Khi làm xong mới đánh dấu và ghi bằng chứng kiểm thử. Tiếp tục bổ sung file này khi người dùng chốt thay đổi thiết kế.
 
@@ -157,6 +165,10 @@ Tham chiếu: [conceptAlbum](../../backend/src/services/conceptAlbum.ts), [booki
 - [ ] Có phương án đối chiếu dữ liệu ghi mới nếu phải quay lại MongoDB; đổi URI đơn thuần sau khi MySQL nhận ghi sẽ không đủ để phục hồi đầy đủ.
 
 ## 11. Cách cập nhật ghi chú
+
+Kiểm tra tiếp sau khi tắt Mongo ngày 02/12/2026 đạt 47/47 backend SQL, 585/585 frontend, 57/57 API Railway và 13 nhóm kiểm tra Chrome/MySQL cô lập. Đã sửa hash token của link nhập học sinh lớp mới, giữ khả năng đọc link đã cấp; gom truy vấn lịch concept và kho thuê cho màn hình chọn dịch vụ, giữ kiểm tra xác nhận có khóa/transaction. So sánh helper đọc mới với helper checkout cũ có regression ở các biên lịch/kho. Chi tiết bằng chứng, hành vi và giới hạn hiệu năng: [báo cáo kiểm chứng](mysql-verification-report.md). Cấu hình Mongo hiện là comment và instance dự án đã dừng theo yêu cầu mới; các checklist thiết kế bên trên là lịch sử phạm vi, cần đối chiếu các báo cáo triển khai đã liên kết.
+
+Tiến độ triển khai ngày 02/12/2026 được theo dõi tại [tasks/mysql-refactor/todo.md](../../tasks/mysql-refactor/todo.md). API/worker đã chuyển MySQL, maintenance đã tắt và cấu hình gộp vào `.env` chung. Backend SQL 38 test và frontend 585 test đạt; báo cáo phân biệt browser SQL fixture có ghi nghiệp vụ với 66 API/8 màn hình đọc dữ liệu Railway thật. Đúng 15 ảnh thiếu được giữ tham chiếu theo phê duyệt, có danh sách và hash riêng. Những checklist thiết kế chi tiết cần đọc cùng bằng chứng hiện hành, thay vì suy ra trạng thái chỉ từ việc đã có DBML.
 
 Mỗi lần chốt thay đổi tiếp theo, bổ sung vào nhóm phù hợp: hành vi trước/sau, bảng/cột chịu ảnh hưởng, điểm code nguồn cần đối chiếu, cách giữ tương thích và tình huống kiểm thử. Chỉ đánh dấu hoàn thành kèm bằng chứng sau khi mã nguồn và kiểm thử tương ứng thực sự hoàn tất.
 
