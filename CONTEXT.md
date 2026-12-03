@@ -6,6 +6,10 @@ Studio cung cấp chụp kỉ yếu, chụp concept và cho thuê trang phục. 
 
 **Tài khoản**: Người đăng nhập hệ thống, có trạng thái hoạt động và đúng một vai trò. Khách hàng đặt dịch vụ và thợ chụp đều sử dụng tài khoản.
 
+**Sale**: Nhân sự tư vấn, chăm sóc khách và điều phối đơn của cả ba dịch vụ. Sale làm việc trên các đơn trong studio; quyền điều phối không bao gồm quyền ghi nhận hoặc đối soát tiền.
+
+**Yêu cầu đặt hộ**: Thông tin dịch vụ do Sale soạn cho một tài khoản khách hàng có sẵn. Bản gửi có nội dung và giá để khách kiểm tra; chưa phải đơn hàng và chưa giữ tài nguyên. Khách xác nhận đúng bản gửi để tạo một đơn chính thức thuộc tài khoản của mình.
+
 **Cấp tài khoản thợ**: Việc admin tạo trực tiếp tài khoản và gán vai trò thợ chụp; không có bước thợ tự đăng ký chờ duyệt trong thiết kế đích.
 
 **Lớp học**: Hồ sơ trường/lớp cùng người liên hệ, danh sách học sinh và lịch sử chụp kỉ yếu. Lớp học không phải tài khoản của người đặt dịch vụ.
