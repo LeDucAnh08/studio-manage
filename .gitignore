@@ -12,3 +12,5 @@ dist/
 .data/e2e-package-media/
 .data/private-delivery*/
 .data/drive-album-mongo/
+.data/print-media/
+.data/print-catalog-media/
