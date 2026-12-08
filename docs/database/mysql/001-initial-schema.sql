@@ -112,6 +112,7 @@ CREATE TABLE `costumes` (
   `rental_price` DECIMAL(18,0) NOT NULL DEFAULT 0,
   `rental_daily_price` DECIMAL(18,0) NULL,
   `rental_security_deposit` DECIMAL(18,0) NULL,
+  `compensation_price` DECIMAL(18,0) NULL,
   `created_at` DATETIME(3) NOT NULL,
   `updated_at` DATETIME(3) NOT NULL,
   PRIMARY KEY (`id`),
@@ -121,7 +122,8 @@ CREATE TABLE `costumes` (
   CONSTRAINT `ck_costumes_3` CHECK (`is_rental_item` IN (0, 1)),
   CONSTRAINT `ck_costumes_4` CHECK (`rental_price` >= 0),
   CONSTRAINT `ck_costumes_5` CHECK (`rental_daily_price` >= 0),
-  CONSTRAINT `ck_costumes_6` CHECK (`rental_security_deposit` >= 0)
+  CONSTRAINT `ck_costumes_6` CHECK (`rental_security_deposit` >= 0),
+  CONSTRAINT `ck_costumes_7` CHECK (`compensation_price` >= 0)
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
 
 CREATE TABLE `costume_inventory` (
