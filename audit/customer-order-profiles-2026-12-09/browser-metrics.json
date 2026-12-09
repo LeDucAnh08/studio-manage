@@ -1,0 +1,66 @@
+[
+  {
+    "profile": "rental",
+    "desktop": {
+      "font": "\"Inter Customer\", -apple-system, system-ui, Roboto, \"Helvetica Neue\", sans-serif",
+      "headingSize": "32px",
+      "height": 1024,
+      "overflow": false,
+      "width": 1440
+    },
+    "mobile": {
+      "currentStepVisible": true,
+      "height": 844,
+      "overflow": false,
+      "width": 390
+    }
+  },
+  {
+    "profile": "yearbook",
+    "desktop": {
+      "font": "\"Inter Customer\", -apple-system, system-ui, Roboto, \"Helvetica Neue\", sans-serif",
+      "headingSize": "32px",
+      "height": 1024,
+      "overflow": false,
+      "width": 1440
+    },
+    "mobile": {
+      "currentStepVisible": true,
+      "height": 844,
+      "overflow": false,
+      "width": 390
+    }
+  },
+  {
+    "profile": "concept",
+    "desktop": {
+      "font": "\"Inter Customer\", -apple-system, system-ui, Roboto, \"Helvetica Neue\", sans-serif",
+      "headingSize": "32px",
+      "height": 1024,
+      "overflow": false,
+      "width": 1440
+    },
+    "mobile": {
+      "currentStepVisible": true,
+      "height": 844,
+      "overflow": false,
+      "width": 390
+    }
+  },
+  {
+    "profile": "print",
+    "desktop": {
+      "font": "\"Inter Customer\", -apple-system, system-ui, Roboto, \"Helvetica Neue\", sans-serif",
+      "headingSize": "32px",
+      "height": 1024,
+      "overflow": false,
+      "width": 1440
+    },
+    "mobile": {
+      "currentStepVisible": true,
+      "height": 844,
+      "overflow": false,
+      "width": 390
+    }
+  }
+]

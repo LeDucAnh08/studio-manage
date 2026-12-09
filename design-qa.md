@@ -1,3 +1,36 @@
+# Bốn hồ sơ đơn phía khách hàng — 09/12/2026
+
+**final result: passed**
+
+Đối chiếu bộ mockup được duyệt: đơn thuê mẫu 1 và ba hồ sơ kỉ yếu, concept, in ảnh dùng chung khung. Ứng dụng dùng `CustomerOrderProfile`, tiến độ ngang riêng cho từng dịch vụ, hai cột nội dung/việc cần làm và bố cục một cột trên điện thoại. Mã đơn và phiên bản hồ sơ nội bộ không còn ở phần tiêu đề; nhãn phiên bản cần thiết để xác nhận đúng thỏa thuận vẫn giữ nguyên.
+
+## Bằng chứng đối chiếu
+
+- Ảnh nguồn và bản triển khai cùng được trình bày trong một khung so sánh: [thuê trang phục](audit/customer-order-profiles-2026-12-09/rental-comparison.jpg), [kỉ yếu](audit/customer-order-profiles-2026-12-09/yearbook-comparison.jpg), [concept](audit/customer-order-profiles-2026-12-09/concept-comparison.jpg), [in ảnh](audit/customer-order-profiles-2026-12-09/print-comparison.jpg). Vùng thanh toán được kiểm tra riêng ở kích thước đọc được: [đối chiếu chi tiết](audit/customer-order-profiles-2026-12-09/rental-focus-comparison.jpg).
+- Bản cuối được chụp ở viewport 1440 × 1024 và 390 × 844; kiểm tra kích thước thực của từng viewport thay vì suy từ tên ảnh. [Kết quả đo](audit/customer-order-profiles-2026-12-09/browser-metrics.json) xác nhận cả bốn màn không tràn ngang, bước hiện tại đều nằm trong khung tiến độ mobile. Ảnh điện thoại: [thuê](audit/customer-order-profiles-2026-12-09/rental-mobile.jpg), [kỉ yếu](audit/customer-order-profiles-2026-12-09/yearbook-mobile.jpg), [concept](audit/customer-order-profiles-2026-12-09/concept-mobile.jpg), [in ảnh](audit/customer-order-profiles-2026-12-09/print-mobile.jpg).
+
+## Các phát hiện đã sửa
+
+- P2: bước hiện tại của tiến độ dài nằm ngoài màn hình điện thoại. Khung cuộn giờ tự đưa bước hiện tại vào giữa khi trạng thái đổi; khung có thể nhận focus để cuộn bằng bàn phím. Kết quả đo sau sửa xác nhận cả bốn bước hiện tại đều nhìn thấy.
+- P2: số tiền còn phải trả chưa đủ nổi bật so với mockup. Khoản còn thu dương của thuê và kỉ yếu dùng màu chủ đạo và chữ 24px; khoản bằng không và khoản cần hoàn không bị trình bày thành yêu cầu nộp tiền mới. Đối chiếu chi tiết sau sửa thể hiện số tiền và nút thanh toán rõ ràng.
+- P2: nhiều dòng cùng mẫu và giá lặp lại làm danh sách thuê dài. Nhóm theo ID mẫu, mỗi size/số lượng nằm một dòng; vẫn giữ đơn giá ngày/kỳ thuê, điều khoản và cọc bảo đảm trên snapshot cũ. Chi tiết gói kỉ yếu đã xác nhận được gom vào mục mở rộng; các biểu mẫu đang cần thao tác vẫn dùng điều kiện mở hiện có.
+
+## Năm bề mặt chất lượng
+
+- Chữ: dùng phông Inter Customer có sẵn, tiêu đề 32px desktop/26px mobile, nội dung theo token của ứng dụng; nhãn và số tiền đọc được, không cắt tên mẫu. Không sao chép chữ raster từ hình mockup.
+- Khoảng cách: dùng cùng lưới và nhịp 16/24/32/40px, viền nhẹ để phân tách nội dung; chỉ khối việc cần làm là một thẻ độc lập. Mobile đưa thao tác cần làm lên trước phần chi tiết dài.
+- Màu: giữ màu Yume `#de2147`, nền trắng và chữ trung tính, trạng thái nền hồng nhẹ. Không thêm gradient hay hiệu ứng trang trí.
+- Hình ảnh: giữ logo thật và biểu tượng Lucide hiện có. Không tạo ảnh trang phục, ảnh khách hoặc ảnh album giả để lấp dữ liệu; đơn in dùng bảng tên file/quy cách/số lượng.
+- Nội dung: dữ liệu lấy từ DTO và điều kiện dịch vụ hiện có. Concept chỉ hiển thị khoản cần thu thêm khi có yêu cầu thanh toán còn hiệu lực, không tự biến phần chênh giá gói thành một hạn thanh toán mới. Luồng concept vẫn có ba mốc khách hàng; in ảnh dùng trạng thái và lịch sử thực, không ghi nhận giả các bước tương lai.
+
+Khác biệt chấp nhận so với hình minh họa: giữ navbar/thông báo dùng chung của ứng dụng, định dạng ngày hiện có và các biểu mẫu nghiệp vụ; vị trí nút ưu tiên có thể đứng trước phần tài chính dài để dễ thao tác. Dữ liệu mẫu trong ảnh không đại diện cho đơn thật, nên không dựng số ảnh bàn giao hay cảnh báo thiếu số đo khi DTO chưa cung cấp căn cứ. Không còn phát hiện P0/P1/P2; các khác biệt này thuộc mức P3 về độ khớp hình minh họa.
+
+## Kiểm chứng hành vi
+
+Trình duyệt trong ứng dụng kiểm tra bốn hồ sơ trên API giả chỉ đọc, nút tải lại, mở lịch sử thanh toán, liên kết đến bảng thành viên và các điều khiển nhập liệu đang được phép. Bản xem trước không kết nối DB và từ chối yêu cầu ghi. Không thực hiện nhận tiền hoặc thay đổi đơn thật trong lần kiểm tra này.
+
+110 ca liên quan đạt qua các lượt chạy: 31 hồ sơ chung, 9 in ảnh, 14 concept, 8 checkout thuê và 48 danh sách đơn. Bao gồm cọc bảo đảm cũ, lý do/thời điểm hủy, đồng ý đúng phiên bản báo giá, sửa danh sách lớp, thay đổi/hủy concept, checkout và countdown, QR hết hạn, số tiền hoàn và trạng thái thanh toán tiếng Việt. TypeScript, ESLint trên các tệp thay đổi, Prettier và kiểm tra whitespace đạt. Quyền staff, các API, cấu hình DB/provider/email và quy tắc nghiệp vụ được giữ nguyên.
+
 # Bàn giao ảnh kỉ yếu của thợ — 26/11/2026
 
 **final result: passed**

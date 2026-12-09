@@ -322,7 +322,7 @@ Các tham chiếu ảnh phải thuộc đúng đơn, album và phiên bản. Nh�
 
 | Bảng | Cột chính | Quan hệ và ý nghĩa |
 |---|---|---|
-| `email_outbox` | `dedupe_key`, `kind`, `user_id`, `order_id`, `payment_reference`, `recipient`, `mode`, `payload`, `status`, `attempts`, `delivery_uncertain`, `next_attempt_at`, `lease_token`, `locked_until`, `first_attempt_at`, `provider_id`, `last_error`, `sent_at`, `test_message` | Lưu cùng transaction nghiệp vụ; giữ key provider, lần thử và cửa sổ gốc |
+| `email_outbox` | `dedupe_key`, `kind`, `user_id`, `order_id`, `payment_reference`, `recipient`, `mode`, `payload`, `status`, `attempts`, `delivery_uncertain`, `next_attempt_at`, `lease_token`, `locked_until`, `first_attempt_at`, `provider_id`, `last_error`, `sent_at`, `test_message` | Lưu cùng transaction nghiệp vụ; giữ key provider, lần thử và cửa sổ gốc. Migration 004 thêm `service_approved`/`photos_delivered`; 005 thêm `schedule_confirmed`/`order_changed`/`order_cancelled`; xem ADR-050/051 |
 | `background_operations` | `order_id`, `actor_id`, `command_key`, `fingerprint`, `command`, `payload`, `namespace`, `status`, `attempts`, `active`, `next_attempt_at`, `lease_token`, `locked_until`, `message`, `completed_at` | Unique actor/key và tối đa một active operation trên mỗi đơn chụp |
 | `job_runtime` | `id`, `mode`, `namespace`, `worker_heartbeat_at`, `worker_id`, `updated_at` | Runtime barrier API/worker; namespace được thiết kế lại theo MySQL database, không tái dùng nhầm queue MongoDB |
 | `resource_locks` | `name`, `version`, `updated_at` | Một hàng `studio-resources`; `SELECT ... FOR UPDATE` để giữ cùng mức tuần tự hóa tài nguyên hiện tại |

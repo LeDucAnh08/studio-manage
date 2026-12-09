@@ -1,5 +1,7 @@
 # Dữ liệu manual test trên MySQL
 
+**Đã xóa theo yêu cầu ngày 09/12/2026.** Bộ `[MT]` được gỡ khỏi MySQL đang dùng; hướng dẫn seed và tài khoản bên dưới chỉ còn là lịch sử. Seed marker `manual-test:mysql:v1:removed` và công cụ seed chặn tạo lại/refresh. Không tự chạy lại seed; cần yêu cầu mới nếu muốn dựng lại dữ liệu thử. Xem [báo cáo cleanup](database/mysql-mt-cleanup-2026-12-09.md). Cơ chế giả lập thanh toán development vẫn dùng được với đơn thử do người dùng tự tạo.
+
 Bộ seed này bổ sung cho dữ liệu đã chuyển từ MongoDB sang MySQL Railway, theo yêu cầu ngày 02/12/2026. Công cụ đọc **chung `backend/.env`**, kiểm tra `DB_ENGINE=mysql`, fingerprint của instance, email tắt và SePay provider Test. Không chạy seed MongoDB để bổ sung cho ứng dụng MySQL.
 
 ## Bắt đầu
@@ -28,6 +30,18 @@ Tài khoản, mật khẩu, ID và liên kết chính xác nằm trong **`.workf
 Các bảng rỗng do chưa phát sinh nghiệp vụ, ví dụ `sepay_receipts`, không được lấp bằng giao dịch ngân hàng giả. Khoản thu seed được ghi bằng helper thanh toán tiền mặt và có bút toán đối ứng, nhãn `[MT seed; tiền mặt giả lập]`. Không gửi email hoặc thay đổi chế độ provider/worker.
 
 ## Bộ tình huống
+
+### Giả lập thanh toán tạm thời
+
+Theo yêu cầu ngày 09/12/2026, có thể bật `SEPAY_DEMO_UI=true` trong `backend/.env` rồi khởi động lại backend. Mặc định trong mã nguồn và `.env.example` vẫn tắt. Giữ `NODE_ENV=development`, `SEPAY_MODE=sandbox`, các opt-in fingerprint MySQL hiện có và `EMAIL_ENABLED=false`. Sai môi trường/database, bật email hoặc maintenance sẽ khóa chức năng. Không cần đổi database hoặc chạy lại seed.
+
+Khách sở hữu đơn và Admin (0/1) thấy nút **Giả lập thanh toán** tại QR còn hiệu lực: checkout cọc kỉ yếu/concept/thuê, phần tiền thuê còn lại, các khoản thu concept và đơn in. Sale/thợ không được dùng API. Nút gọi `POST /api/payments/sepay/sandbox/simulate` với `{ reference }` và `Idempotency-Key`, thanh toán đúng phần còn thiếu, dùng cùng transaction với luồng nhận tiền và xác nhận tài nguyên hiện có. Không bỏ qua duyệt, đồng ý báo giá, hạn thanh toán, lịch, tồn kho hoặc các bước chụp/bàn giao. Lỗi xác nhận rollback toàn bộ; gửi lặp không thu hai lần.
+
+Không chuyển tiền qua ngân hàng hoặc gọi SePay. Dữ liệu giả lập **được lưu vào database đang chọn**, gồm receipt `LOCAL-UI-*`, khoản thu, bút toán và lịch sử có người thực hiện/nhãn "Giả lập thanh toán development — không chuyển tiền thật". Dùng đơn thử vì các số liệu này được tính trong báo cáo của database đó. Email tiếp tục tắt. Đặt `SEPAY_DEMO_UI=false` rồi khởi động lại backend để ẩn nút và khóa API; dữ liệu đã tạo được giữ nguyên.
+
+Kiểm chứng: `node --require ./tests/environment.cjs --test --test-concurrency=1 tests/mysql-service-orders.cjs tests/mysql-print-orders.cjs` trong `backend` dùng database MySQL local ngẫu nhiên, không dùng Railway. Fixture áp dụng các migration CRM/lớp mới sau pull. Baseline mới có thêm CHECK `compensation_price >= 0`, nên kiểm tra fresh schema đòi đúng 197 CHECK; nâng cấp baseline cũ giữ nguyên số đếm lịch sử.
+
+Kết quả ngày 09/12/2026: 25 kiểm thử backend và 45 kiểm thử frontend đạt; TypeScript hai phía và ESLint các file frontend thay đổi đạt. Chrome với profile riêng kiểm tra ba checkout trên desktop/mobile, POST + cập nhật xác nhận, ẩn nút khi hết hạn/live và không tràn ngang. Kiểm tra Chrome dùng phản hồi API giả; hành vi SQL thật được kiểm chứng bằng các suite backend cô lập ở trên.
 
 | Mã  | Tình huống                                    | Có thể kiểm tra                                                               |
 | --- | --------------------------------------------- | ----------------------------------------------------------------------------- |

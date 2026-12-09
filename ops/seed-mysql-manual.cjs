@@ -2356,6 +2356,11 @@ async function main() {
         ? 'audit-after.json'
         : 'audit-before.json',
     );
+  const removed = await db.readSql((u) =>
+    u.one('SELECT marker_key FROM seed_markers WHERE marker_key=?', [SEED + ':removed']),
+  );
+  if (removed)
+    throw new Error('Bộ dữ liệu [MT] đã được xóa theo yêu cầu ngày 09/12/2026; không tự tạo lại hoặc refresh seed.');
   if (command === 'apply') return apply();
   if (command === 'verify') return verify();
   if (command === 'smoke') return smoke();
