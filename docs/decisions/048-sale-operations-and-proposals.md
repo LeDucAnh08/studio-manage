@@ -1,5 +1,7 @@
 # ADR-048: Sale điều phối và yêu cầu đặt hộ có khách xác nhận
 
+Phần khách xác nhận trước khi tạo đơn đặt hộ được thay thế bởi ADR-050 theo yêu cầu ngày 2026-12-08.
+
 Accepted — 03/12/2026, Asia/Bangkok. Người dùng chốt phạm vi và yêu cầu triển khai kế hoạch trong chat.
 
 ## Quyết định
