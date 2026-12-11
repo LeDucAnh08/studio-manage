@@ -1,0 +1,51 @@
+✔ new availability fixtures preserve daily pricing, inclusive periods and linked deposits (14.7413ms)
+✔ fixture windows exercise actual availability, inclusive boundaries and disjoint holds (10.7389ms)
+✔ invalid calendar anchors are rejected before any fixture is built (0.772ms)
+✖ availability seed is create-only, atomic and safe to replay in its isolated audit database (5460.1795ms)
+ℹ tests 4
+ℹ suites 0
+ℹ pass 3
+ℹ fail 1
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 13108.6737
+
+✖ failing tests:
+
+test at ops\tests\rental-availability.cjs:180:1
+✖ availability seed is create-only, atomic and safe to replay in its isolated audit database (5460.1795ms)
+  Error [MongoServerSelectionError]: connect ECONNREFUSED 127.0.0.1:27029
+      at Topology.selectServer (C:\Users\Admin\studio-manage\node_modules\mongodb\src\sdam\topology.ts:635:30)
+      at runNextTicks (node:internal/process/task_queues:65:5)
+      at processTimers (node:internal/timers:538:9)
+      at async Topology._connect (C:\Users\Admin\studio-manage\node_modules\mongodb\src\sdam\topology.ts:467:22)
+      at async Topology.connect (C:\Users\Admin\studio-manage\node_modules\mongodb\src\sdam\topology.ts:404:7)
+      at async topologyConnect (C:\Users\Admin\studio-manage\node_modules\mongodb\src\mongo_client.ts:695:9)
+      at async MongoClient._connect (C:\Users\Admin\studio-manage\node_modules\mongodb\src\mongo_client.ts:707:7)
+      at async MongoClient.connect (C:\Users\Admin\studio-manage\node_modules\mongodb\src\mongo_client.ts:619:7)
+      at async TestContext.<anonymous> (C:\Users\Admin\studio-manage\ops\tests\rental-availability.cjs:188:3)
+      at async Test.run (node:internal/test_runner/test:1332:7) {
+    errorLabelSet: Set(0) {},
+    reason: { type: 'Single', servers: Map(1) { '127.0.0.1:27029' => [Object] }, stale: false, compatible: true, heartbeatFrequencyMS: 10000, localThresholdMS: 15, setName: 'rs0', maxElectionId: null, maxSetVersion: null, commonWireVersion: 0, logicalSessionTimeoutMinutes: null },
+    code: undefined,
+    [cause]: Error [MongoNetworkError]: connect ECONNREFUSED 127.0.0.1:27029
+        at Socket.<anonymous> (C:\Users\Admin\studio-manage\node_modules\mongodb\src\cmap\connect.ts:395:16)
+        at Object.onceWrapper (node:events:631:26)
+        at Socket.emit (node:events:509:28)
+        at Socket.emit (node:domain:489:12)
+        at emitErrorNT (node:internal/streams/destroy:170:8)
+        at emitErrorCloseNT (node:internal/streams/destroy:129:3)
+        at processTicksAndRejections (node:internal/process/task_queues:90:21) {
+      errorLabelSet: Set(1) { 'ResetPool' },
+      beforeHandshake: false,
+      [cause]: Error: connect ECONNREFUSED 127.0.0.1:27029
+          at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1706:16) {
+        errno: -4078,
+        code: 'ECONNREFUSED',
+        syscall: 'connect',
+        address: '127.0.0.1',
+        port: 27029
+      }
+    }
+  }

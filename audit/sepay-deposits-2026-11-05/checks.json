@@ -1,0 +1,15 @@
+{
+  "mode": "local-sandbox",
+  "database": "studio_sepay_sandbox",
+  "username": "mango",
+  "bookingId": "6aebf6575c5136a7267d6867",
+  "checks": [
+    "prefilled-qr-details",
+    "sandbox-labelled",
+    "responsive-390px",
+    "signed-webhook",
+    "automatic-poll-confirmation",
+    "exactly-one-schedule-and-transaction",
+    "staff-reconciliation-visible"
+  ]
+}

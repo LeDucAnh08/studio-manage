@@ -1,0 +1,20 @@
+{
+  "progressHeight": 24,
+  "mobile": {
+    "scroll": 384,
+    "send": true,
+    "width": 390
+  },
+  "backContext": "/workflow-bookings?service=yearbook&view=editing&page=2",
+  "steps": [
+    "prepare",
+    "publish",
+    "share",
+    "selection-export",
+    "drive-preview",
+    "send",
+    "review",
+    "revision-restart"
+  ],
+  "deliveryErrors": 0
+}

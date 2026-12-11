@@ -1,0 +1,32 @@
+{
+  "database": "studio_db",
+  "accountantAccounts": 0,
+  "seedStatus": "completed",
+  "checks": [
+    {
+      "endpoint": "reports/finance",
+      "status": 200
+    },
+    {
+      "endpoint": "transactions",
+      "status": 200
+    },
+    {
+      "endpoint": "reports/finance",
+      "status": 403
+    },
+    {
+      "endpoint": "transactions",
+      "status": 403
+    },
+    {
+      "endpoint": "reports/finance",
+      "status": 401
+    },
+    {
+      "endpoint": "transactions",
+      "status": 401
+    }
+  ],
+  "verified": true
+}

@@ -1,0 +1,31 @@
+backend/src/config/queue.ts 476ms
+backend/src/services/jobQueue.ts 171ms
+backend/src/services/email.ts 232ms
+backend/src/services/backgroundOperations.ts 70ms
+backend/src/services/bookingAlbumCommand.ts 24ms
+backend/src/services/conceptAlbum.ts 227ms
+backend/src/models/BackgroundOperation.ts 20ms
+backend/src/workers/main.ts 99ms
+backend/src/workers/email.ts 43ms
+backend/src/workers/outboxDispatcher.ts 36ms
+backend/src/workers/maintenance.ts 30ms (unchanged)
+backend/src/app.ts 133ms (unchanged)
+backend/src/routes/bookingAlbum.ts 148ms
+backend/src/routes/conceptOrders.ts 215ms
+backend/src/routes/backgroundJobs.ts 48ms
+backend/src/utils/emailOutbox.ts 15ms
+backend/tests/background-jobs.cjs 532ms
+backend/tests/booking-album.cjs 368ms
+frontend/src/services/backgroundJobService.ts 42ms
+frontend/src/services/bookingAlbumService.ts 20ms (unchanged)
+frontend/src/services/conceptService.ts 254ms (unchanged)
+frontend/src/hooks/useAlbumOperation.ts 81ms
+frontend/src/hooks/useAlbumOperation.test.tsx 45ms
+frontend/src/pages/BookingAlbumPage.tsx 249ms
+frontend/src/pages/ConceptAlbumPanel.tsx 245ms
+frontend/src/pages/BookingAlbumPage.test.tsx 98ms
+ops/background-jobs.cjs 55ms
+ops/tests/background-jobs-ui.cjs 37ms
+package.json 11ms (unchanged)
+backend/package.json 3ms (unchanged)
+docker-compose.queue.yml 30ms

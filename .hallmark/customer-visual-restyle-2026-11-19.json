@@ -1,0 +1,15 @@
+{
+  "date": "2026-11-19",
+  "shape": "app screen",
+  "redesign": "restyle",
+  "scope": "customer order thumbnails and concept booking typography, spacing, portraits and controls",
+  "idea": "Existing studio photography, aligned booking edges and a quieter hierarchy",
+  "skills": ["taste-skill", "unslop", "hallmark"],
+  "material": "Existing catalog photography; concept order populated-state screenshots use a GET-only browser fixture because local DB has no concept orders",
+  "preserves": ["approved booking steps", "portrait-led cards and separate profile links", "contextual Back controls", "order list/preview/progress", "financial snapshots", "consent, availability and ownership rules"],
+  "evidence": "audit/customer-visual-restyle-2026-11-19/comparison.html",
+  "review": "independent finish review: ship; no concrete defects attributable to scope after recapture",
+  "tests": "114 frontend and 3 backend passed; 15 responsive checks and 12 concept-flow captures passed",
+  "build": "frontend production build and backend TypeScript passed",
+  "limitation": "Whole-frontend formatting check reports an unchanged photographerPortfolioService.ts file; six existing ESLint warnings"
+}

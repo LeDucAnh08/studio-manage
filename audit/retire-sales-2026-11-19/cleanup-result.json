@@ -1,0 +1,14 @@
+{
+  "fingerprint": "6165cf3cbbfa2cebe2804effe8964075880ba23571631062e495638182673ef1",
+  "removed": {
+    "users": 3,
+    "customers": 20,
+    "feedbacks": 8,
+    "transactions": 45,
+    "schedules": 17,
+    "students": 802,
+    "bookingworkflows": 20,
+    "bookings": 20
+  },
+  "at": "2026-11-19T08:09:34.064Z"
+}

@@ -1,0 +1,18 @@
+{
+  "fingerprint": "06ca6dffcda950e273a37cbb7f00cb01af7058591ef022e55b2578c6cefafc38",
+  "removed": {
+    "bookingdeliveryphotos": 6,
+    "bookings": 10,
+    "bookingworkflows": 10,
+    "categories": 8,
+    "customers": 8,
+    "feedbacks": 1,
+    "rentalorders": 5,
+    "schedules": 8,
+    "students": 200,
+    "transactions": 44,
+    "users": 1
+  },
+  "verified": true,
+  "at": "2026-11-21T09:30:14.177Z"
+}

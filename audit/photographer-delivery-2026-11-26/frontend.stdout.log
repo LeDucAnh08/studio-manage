@@ -1,0 +1,73 @@
+
+  VITE v5.4.21  ready in 1025 ms
+
+  ➜  Local:   http://127.0.0.1:4001/
+  ➜  press h + enter to show help
+10:15:46 [vite] hmr update /src/components/PhotographerDeliveryWorkspace.tsx, /src/index.css
+10:15:47 [vite] hmr update /src/styles/photographer-delivery.css
+10:15:49 [vite] page reload src/components/PhotographerDeliveryWorkspace.test.tsx
+10:15:55 [vite] page reload src/components/PhotographerDeliveryWorkspace.test.tsx
+10:24:55 [vite] hmr update /src/components/PhotographerOrder.tsx, /src/index.css
+10:24:57 [vite] hmr update /src/pages/BookingWorkflowDetailPage.tsx, /src/index.css
+10:48:41 [vite] hmr update /src/components/PhotographerDeliveryWorkspace.tsx, /src/index.css
+10:48:43 [vite] hmr update /src/styles/photographer-delivery.css
+10:49:40 [vite] hmr update /src/components/PhotographerDeliveryWorkspace.tsx, /src/index.css
+10:54:31 [vite] hmr update /src/components/PhotographerDeliveryWorkspace.tsx, /src/index.css
+10:54:33 [vite] hmr update /src/styles/photographer-delivery.css
+10:55:37 [vite] hmr update /src/components/PhotographerDeliveryWorkspace.tsx, /src/index.css
+10:55:38 [vite] hmr update /src/styles/photographer-delivery.css
+11:10:44 [vite] hmr update /src/components/PhotographerDeliveryWorkspace.tsx, /src/index.css
+11:10:56 [vite] hmr update /src/styles/photographer-delivery.css
+14:27:32 [vite] hmr update /src/pages/BookingAlbumPage.tsx, /src/index.css
+14:27:59 [vite] hmr update /src/pages/BookingAlbumPage.tsx, /src/index.css
+14:28:21 [vite] hmr update /src/pages/BookingDeliveryPage.tsx, /src/index.css
+14:28:22 [vite] hmr update /src/styles/booking-delivery.css
+14:29:08 [vite] hmr update /src/pages/BookingAlbumPage.tsx, /src/index.css
+14:29:08 [vite] hmr update /src/pages/BookingDeliveryPage.tsx, /src/index.css
+14:30:38 [vite] page reload src/pages/BookingAlbumPage.test.tsx
+14:30:40 [vite] page reload src/pages/BookingDeliveryPage.test.tsx
+14:30:59 [vite] page reload src/pages/BookingAlbumPage.test.tsx
+14:30:59 [vite] page reload src/pages/BookingDeliveryPage.test.tsx
+14:42:21 [vite] page reload src/pages/BookingAlbumPage.test.tsx
+14:42:34 [vite] page reload src/pages/BookingAlbumPage.test.tsx
+14:55:05 [vite] hmr update /src/index.css, /src/pages/BookingAlbumPage.tsx, /src/components/PhotographerDeliveryWorkspace.tsx
+14:55:07 [vite] hmr update /src/components/BookingAlbumImage.tsx, /src/index.css
+14:57:53 [vite] page reload src/pages/BookingAlbumPage.test.tsx
+14:57:54 [vite] page reload src/pages/BookingDeliveryPage.test.tsx
+14:58:14 [vite] page reload src/pages/BookingAlbumPage.test.tsx
+14:58:14 [vite] page reload src/pages/BookingDeliveryPage.test.tsx
+15:09:38 [vite] page reload src/pages/BookingAlbumPage.test.tsx
+15:09:41 [vite] page reload src/pages/BookingDeliveryPage.test.tsx
+15:09:56 [vite] page reload src/pages/BookingAlbumPage.test.tsx
+15:20:21 [vite] hmr update /src/components/BookingAlbumImage.tsx, /src/index.css
+15:20:56 [vite] page reload src/pages/BookingAlbumPage.test.tsx
+15:21:16 [vite] hmr update /src/components/BookingAlbumImage.tsx, /src/index.css
+15:37:32 [vite] hmr update /src/index.css, /src/pages/BookingAlbumPage.tsx, /src/components/PhotographerDeliveryWorkspace.tsx
+15:37:34 [vite] hmr update /src/index.css, /src/components/customer/DeliveryPhotoUpload.tsx, /src/components/customer/DeliveryPhotoGallery.tsx
+15:37:35 [vite] hmr update /src/components/BookingAlbumImage.tsx, /src/index.css
+15:37:37 [vite] hmr update /src/components/customer/DeliveryPhotoUpload.tsx, /src/index.css
+15:38:46 [vite] hmr update /src/pages/BookingDeliveryPage.tsx, /src/index.css
+15:39:49 [vite] hmr update /src/components/PhotographerDeliveryWorkspace.tsx, /src/index.css
+15:40:51 [vite] hmr update /src/components/PhotographerDeliveryWorkspace.tsx, /src/index.css
+15:41:21 [vite] hmr update /src/components/PhotographerDeliveryWorkspace.tsx, /src/index.css
+15:43:19 [vite] hmr update /src/components/customer/DeliveryPhotoUpload.tsx, /src/index.css
+15:43:21 [vite] page reload src/components/PhotographerDeliveryWorkspace.test.tsx
+15:43:52 [vite] page reload src/pages/BookingDeliveryPage.test.tsx
+15:44:45 [vite] hmr update /src/components/BookingAlbumImage.tsx, /src/index.css
+15:44:45 [vite] hmr update /src/components/PhotographerDeliveryWorkspace.tsx, /src/index.css
+15:44:45 [vite] page reload src/components/PhotographerDeliveryWorkspace.test.tsx
+15:44:46 [vite] hmr update /src/components/customer/DeliveryPhotoUpload.tsx, /src/index.css
+15:44:46 [vite] hmr update /src/pages/BookingDeliveryPage.tsx, /src/index.css
+15:44:46 [vite] page reload src/pages/BookingDeliveryPage.test.tsx
+15:44:46 [vite] hmr update /src/index.css, /src/pages/BookingAlbumPage.tsx, /src/components/PhotographerDeliveryWorkspace.tsx
+15:46:42 [vite] hmr update /src/components/PhotographerDeliveryWorkspace.tsx, /src/index.css
+15:46:44 [vite] hmr update /src/components/customer/DeliveryPhotoUpload.tsx, /src/index.css
+15:48:03 [vite] hmr update /src/components/PhotographerDeliveryWorkspace.tsx, /src/index.css
+15:50:03 [vite] hmr update /src/components/PhotographerDeliveryWorkspace.tsx, /src/index.css
+15:50:04 [vite] page reload src/components/PhotographerDeliveryWorkspace.test.tsx
+15:50:14 [vite] page reload src/components/PhotographerDeliveryWorkspace.test.tsx
+15:54:07 [vite] hmr update /src/components/PhotographerDeliveryWorkspace.tsx, /src/index.css
+15:54:09 [vite] page reload src/components/PhotographerDeliveryWorkspace.test.tsx
+15:54:18 [vite] hmr update /src/components/PhotographerDeliveryWorkspace.tsx, /src/index.css
+15:54:57 [vite] hmr update /src/components/PhotographerDeliveryWorkspace.tsx, /src/index.css
+15:55:18 [vite] hmr update /src/components/PhotographerDeliveryWorkspace.tsx, /src/index.css

@@ -1,0 +1,33 @@
+▶ background jobs recover durable work, preserve album permissions and stop cleanly
+  ✔ config rejects unsafe namespaces; scope separates databases and legacy remains default (9.8273ms)
+  ✔ email committed before enqueue is dispatched once; redis job payload contains only IDs (1873.666ms)
+  ✔ transient retry preserves provider key and original attempt window (458.4618ms)
+  ✔ terminal and uncertain deliveries never get automatically queued again (110.3804ms)
+  ✔ HTTP 202 is durable and does not perform Drive work in API; operation access is scoped (2054.7614ms)
+  ✔ lost Redis job is recovered, and selection/notes survive replay (725.2578ms)
+  ✔ version conflict and revoked access do not change published snapshot (1072.7838ms)
+  ✔ permission is checked again after loading Drive and before committing (2004.2427ms)
+  ✔ Drive outages terminate within budget and retain previous snapshot (1200.687ms)
+  ✔ concept synchronization uses the same durable operation and current assignment checks (221.5124ms)
+  ✔ mode barrier prevents workers from continuing after rollback; maintenance can safely rerun (412.1823ms)
+  ✔ legacy fallback keeps synchronous album commands compatible in both services (1220.9218ms)
+[Jobs] Redis connection unavailable
+  ✔ Redis restart preserves waiting jobs and outage does not prevent durable API work (15386.4761ms)
+  ✔ a real worker entrypoint processes jobs and drains on Windows IPC shutdown (4626.1667ms)
+✔ background jobs recover durable work, preserve album permissions and stop cleanly (42942.1368ms)
+✔ local Resend demo permits HTTP loopback only in development (8.4304ms)
+✔ real email with SePay Test requires explicit opt-in on the local development main database (3.7564ms)
+MongoDB connected to database: studio_db
+MongoDB connected to database: studio_db
+MongoDB connected to database: studio_sepay_sandbox
+MongoDB connected to database: studio_sepay_sandbox
+✔ provider Test mode on studio_db needs explicit local development opt-in and cannot simulate payments (41.3658ms)
+✔ startup honors its explicit database URI and keeps sandbox email isolated (7.5557ms)
+ℹ tests 19
+ℹ suites 0
+ℹ pass 19
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 66281.5283

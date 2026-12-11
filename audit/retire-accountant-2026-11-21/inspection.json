@@ -1,0 +1,532 @@
+{
+  "users": [
+    {
+      "_id": "db8147f8e2b08754e8977d0f",
+      "username": "ketoan.maianh",
+      "roles": [
+        5
+      ]
+    }
+  ],
+  "collections": {
+    "bookingalbumselections": {
+      "total": 0,
+      "directlyLinked": 0
+    },
+    "rentalorders": {
+      "total": 6,
+      "directlyLinked": 5,
+      "origins": [
+        {
+          "id": "6afd513dc17f7d1fdfc50db3",
+          "creationKey": "rental-reset-2026-11-18-4dd2a053-0",
+          "booking": "",
+          "workflowBooking": ""
+        },
+        {
+          "id": "6afd513dc17f7d1fdfc50dc2",
+          "creationKey": "rental-reset-2026-11-18-4dd2a053-1",
+          "booking": "",
+          "workflowBooking": ""
+        },
+        {
+          "id": "6afd513dc17f7d1fdfc50dd6",
+          "creationKey": "rental-reset-2026-11-18-4dd2a053-2",
+          "booking": "",
+          "workflowBooking": ""
+        },
+        {
+          "id": "6afd513dc17f7d1fdfc50deb",
+          "creationKey": "rental-reset-2026-11-18-4dd2a053-3",
+          "booking": "",
+          "workflowBooking": ""
+        },
+        {
+          "id": "6afd513dc17f7d1fdfc50dfd",
+          "creationKey": "rental-reset-2026-11-18-4dd2a053-4",
+          "booking": "",
+          "workflowBooking": ""
+        }
+      ]
+    },
+    "resourcelocks": {
+      "total": 1,
+      "directlyLinked": 0
+    },
+    "sepayreceipts": {
+      "total": 0,
+      "directlyLinked": 0
+    },
+    "conceptphotos": {
+      "total": 0,
+      "directlyLinked": 0
+    },
+    "accountrequests": {
+      "total": 0,
+      "directlyLinked": 0
+    },
+    "feedbacks": {
+      "total": 1,
+      "directlyLinked": 0
+    },
+    "bookingdeliveryphotos": {
+      "total": 6,
+      "directlyLinked": 0
+    },
+    "conceptorders": {
+      "total": 0,
+      "directlyLinked": 0
+    },
+    "concepts": {
+      "total": 4,
+      "directlyLinked": 0
+    },
+    "conceptalbums": {
+      "total": 0,
+      "directlyLinked": 0
+    },
+    "costumes": {
+      "total": 26,
+      "directlyLinked": 0
+    },
+    "conceptpackages": {
+      "total": 6,
+      "directlyLinked": 0
+    },
+    "bookingalbums": {
+      "total": 0,
+      "directlyLinked": 0
+    },
+    "categories": {
+      "total": 14,
+      "directlyLinked": 8
+    },
+    "emailoutboxes": {
+      "total": 3,
+      "directlyLinked": 0
+    },
+    "bookingalbumphotos": {
+      "total": 0,
+      "directlyLinked": 0
+    },
+    "photographerunavailabilities": {
+      "total": 0,
+      "directlyLinked": 0
+    },
+    "users": {
+      "total": 29,
+      "directlyLinked": 1
+    },
+    "costumetypes": {
+      "total": 6,
+      "directlyLinked": 0
+    },
+    "packages": {
+      "total": 5,
+      "directlyLinked": 0
+    },
+    "transactions": {
+      "total": 44,
+      "directlyLinked": 44,
+      "origins": [
+        {
+          "id": "8b00962a976e569b4304ff90",
+          "description": "Giặt hấp áo dài, vest sau đợt chụp · đợt 1",
+          "booking": "",
+          "workflowBooking": ""
+        },
+        {
+          "id": "69389e46ba0329e837783667",
+          "description": "Pin máy ảnh, thẻ nhớ và vật tư buổi chụp · đợt 1",
+          "booking": "",
+          "workflowBooking": ""
+        },
+        {
+          "id": "0dfa933cf2166929ac166859",
+          "description": "Thiết kế và truyền thông mùa kỷ yếu · đợt 1",
+          "booking": "",
+          "workflowBooking": ""
+        },
+        {
+          "id": "34c5af33048c5486999b4936",
+          "description": "Điện, internet và vật tư studio · đợt 1",
+          "booking": "",
+          "workflowBooking": ""
+        },
+        {
+          "id": "f2a069e909a70fcd4ece65c0",
+          "description": "Giặt hấp áo dài, vest sau đợt chụp · đợt 2",
+          "booking": "",
+          "workflowBooking": ""
+        },
+        {
+          "id": "b812865ee241c24acb83c220",
+          "description": "Pin máy ảnh, thẻ nhớ và vật tư buổi chụp · đợt 2",
+          "booking": "",
+          "workflowBooking": ""
+        },
+        {
+          "id": "94f4df8400b2b8a0f22a125e",
+          "description": "Thiết kế và truyền thông mùa kỷ yếu · đợt 2",
+          "booking": "",
+          "workflowBooking": ""
+        },
+        {
+          "id": "535e83524e51540e00ec6041",
+          "description": "Điện, internet và vật tư studio · đợt 2",
+          "booking": "",
+          "workflowBooking": ""
+        },
+        {
+          "id": "1b1dd4f019f174eb18633bcd",
+          "description": "Giặt hấp áo dài, vest sau đợt chụp · đợt 3",
+          "booking": "",
+          "workflowBooking": ""
+        },
+        {
+          "id": "a0a7029c3e2f9a7a1e94e0bc",
+          "description": "Pin máy ảnh, thẻ nhớ và vật tư buổi chụp · đợt 3",
+          "booking": "",
+          "workflowBooking": ""
+        },
+        {
+          "id": "43729482054892168cf278aa",
+          "description": "Thiết kế và truyền thông mùa kỷ yếu · đợt 3",
+          "booking": "",
+          "workflowBooking": ""
+        },
+        {
+          "id": "1ca9e3215b6de6357f772991",
+          "description": "Điện, internet và vật tư studio · đợt 3",
+          "booking": "",
+          "workflowBooking": ""
+        },
+        {
+          "id": "67a909e496eb6482f0db7a72",
+          "description": "Giặt hấp áo dài, vest sau đợt chụp · đợt 4",
+          "booking": "",
+          "workflowBooking": ""
+        },
+        {
+          "id": "6c8fe68732550116cbaec81e",
+          "description": "Pin máy ảnh, thẻ nhớ và vật tư buổi chụp · đợt 4",
+          "booking": "",
+          "workflowBooking": ""
+        },
+        {
+          "id": "5a903f70f87759d3dd48d78e",
+          "description": "Thiết kế và truyền thông mùa kỷ yếu · đợt 4",
+          "booking": "",
+          "workflowBooking": ""
+        },
+        {
+          "id": "5cf96ab678d6ab5e5d978c4d",
+          "description": "Điện, internet và vật tư studio · đợt 4",
+          "booking": "",
+          "workflowBooking": ""
+        },
+        {
+          "id": "38d6af061f8fd04ecfcd01fa",
+          "description": "Giặt hấp áo dài, vest sau đợt chụp · đợt 5",
+          "booking": "",
+          "workflowBooking": ""
+        },
+        {
+          "id": "3047a320d4108db42eb9ae6c",
+          "description": "Pin máy ảnh, thẻ nhớ và vật tư buổi chụp · đợt 5",
+          "booking": "",
+          "workflowBooking": ""
+        },
+        {
+          "id": "df80164bc640f5f1a0a9d1f5",
+          "description": "Thiết kế và truyền thông mùa kỷ yếu · đợt 5",
+          "booking": "",
+          "workflowBooking": ""
+        },
+        {
+          "id": "95ca2d25b147b5acb8626395",
+          "description": "Điện, internet và vật tư studio · đợt 5",
+          "booking": "",
+          "workflowBooking": ""
+        },
+        {
+          "id": "d5319dcc73fc75e88d2c689b",
+          "description": "Giặt hấp áo dài, vest sau đợt chụp · đợt 6",
+          "booking": "",
+          "workflowBooking": ""
+        },
+        {
+          "id": "8d2e2b9eb95edcdf666913fa",
+          "description": "Pin máy ảnh, thẻ nhớ và vật tư buổi chụp · đợt 6",
+          "booking": "",
+          "workflowBooking": ""
+        },
+        {
+          "id": "66a37e81d1aec58a0dba43a0",
+          "description": "Thiết kế và truyền thông mùa kỷ yếu · đợt 6",
+          "booking": "",
+          "workflowBooking": ""
+        },
+        {
+          "id": "e0c29e2584bd849eb5270a29",
+          "description": "Điện, internet và vật tư studio · đợt 6",
+          "booking": "",
+          "workflowBooking": ""
+        },
+        {
+          "id": "14d52907d5ea791d102fa9ec",
+          "description": "[DỮ LIỆU MẪU mango] Đặt cọc [Mẫu mango] 12A03 · Chờ đặt cọc",
+          "booking": "",
+          "workflowBooking": "a69ec621013f2cbf4074e3e3"
+        },
+        {
+          "id": "a44d2c50b2faf43ccca885c6",
+          "description": "[DỮ LIỆU MẪU mango] Đặt cọc [Mẫu mango] 12A04 · Đã đủ tiền cọc",
+          "booking": "",
+          "workflowBooking": "0c33dde5884559d1ef33bdc4"
+        },
+        {
+          "id": "6ccb18eed7947a495ffbefcc",
+          "description": "[DỮ LIỆU MẪU mango] Đặt cọc [Mẫu mango] 12A05 · Đã chốt lịch",
+          "booking": "",
+          "workflowBooking": "1623a0405aa5d4852f7830b7"
+        },
+        {
+          "id": "b060cb6eebfac8bd3c83d13b",
+          "description": "[DỮ LIỆU MẪU mango] Đặt cọc [Mẫu mango] 12A06 · Đang chụp",
+          "booking": "",
+          "workflowBooking": "340fb6b0d162f3d583825984"
+        },
+        {
+          "id": "71ee6e9e35d7e6fa05e14678",
+          "description": "[DỮ LIỆU MẪU mango] Đặt cọc [Mẫu mango] 12A07 · Đang hậu kỳ",
+          "booking": "",
+          "workflowBooking": "cd640af24f4a480c5de7e877"
+        },
+        {
+          "id": "7e3a992e7bb9d1ff6cf25a54",
+          "description": "[DỮ LIỆU MẪU mango] Đặt cọc [Mẫu mango] 12A08 · Đã bàn giao",
+          "booking": "",
+          "workflowBooking": "a1cb560ddff53e2331375b45"
+        },
+        {
+          "id": "19b2d378d77dcd56163bfe88",
+          "description": "[DỮ LIỆU MẪU mango] Đặt cọc [Mẫu mango] 12A09 · Đang chỉnh sửa",
+          "booking": "",
+          "workflowBooking": "d94807b6d5019c5f3a98631b"
+        },
+        {
+          "id": "aac509fe18230bdf8b36a7cf",
+          "description": "[DỮ LIỆU MẪU mango] Đặt cọc [Mẫu mango] 12A10 · Đã nghiệm thu",
+          "booking": "",
+          "workflowBooking": "2c5ee403a09e25310c05b8dd"
+        },
+        {
+          "id": "7d9d36a3b99ba0c2d21724a9",
+          "description": "[DỮ LIỆU MẪU mango] Đặt cọc [Mẫu mango] 12A11 · Hoàn tất",
+          "booking": "",
+          "workflowBooking": "9f097a9795a2da1a84bc07bf"
+        },
+        {
+          "id": "6d6379104c46fbdfeba04b24",
+          "description": "[DỮ LIỆU MẪU mango] Thanh toán còn lại [Mẫu mango] 12A11 · Hoàn tất",
+          "booking": "",
+          "workflowBooking": "9f097a9795a2da1a84bc07bf"
+        },
+        {
+          "id": "816231e9a71f2220e479d22d",
+          "description": "[DỮ LIỆU MẪU mango] Đặt cọc [Mẫu mango] 12A12 · Yêu cầu thay đổi",
+          "booking": "",
+          "workflowBooking": "156e9fdab5ef591b86b3f0e8"
+        },
+        {
+          "id": "6afd513dc17f7d1fdfc50dba",
+          "description": "[DỮ LIỆU MẪU] Chờ nhận đồ · Còn tiền thuê",
+          "booking": "",
+          "workflowBooking": ""
+        },
+        {
+          "id": "6afd513dc17f7d1fdfc50dc9",
+          "description": "[DỮ LIỆU MẪU] Chờ nhận đồ · Đã trả đủ",
+          "booking": "",
+          "workflowBooking": ""
+        },
+        {
+          "id": "6afd513dc17f7d1fdfc50dcb",
+          "description": "[DỮ LIỆU MẪU] Chờ nhận đồ · Đã trả đủ",
+          "booking": "",
+          "workflowBooking": ""
+        },
+        {
+          "id": "6afd513dc17f7d1fdfc50ddd",
+          "description": "[DỮ LIỆU MẪU] Đang thuê",
+          "booking": "",
+          "workflowBooking": ""
+        },
+        {
+          "id": "6afd513dc17f7d1fdfc50ddf",
+          "description": "[DỮ LIỆU MẪU] Đang thuê",
+          "booking": "",
+          "workflowBooking": ""
+        },
+        {
+          "id": "6afd513dc17f7d1fdfc50ded",
+          "description": "[DỮ LIỆU MẪU] Đã trả · Chờ đối soát",
+          "booking": "",
+          "workflowBooking": ""
+        },
+        {
+          "id": "6afd513dc17f7d1fdfc50def",
+          "description": "[DỮ LIỆU MẪU] Đã trả · Chờ đối soát",
+          "booking": "",
+          "workflowBooking": ""
+        },
+        {
+          "id": "6afd513dc17f7d1fdfc50dff",
+          "description": "[DỮ LIỆU MẪU] Hoàn tất",
+          "booking": "",
+          "workflowBooking": ""
+        },
+        {
+          "id": "6afd513dc17f7d1fdfc50e01",
+          "description": "[DỮ LIỆU MẪU] Hoàn tất",
+          "booking": "",
+          "workflowBooking": ""
+        }
+      ]
+    },
+    "conceptsettings": {
+      "total": 0,
+      "directlyLinked": 0
+    },
+    "projectmetadata": {
+      "total": 1,
+      "directlyLinked": 0,
+      "markers": [
+        {
+          "id": "realistic:v1",
+          "status": "completed",
+          "recordKeys": [
+            "services",
+            "expenses",
+            "groups"
+          ],
+          "serviceKeys": [
+            "bookings",
+            "workflows",
+            "schedules",
+            "rentals",
+            "transactions",
+            "feedback"
+          ],
+          "rentals": [
+            "3d2f6cf5e8228fbcb1dd89d9",
+            "74430b61b21bf823f4024f36",
+            "385742ce9d39d564a9124dee",
+            "049b3148c60eacf20a2fe719",
+            "e9d36a0c90e9ddaf36b845a4",
+            "6d0d9ad06a0fbb0ccb9322f4",
+            "df645b9e91c9d78f41bca70d",
+            "a993197ce5c9a93f88affcde",
+            "6d23caf8d18aa3f91661fd68",
+            "fdf9a60530dbc706b670a5ba",
+            "6a96b6db926e642b4405bf55",
+            "3a0687a6272c7a0016e4227c",
+            "774a6f94cb4c98c6904b90c7",
+            "ccefb0e2fda096e33519a78a",
+            "4df79831673273921a3effe3",
+            "eaf52751b698befebdb0aac0",
+            "b011649dc00dd5ea9a3ed820",
+            "7564921e8ed8373e3fdff658",
+            "4a21d15514308995f8f55bb3",
+            "5f41a4dd07c5beb64c82f66a",
+            "64f172cc2d653facf4fbe6bf",
+            "f07c3486f52762427864c6af",
+            "54cf3a0880282a35cb2e8082",
+            "ea3580ae1d1782e5b687ca2a"
+          ]
+        }
+      ]
+    },
+    "seasons": {
+      "total": 3,
+      "directlyLinked": 0
+    },
+    "schedules": {
+      "total": 8,
+      "directlyLinked": 0
+    },
+    "customers": {
+      "total": 8,
+      "directlyLinked": 0
+    },
+    "bookings": {
+      "total": 17,
+      "directlyLinked": 0
+    },
+    "students": {
+      "total": 200,
+      "directlyLinked": 0
+    },
+    "photographerprofiles": {
+      "total": 4,
+      "directlyLinked": 0
+    },
+    "bookingworkflows": {
+      "total": 16,
+      "directlyLinked": 10,
+      "origins": [
+        {
+          "id": "a7e1a1b5964a2ad3ed2b4742",
+          "booking": "a69ec621013f2cbf4074e3e3",
+          "workflowBooking": ""
+        },
+        {
+          "id": "930e29c81e38dbf58899c544",
+          "booking": "0c33dde5884559d1ef33bdc4",
+          "workflowBooking": ""
+        },
+        {
+          "id": "fa817b5f6bd1540df5e9cede",
+          "booking": "1623a0405aa5d4852f7830b7",
+          "workflowBooking": ""
+        },
+        {
+          "id": "2bac0ec06dca1e79f381c26f",
+          "booking": "340fb6b0d162f3d583825984",
+          "workflowBooking": ""
+        },
+        {
+          "id": "e31159f3dc6d30d9ef227213",
+          "booking": "cd640af24f4a480c5de7e877",
+          "workflowBooking": ""
+        },
+        {
+          "id": "a03595c2183363922e8eb7eb",
+          "booking": "a1cb560ddff53e2331375b45",
+          "workflowBooking": ""
+        },
+        {
+          "id": "03d24f38c880843893884f58",
+          "booking": "d94807b6d5019c5f3a98631b",
+          "workflowBooking": ""
+        },
+        {
+          "id": "55bcde60ba87e204c0fc7453",
+          "booking": "2c5ee403a09e25310c05b8dd",
+          "workflowBooking": ""
+        },
+        {
+          "id": "9acf02fa5fc1aef69e81b245",
+          "booking": "9f097a9795a2da1a84bc07bf",
+          "workflowBooking": ""
+        },
+        {
+          "id": "48722b24af573a000a8a5c92",
+          "booking": "156e9fdab5ef591b86b3f0e8",
+          "workflowBooking": ""
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,24 @@
+✔ concept cancellation boundaries, original-date protection and one reschedule (4.1034ms)
+▶ concept HTTP, shared resources, SePay, operations and Drive album
+  ✔ concept detail content is public, validated and preserved on legacy edits (2201.7652ms)
+  ✔ catalog management, public profiles, verified email and empty days (3287.6943ms)
+  ✔ personal photographer profiles are validated, public-only and legacy compatible (432.9692ms)
+  ✔ package presentation validates, persists and survives legacy edits (616.6576ms)
+  ✔ included wardrobe accepts measurements, validates each person and preserves legacy inventory (1016.4783ms)
+  ✔ checkout idempotency, last studio race and shared inventory hold (231.3237ms)
+  ✔ signed partial deposits, duplicate receipt, overpayment and exactly one schedule (267.2995ms)
+  ✔ ownership, legacy schedule/ledger protection and atomic reschedule (222.9888ms)
+  ✔ expiry ignores late money and cancellation records actual refunds (302.7465ms)
+  ✔ shoot completion and remaining payment gate album and sharing (411.8794ms)
+  ✔ server selections, stale writes, extra fee, reopen credit and immutable selection history (667.3026ms)
+  ✔ read-only expiring guest links, image permission and downloadable ZIP (3434.1311ms)
+  ✔ two aggregate feedback rounds and third paid request cannot start before payment (894.1346ms)
+✔ concept HTTP, shared resources, SePay, operations and Drive album (23125.2743ms)
+ℹ tests 15
+ℹ suites 0
+ℹ pass 15
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 24709.346

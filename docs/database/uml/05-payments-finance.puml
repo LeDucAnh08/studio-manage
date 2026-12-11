@@ -1,0 +1,143 @@
+@startuml
+' Generated from studio-mysql.dbml. Do not edit generated files.
+' Source SHA-256: 7e5c549a8442d242941c406b4a35e57b359bdd605e93a24fbfb0388d76808ca6
+hide methods
+hide circle
+skinparam classAttributeIconSize 0
+skinparam shadowing false
+skinparam linetype polyline
+skinparam defaultFontName Arial
+skinparam classBackgroundColor #FFFFFF
+skinparam classBorderColor #718096
+skinparam ArrowColor #718096
+left to right direction
+title Thanh toán và tài chính
+
+class "payment_requests" as C_payment_requests <<entity>> {
+  + id : bigint {PK}
+  + order_id : bigint {FK}
+  + kind : varchar(20)
+  + reference : varchar(191) {UK}
+  + amount : decimal(18,0)
+  + provider : varchar(20) [0..1]
+  + mode : varchar(20) [0..1]
+  + bank_code : varchar(40) [0..1]
+  + bank_gateway : varchar(100) [0..1]
+  + bank_name : varchar(255) [0..1]
+  + account_number : varchar(100) [0..1]
+  + account_name : varchar(255) [0..1]
+  + status : varchar(20)
+  + expires_at : datetime(3) [0..1]
+  + created_at : datetime(3)
+  .. Khóa duy nhất ghép ..
+  UK : id + order_id
+}
+
+class "payments" as C_payments <<entity>> {
+  + id : bigint {PK}
+  + order_id : bigint {FK}
+  + request_id : bigint [0..1] {FK}
+  + kind : varchar(20)
+  + amount : decimal(18,0)
+  + method : varchar(30) [0..1]
+  + reference : varchar(191) [0..1]
+  + source : varchar(20) [0..1]
+  + provider_receipt_id : bigint [0..1] {FK, UK}
+  + recorded_by : bigint [0..1] {FK}
+  + received_at : datetime(3)
+  .. Khóa duy nhất ghép ..
+  UK : id + order_id
+}
+
+class "finance_categories" as C_finance_categories <<entity>> {
+  + id : bigint {PK}
+  + name : varchar(255)
+  + type : varchar(10)
+  + is_default : boolean
+  + created_by : bigint [0..1] {FK}
+  + created_at : datetime(3)
+  + updated_at : datetime(3)
+}
+
+class "finance_transactions" as C_finance_transactions <<entity>> {
+  + id : bigint {PK}
+  + order_id : bigint [0..1] {FK}
+  + payment_id : bigint [0..1] {FK, UK}
+  + class_id : bigint [0..1] {FK}
+  + category_id : bigint {FK}
+  + type : varchar(10)
+  + amount : decimal(18,0)
+  + description : text [0..1]
+  + transaction_at : datetime(3)
+  + created_by : bigint [0..1] {FK}
+  + refund_processed : boolean
+  + payment_source : varchar(20) [0..1]
+  + provider_receipt_id : bigint [0..1] {FK}
+  + created_at : datetime(3)
+  + updated_at : datetime(3)
+}
+
+class "sepay_receipts" as C_sepay_receipts <<entity>> {
+  + id : bigint {PK}
+  + mode : varchar(20)
+  + provider_transaction_id : varchar(191)
+  + bank_reference : varchar(191) [0..1]
+  + gateway : varchar(100)
+  + account_number : varchar(100)
+  + content : text
+  + code : varchar(191) [0..1]
+  + amount : decimal(18,0)
+  + direction : varchar(10)
+  + transaction_at : datetime(3)
+  + order_id : bigint [0..1] {FK}
+  + status : varchar(20)
+  + reason : text [0..1]
+  + has_conflict : boolean
+  + conflicts : json [0..1]
+  + payload_hash : varchar(255)
+  + resolved_by : bigint [0..1] {FK}
+  + resolution_note : text [0..1]
+  + resolved_at : datetime(3) [0..1]
+  + created_at : datetime(3)
+  + updated_at : datetime(3)
+  .. Khóa duy nhất ghép ..
+  UK : id + order_id
+  UK : mode + provider_transaction_id
+  UK : mode + gateway + account_number + bank_reference
+}
+
+class "orders" as C_orders <<reference>> {
+  + id : bigint {PK}
+}
+
+class "users" as C_users <<reference>> {
+  + id : bigint {PK}
+}
+
+class "classYearbook" as C_classYearbook <<reference>> {
+  + id : bigint {PK}
+}
+
+C_orders "1" -- "0..*" C_payment_requests : order_id
+C_orders "0..1" -- "0..*" C_sepay_receipts : order_id
+C_users "0..1" -- "0..*" C_sepay_receipts : resolved_by
+C_orders "1" -- "0..*" C_payments : order_id
+C_payment_requests "0..1" -- "0..*" C_payments : request_id + order_id
+C_sepay_receipts "0..1" -- "0..1" C_payments : provider_receipt_id + order_id
+C_users "0..1" -- "0..*" C_payments : recorded_by
+C_users "0..1" -- "0..*" C_finance_categories : created_by
+C_orders "0..1" -- "0..*" C_finance_transactions : order_id
+C_payments "0..1" -- "0..1" C_finance_transactions : payment_id + order_id
+C_classYearbook "0..1" -- "0..*" C_finance_transactions : class_id
+C_finance_categories "1" -- "0..*" C_finance_transactions : category_id
+C_users "0..1" -- "0..*" C_finance_transactions : created_by
+C_sepay_receipts "0..1" -- "0..*" C_finance_transactions : provider_receipt_id
+
+legend bottom left
+  5 lớp chính; 14 liên kết trong hình.
+  PK: khóa chính; FK: khóa ngoại; UK: khóa duy nhất.
+  [0..1] cạnh thuộc tính: có thể NULL. Bội số cạnh đường nối: số đối tượng liên kết.
+  <<reference>>: chỉ lặp khóa của lớp ở nhóm khác để đọc quan hệ.
+  Liên kết là association; không suy ra kế thừa hoặc xóa cascade từ FK.
+endlegend
+@enduml

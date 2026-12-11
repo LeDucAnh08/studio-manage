@@ -1,0 +1,17 @@
+
+ RUN  v2.1.9 C:/Users/Admin/studio-manage/frontend
+
+Browserslist: browsers data (caniuse-lite) is 7 months old. Please run:
+  npx update-browserslist-db@latest
+  Why you should do it regularly: https://github.com/browserslist/update-db#readme
+stderr | src/components/customer/CustomerHeader.test.tsx > Customer shared navigation > keeps notifications next to the account control for a signed-in customer at /portfolio
+⚠️ React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_starttransition.
+⚠️ React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_relativesplatpath.
+
+ ✓ src/components/customer/CustomerHeader.test.tsx (30 tests) 1826ms
+
+ Test Files  1 passed (1)
+      Tests  30 passed (30)
+   Start at  12:13:09
+   Duration  44.89s (transform 1.01s, setup 8.49s, collect 3.76s, tests 1.83s, environment 29.18s, prepare 1.08s)
+

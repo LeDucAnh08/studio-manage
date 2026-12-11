@@ -1,0 +1,1148 @@
+// Thiết kế logic ngày 30/11/2026. Không phải migration SQL thực thi.
+// Xem mysql-design.md mục 7 cho CHECK, generated unique và transaction bắt buộc.
+// Khi triển khai: BIGINT -> BIGINT UNSIGNED, InnoDB, utf8mb4; timestamp UTC.
+// Chuỗi ID/key/token/reference dùng binary collation, không dùng collation bỏ dấu.
+
+Project studio_mysql {
+  database_type: 'MySQL'
+  Note: '57 bảng. Đề xuất thiết kế; chưa chuyển MongoDB. Mỗi user có một role_id; admin tạo thợ; roster kỉ yếu dùng studentYearbook, đầu vào ban đầu giữ snapshot trong đơn; chưa dùng mùa vụ; trang phục theo đơn/size/số lượng. CHECK và conditional UNIQUE theo mysql-design.md.'
+}
+
+Enum service_type {
+  yearbook
+  concept
+  rental
+}
+
+Table roles {
+  id tinyint [pk, note: 'Chỉ 0,1,3,6; CHECK bắt buộc. Không dùng lại 2,4,5.']
+  name varchar(80) [not null]
+}
+
+Table users {
+  id bigint [pk, increment]
+  role_id tinyint [not null, note: 'Đúng một vai trò 0/1/3/6; không có bảng nối vai trò']
+  username varchar(255) [not null, unique]
+  name varchar(255)
+  password_hash varchar(255) [not null, note: 'Giữ nguyên bcrypt hash khi migrate']
+  email varchar(254)
+  email_verified_at datetime(3)
+  verification_token_hash varchar(255)
+  verification_expires_at datetime(3)
+  verification_requested_at datetime(3)
+  verification_window_at datetime(3)
+  verification_count int
+  notification_read_at datetime(3)
+  is_active boolean [not null, default: true]
+  created_at datetime(3) [not null]
+  updated_at datetime(3) [not null]
+  indexes {
+    created_at
+    (role_id, is_active)
+  }
+}
+
+Table classYearbook {
+  id bigint [pk, increment]
+  class_name varchar(255) [not null]
+  school varchar(255)
+  contact_name varchar(255) [not null]
+  contact_phone varchar(40) [not null]
+  contact_address text [not null]
+  total int [not null, default: 0]
+  total_male int [not null, default: 0]
+  total_female int [not null, default: 0]
+  notes text
+  created_by bigint
+  access_token_hash varchar(255)
+  created_at datetime(3) [not null]
+  updated_at datetime(3) [not null]
+  indexes {
+    created_at
+    (created_by, created_at)
+    access_token_hash
+  }
+  Note: 'Customer MongoDB là trường/lớp, không phải user khách hàng.'
+}
+
+Table studentYearbook {
+  id bigint [pk, increment]
+  order_id bigint [note: 'Đơn kỉ yếu; NULL chỉ với hồ sơ lớp legacy chưa gắn đơn']
+  class_id bigint [note: 'Có thể NULL khi khách nhập roster trước lúc hệ thống tạo lớp']
+  request_id varchar(191)
+  request_fingerprint varchar(255)
+  position int [not null]
+  name varchar(255) [not null]
+  gender varchar(10) [note: 'male/female/other hoặc NULL theo dữ liệu cũ']
+  contact varchar(255)
+  height_cm decimal(6,2)
+  weight_kg decimal(6,2)
+  pants_size varchar(20)
+  shirt_size varchar(20)
+  notes text
+  created_at datetime(3) [note: 'NULL nếu nguồn không ghi timestamp; bản ghi mới phải có thời điểm thật']
+  updated_at datetime(3)
+  indexes {
+    (order_id, position) [unique]
+    (order_id, request_id) [unique]
+    (order_id, class_id)
+    (class_id, position, id)
+    (class_id, name)
+  }
+  Note: 'Nguồn roster hiện hành duy nhất, gộp từ workflow members và Student. CHECK có order hoặc class. Ghi mới theo đơn phải có order; gắn class sau, không tạo thêm bản sao học sinh. Cùng người ở đơn khác là dòng riêng, không ghép theo tên.'
+}
+
+Table costume_types {
+  id bigint [pk, increment]
+  name varchar(255) [not null]
+  description text
+  created_at datetime(3) [not null]
+  updated_at datetime(3) [not null]
+}
+
+Table costumes {
+  id bigint [pk, increment]
+  costume_type_id bigint
+  name varchar(255) [not null]
+  description text
+  image_url text
+  gender varchar(10) [not null, note: 'male/female/unisex']
+  item_kind varchar(20) [not null, note: 'clothing/accessory']
+  is_rental_item boolean [not null, default: false]
+  rental_price decimal(18,0) [not null, default: 0, note: 'Giá kỳ cũ, không tự chuyển thành giá/ngày']
+  rental_daily_price decimal(18,0)
+  rental_security_deposit decimal(18,0) [note: 'Chỉ giữ khả năng đọc cấu hình legacy, không bắt buộc cho đơn advance mới']
+  created_at datetime(3) [not null]
+  updated_at datetime(3) [not null]
+  indexes { (is_rental_item, costume_type_id) }
+}
+
+Table costume_inventory {
+  id bigint [pk, increment]
+  costume_id bigint [not null]
+  size varchar(20) [not null]
+  condition varchar(20) [not null, note: 'good/repair/damaged/retired']
+  quantity int [not null, default: 0]
+  indexes { (costume_id, size, condition) [unique] }
+}
+
+Table yearbook_packages {
+  id bigint [pk, increment]
+  name varchar(255) [not null]
+  price_per_member decimal(18,0) [not null]
+  deposit_percent int [not null, default: 30]
+  deposit_hold_hours int [not null, default: 24]
+  duration varchar(30)
+  crew_ratio varchar(255)
+  editing_scope varchar(20)
+  delivery_days int
+  students_per_crew int
+  description text
+  is_popular boolean [not null, default: false]
+  details json [note: 'Nội dung biên tập PackageDetails: gallery, process, itinerary, benefits...']
+  details_version int [not null, default: 0]
+  created_at datetime(3) [not null]
+  updated_at datetime(3) [not null]
+}
+
+Table yearbook_package_costume_types {
+  package_id bigint [not null]
+  costume_type_id bigint [not null]
+  indexes { (package_id, costume_type_id) [pk] }
+}
+
+Table concepts {
+  id bigint [pk, increment]
+  name varchar(120) [not null]
+  description text
+  cover_url text
+  story text
+  style_summary varchar(300)
+  audience text
+  setting text
+  wardrobe_guidance text
+  preparation text
+  gallery json [note: 'Mảng URL/caption biên tập, không phải ảnh album khách hàng']
+  service_image_url text [note: 'Ảnh giới thiệu dịch vụ từ ConceptPackage.imageUrl cũ, tách cover_url để giữ dữ liệu']
+  content json [note: 'introduction, studioSupport, delivery, showcase, decor']
+  price decimal(18,0) [not null]
+  duration_minutes int [not null]
+  max_people int [not null]
+  retouch_quota int [not null]
+  extra_photo_price decimal(18,0) [not null]
+  costume_count int [not null, default: 0]
+  active boolean [not null, default: true]
+  version int [not null, default: 0]
+  deleted_at datetime(3) [note: 'Admin xóa logic để giữ đơn, portfolio và lịch sử đã tham chiếu']
+  created_at datetime(3) [not null]
+  updated_at datetime(3) [not null]
+  indexes { (active, deleted_at) }
+  Note: 'Một concept chứa một bộ giá/quyền lợi dịch vụ. Admin 0/1 CRUD; đơn chốt snapshot riêng, sửa concept không đổi đơn cũ.'
+}
+
+Table concept_costume_types {
+  concept_id bigint [not null]
+  costume_type_id bigint [not null]
+  indexes { (concept_id, costume_type_id) [pk] }
+}
+
+Table photographer_profiles {
+  id bigint [pk, increment]
+  photographer_id bigint [not null, unique]
+  published boolean [not null, default: false]
+  revision int [not null, default: 0, note: 'Version chống ghi đè của hồ sơ; không suy ra hasDraft chỉ bằng so revision']
+  published_content_id bigint [note: 'Bản được công khai; phải cùng profile và đã approved hoặc legacy_published']
+  published_revision int [not null, default: 0, note: 'Revision nội dung mà published_content_id trỏ tới']
+  created_at datetime(3) [not null]
+  updated_at datetime(3) [not null]
+  indexes { (published_content_id, id) }
+  Note: 'Admin duyệt mới công bố bản sửa. Bản công khai cũ tiếp tục hiển thị trong lúc chờ duyệt hoặc bị từ chối.'
+}
+
+Table photographer_profile_contents {
+  id bigint [pk, increment]
+  profile_id bigint [not null]
+  revision int [not null]
+  state varchar(20) [not null, note: 'draft/pending_review/approved/rejected/legacy_published']
+  content json [not null, note: 'bio, portraitUrl, coverUrl, title, tagline, story, specialty, style, guidance, philosophy, approach, audience, milestones; portfolio tách bảng']
+  submitted_by bigint
+  submitted_at datetime(3)
+  reviewed_by bigint
+  reviewed_at datetime(3)
+  review_note text [note: 'Bắt buộc có lý do khi rejected; không sửa nội dung bản gửi trong lúc duyệt']
+  created_at datetime(3) [note: 'NULL nếu không xác định được thời điểm tạo bản legacy; bản mới phải ghi thời điểm thật']
+  updated_at datetime(3) [not null]
+  indexes {
+    (id, profile_id) [unique]
+    (profile_id, revision) [unique]
+    (profile_id, state)
+    (state, submitted_at)
+  }
+  Note: 'Snapshot nội dung và ảnh bất biến sau gửi duyệt; giữ lịch sử approved/rejected. SQL thêm UNIQUE nullable cho draft_profile_id và pending_profile_id để mỗi profile tối đa một draft và một pending_review. Legacy public giữ dấu nguồn, không giả đã được admin duyệt.'
+}
+
+Table photographer_portfolio_images {
+  id bigint [pk, increment]
+  content_id bigint [not null]
+  concept_id bigint [not null]
+  url text [not null]
+  caption varchar(200)
+  permitted boolean [not null]
+  position int [not null]
+  indexes { (content_id, position) [unique] }
+}
+
+Table photographer_concepts {
+  profile_id bigint [not null]
+  concept_id bigint [not null]
+  indexes { (profile_id, concept_id) [pk] }
+}
+
+Table photographer_unavailability {
+  id bigint [pk, increment]
+  photographer_id bigint [not null]
+  start_at datetime(3) [not null]
+  end_at datetime(3) [not null]
+  note text
+  created_at datetime(3) [not null]
+  updated_at datetime(3) [not null]
+  indexes { (photographer_id, start_at, end_at) }
+}
+
+Table orders {
+  id bigint [pk, increment]
+  service_type service_type [not null]
+  client_id bigint [not null]
+  creation_key varchar(191)
+  creation_fingerprint varchar(255)
+  contact_name varchar(255)
+  phone varchar(40)
+  note text
+  version int [not null, default: 0]
+  created_at datetime(3) [not null]
+  updated_at datetime(3) [not null]
+  indexes {
+    (id, service_type) [unique]
+    (client_id, service_type, creation_key) [unique]
+    (client_id, created_at, id)
+    (service_type, created_at, id)
+  }
+  Note: 'Mỗi đơn có đúng một subtype. FK ghép + CHECK loại; transaction tạo cả parent và child.'
+}
+
+Table yearbook_orders {
+  order_id bigint [pk]
+  service_type service_type [not null, default: 'yearbook', note: 'CHECK = yearbook']
+  package_id bigint [not null]
+  class_id bigint
+  package_snapshot json [not null]
+  agreement_snapshot json
+  intake_students_snapshot json [not null, note: 'Mảng Booking.students lúc gửi đơn; giữ thứ tự/ID nguồn nếu có. Không đổi theo roster hiện hành, không dùng để ghi đè roster đã nhập.']
+  members_count int [not null]
+  class_name varchar(255)
+  school varchar(255)
+  requested_start_at datetime(3) [not null]
+  requested_end_at datetime(3) [not null]
+  location text [not null]
+  intake_status varchar(20) [not null, note: 'pending/approved/rejected/cancelled']
+  lifecycle varchar(30) [note: 'NULL nếu Booking chưa có Workflow; giữ enum lifecycle hiện tại']
+  workflow_created_at datetime(3)
+  workflow_updated_at datetime(3)
+  cancelled_at datetime(3)
+  cancellation_reason text
+  review_note text
+  reviewed_by bigint
+  reviewed_at datetime(3)
+  member_entry_token_hash varchar(255)
+  member_entry_opened boolean
+  member_entry_opened_at datetime(3)
+  member_entry_closed_at datetime(3)
+  member_roster_history json
+  progress_status varchar(30)
+  delivery_version int
+  delivery_url text
+  delivered_at datetime(3)
+  accepted_at datetime(3)
+  accepted_delivery_version int
+  package_reservation_status varchar(20)
+  package_reservation_expires_at datetime(3)
+  indexes {
+    (order_id, class_id) [unique]
+    (intake_status, requested_start_at)
+    (lifecycle, order_id)
+    (class_id, order_id)
+    (package_reservation_status, package_reservation_expires_at)
+  }
+}
+
+Table concept_orders {
+  order_id bigint [pk]
+  service_type service_type [not null, default: 'concept', note: 'CHECK = concept']
+  concept_id bigint [not null]
+  snapshot json [not null]
+  people int [not null]
+  brief text
+  reference_links json
+  start_at datetime(3) [not null]
+  end_at datetime(3) [not null]
+  original_start_at datetime(3) [not null]
+  status varchar(30) [not null, note: 'awaiting_deposit/confirmed/shot/completed/expired/cancelled']
+  reservation_status varchar(20)
+  reservation_expires_at datetime(3) [not null]
+  wardrobe_status varchar(20) [not null, note: 'pending/prepared/returned']
+  shot_at datetime(3)
+  reschedule_count int [not null, default: 0]
+  refund_due decimal(18,0) [not null, default: 0]
+  retained decimal(18,0) [not null, default: 0]
+  indexes {
+    (status, start_at)
+    (reservation_status, reservation_expires_at)
+  }
+}
+
+Table concept_participants {
+  id bigint [pk, increment]
+  order_id bigint [not null]
+  position int [not null]
+  size varchar(12) [not null]
+  height_cm decimal(6,2) [not null]
+  weight_kg decimal(6,2) [not null]
+  indexes { (order_id, position) [unique] }
+}
+
+Table rental_orders {
+  order_id bigint [pk]
+  service_type service_type [not null, default: 'rental', note: 'CHECK = rental']
+  pricing_mode varchar(20) [note: 'daily/period; legacy có thể NULL']
+  auto_checkout boolean [not null, default: false]
+  policy_version varchar(255)
+  payment_locked_at datetime(3)
+  requested_receive_date date
+  requested_return_date date
+  reservation_status varchar(20)
+  reservation_expires_at datetime(3)
+  reservation_issue text
+  status varchar(30) [not null, note: 'Giữ toàn bộ enum RentalOrder, gồm payment_review và expired']
+  checked_out_at datetime(3)
+  returned_at datetime(3)
+  indexes { (auto_checkout, status, reservation_expires_at) }
+}
+
+Table rental_requested_items {
+  id bigint [pk, increment]
+  order_id bigint [not null]
+  costume_id bigint [not null]
+  name_snapshot varchar(255) [not null]
+  size varchar(20) [not null]
+  quantity int [not null]
+  unit_price decimal(18,0)
+  position int [not null]
+  indexes { (order_id, position) [unique] }
+}
+
+Table quotes {
+  id bigint [pk, increment]
+  order_id bigint [not null]
+  version int [note: 'NULL chỉ khi báo giá legacy chưa có version; không tự đặt phiên bản đã thỏa thuận']
+  is_current boolean [not null]
+  currency char(3) [not null, default: 'VND']
+  pricing_mode varchar(20)
+  rental_days int
+  turnaround_days int
+  fee decimal(18,0)
+  deposit_required decimal(18,0) [not null]
+  deposit_kind varchar(20) [note: 'advance/security; NULL nếu nguồn không có, không tự đoán']
+  deposit_percent int
+  receive_date date
+  return_date date
+  proposed_schedule json
+  delivery_terms json
+  editing_terms json
+  terms json
+  payment_instructions json
+  proposed_by bigint
+  proposed_at datetime(3)
+  accepted_by bigint
+  accepted_at datetime(3)
+  indexes { (order_id, version) [unique] }
+  Note: 'SQL thêm current_order_id sinh từ is_current, UNIQUE nullable để tối đa một current. is_current không đồng nghĩa đã accepted.'
+}
+
+Table quote_lines {
+  id bigint [pk, increment]
+  quote_id bigint [not null]
+  position int [not null]
+  label varchar(255) [not null]
+  costume_id bigint
+  size varchar(20)
+  quantity decimal(12,2) [not null, note: 'Dòng trang phục phải nguyên; quantity báo giá dịch vụ theo quy tắc nguồn']
+  unit_price decimal(18,0) [not null]
+  indexes { (quote_id, position) [unique] }
+}
+
+Table rental_returns {
+  id bigint [pk, increment]
+  order_id bigint [not null]
+  costume_id bigint [not null]
+  size varchar(20) [not null]
+  good int [not null, default: 0]
+  damaged int [not null, default: 0]
+  lost int [not null, default: 0]
+  indexes { (order_id, costume_id, size) [unique] }
+}
+
+Table rental_settlements {
+  id bigint [pk, increment]
+  order_id bigint [not null]
+  version int [note: 'NULL nếu quyết toán legacy chưa ghi version']
+  is_current boolean [not null]
+  total decimal(18,0) [not null]
+  note text
+  proposed_at datetime(3)
+  accepted_at datetime(3)
+  indexes { (order_id, version) [unique] }
+  Note: 'SQL thêm UNIQUE nullable trên current_order_id sinh từ is_current.'
+}
+
+Table rental_settlement_charges {
+  id bigint [pk, increment]
+  settlement_id bigint [not null]
+  position int [not null]
+  label varchar(255) [not null]
+  amount decimal(18,0) [not null]
+  indexes { (settlement_id, position) [unique] }
+}
+
+Table order_changes {
+  id bigint [pk, increment]
+  order_id bigint [not null]
+  kind varchar(20) [not null, note: 'change/cancel/extend theo dịch vụ']
+  status varchar(20) [not null]
+  is_current boolean [not null]
+  requested json
+  proposed json [note: 'Bảo toàn cả returnDate/finalFee của proposal thuê']
+  price_delta decimal(18,0) [note: 'Có thể âm']
+  final_payable decimal(18,0)
+  refund_due decimal(18,0)
+  previous_lifecycle varchar(30)
+  terms json
+  note text
+  requested_by bigint
+  proposed_by bigint
+  accepted_by bigint
+  requested_at datetime(3)
+  proposed_at datetime(3)
+  accepted_at datetime(3)
+  indexes { (order_id, requested_at) }
+  Note: 'SQL thêm UNIQUE nullable current_order_id; cùng một change ở current/history chỉ chuyển một lần khi nội dung khớp.'
+}
+
+Table order_events {
+  id bigint [pk, increment]
+  order_id bigint [not null]
+  source varchar(30) [not null, note: 'booking/workflow/concept/rental']
+  action varchar(100)
+  message text [not null]
+  audience varchar(20) [note: 'client/admin/photographer; accounting cũ đối chiếu và chuyển admin']
+  legacy_audience varchar(20) [note: 'Giữ audience gốc khi cần chuyển nhãn lịch sử; không dùng để cấp quyền']
+  actor_id bigint
+  occurred_at datetime(3)
+  indexes { (order_id, occurred_at, id) }
+}
+
+Table command_receipts {
+  id bigint [pk, increment]
+  scope varchar(40) [not null, note: 'workflow/concept/rental/yearbook_album/concept_album/catalog']
+  order_id bigint
+  actor_id bigint
+  dedupe_key varchar(512) [not null, note: 'Canonical identity từ scope + actor/order + key theo quy tắc nguồn, binary collation']
+  fingerprint varchar(255) [not null]
+  action varchar(100)
+  created_at datetime(3)
+  indexes {
+    (scope, dedupe_key) [unique]
+    (order_id, created_at)
+  }
+}
+
+Table schedules {
+  id bigint [pk, increment]
+  order_id bigint [unique]
+  class_id bigint
+  yearbook_package_id bigint
+  shoot_date date [not null]
+  start_at datetime(3)
+  end_at datetime(3)
+  legacy_start_time varchar(20)
+  legacy_end_time varchar(20)
+  location text
+  booked_by bigint [note: 'Người phụ trách; gán mới chỉ admin active 0/1']
+  status varchar(20) [not null, note: 'pending/confirmed/completed/cancelled']
+  notes text
+  contract_url text
+  drive_folder_url text
+  drive_folder_id varchar(255)
+  concept_title varchar(255)
+  created_at datetime(3) [not null]
+  updated_at datetime(3) [not null]
+  indexes {
+    shoot_date
+    (class_id, shoot_date)
+    (start_at, end_at, status)
+  }
+  Note: 'Ứng dụng chỉ cho đơn chụp. Lịch legacy không có đơn phải có class_id. Giờ thiếu không được tự suy diễn.'
+}
+
+Table schedule_crew {
+  schedule_id bigint [not null]
+  user_id bigint [not null]
+  role varchar(20) [not null, note: 'lead/support; một user không giữ hai vai trò trong cùng lịch']
+  indexes {
+    (schedule_id, user_id) [pk]
+    (user_id, schedule_id)
+  }
+  Note: 'SQL thêm lead_schedule_id = CASE WHEN role=lead THEN schedule_id ELSE NULL END, UNIQUE.'
+}
+
+Table schedule_costumes {
+  schedule_id bigint [not null]
+  costume_id bigint [not null]
+  indexes { (schedule_id, costume_id) [pk] }
+}
+
+Table order_crew {
+  id bigint [pk, increment]
+  order_id bigint [not null]
+  user_id bigint [not null]
+  role varchar(20) [not null, note: 'lead/support/photographer/editor; reservation resource chưa phân lead dùng photographer']
+  phase varchar(20) [not null, note: 'assigned/package_hold/resource; giữ nghĩa các mảng nguồn']
+  status varchar(20) [note: 'held/confirmed/expired/released nếu là hold']
+  start_at datetime(3)
+  end_at datetime(3)
+  expires_at datetime(3)
+  indexes {
+    (order_id, user_id, role, phase) [unique]
+    (user_id, phase, start_at, end_at, expires_at)
+  }
+}
+
+Table costume_reservations {
+  id bigint [pk, increment]
+  order_id bigint
+  schedule_id bigint
+  costume_id bigint [not null]
+  size varchar(20) [not null]
+  quantity int [not null]
+  receive_date date [not null]
+  return_date date [not null]
+  phase varchar(30) [not null, note: 'intake/workflow/concept/rental/schedule']
+  status varchar(20) [not null, note: 'temporary/held/approved/confirmed/expired/released/transferred']
+  expires_at datetime(3)
+  released_at datetime(3)
+  release_reason text
+  name_snapshot varchar(255)
+  type_id_snapshot varchar(191) [note: 'ID nguồn lịch sử giữ dạng chuỗi; không FK, danh mục có thể đã mất']
+  type_name_snapshot varchar(255)
+  indexes {
+    (costume_id, size, status, receive_date, return_date, expires_at)
+    (order_id, phase)
+    schedule_id
+  }
+  Note: 'CHECK có order hoặc schedule. Nếu có cả hai phải cùng đơn. Không đếm lặp hold đã transferred sang resource/schedule.'
+}
+
+Table payment_requests {
+  id bigint [pk, increment]
+  order_id bigint [not null]
+  kind varchar(20) [not null, note: 'deposit/balance/extra/revision']
+  reference varchar(191) [not null, unique]
+  amount decimal(18,0) [not null]
+  provider varchar(20) [note: 'sepay khi nguồn có provider']
+  mode varchar(20) [note: 'sandbox/live; không tự thay mode cũ']
+  bank_code varchar(40)
+  bank_gateway varchar(100)
+  bank_name varchar(255)
+  account_number varchar(100)
+  account_name varchar(255)
+  status varchar(20) [not null, note: 'pending/paid/void; expiry đánh giá từ expires_at']
+  expires_at datetime(3)
+  created_at datetime(3) [not null]
+  indexes {
+    (id, order_id) [unique]
+    (order_id, kind, status)
+    (status, expires_at)
+  }
+}
+
+Table sepay_receipts {
+  id bigint [pk, increment]
+  mode varchar(20) [not null]
+  provider_transaction_id varchar(191) [not null]
+  bank_reference varchar(191)
+  gateway varchar(100) [not null]
+  account_number varchar(100) [not null]
+  content text [not null]
+  code varchar(191)
+  amount decimal(18,0) [not null]
+  direction varchar(10) [not null, note: 'in/out']
+  transaction_at datetime(3) [not null]
+  order_id bigint
+  status varchar(20) [not null, note: 'pending/applied/review/ignored']
+  reason text
+  has_conflict boolean [not null, default: false]
+  conflicts json
+  payload_hash varchar(255) [not null]
+  resolved_by bigint
+  resolution_note text
+  resolved_at datetime(3)
+  created_at datetime(3) [not null]
+  updated_at datetime(3) [not null]
+  indexes {
+    (id, order_id) [unique]
+    (mode, provider_transaction_id) [unique]
+    (mode, gateway, account_number, bank_reference) [unique]
+    (status, created_at)
+  }
+}
+
+Table payments {
+  id bigint [pk, increment]
+  order_id bigint [not null]
+  request_id bigint
+  kind varchar(20) [not null, note: 'deposit/balance/refund/extra/revision theo nguồn']
+  amount decimal(18,0) [not null]
+  method varchar(30) [note: 'cash/bank_transfer/other khi có dữ liệu; không đoán method legacy']
+  reference varchar(191)
+  source varchar(20) [note: 'manual/sepay khi xác định từ nguồn']
+  provider_receipt_id bigint [unique]
+  recorded_by bigint
+  received_at datetime(3) [not null]
+  indexes {
+    (id, order_id) [unique]
+    (order_id, received_at)
+    (request_id, order_id)
+    (provider_receipt_id, order_id)
+  }
+  Note: 'CHECK amount>0; manual cần actor, sepay cần receipt. Một receipt tối đa một payment. Request có thể có nhiều khoản nộp.'
+}
+
+Table finance_categories {
+  id bigint [pk, increment]
+  name varchar(255) [not null]
+  type varchar(10) [not null, note: 'income/expense']
+  is_default boolean [not null, default: false]
+  created_by bigint
+  created_at datetime(3) [not null]
+  updated_at datetime(3) [not null]
+  indexes { type }
+}
+
+Table finance_transactions {
+  id bigint [pk, increment]
+  order_id bigint
+  payment_id bigint [unique]
+  class_id bigint
+  category_id bigint [not null]
+  type varchar(10) [not null, note: 'income/expense']
+  amount decimal(18,0) [not null]
+  description text
+  transaction_at datetime(3) [not null]
+  created_by bigint
+  refund_processed boolean [not null, default: false, note: 'Giá trị accountantRefunded cũ, không khôi phục role kế toán']
+  payment_source varchar(20)
+  provider_receipt_id bigint
+  created_at datetime(3) [not null]
+  updated_at datetime(3) [not null]
+  indexes {
+    (payment_id, order_id)
+    (transaction_at, type)
+    (created_by, transaction_at)
+    (class_id, transaction_at)
+  }
+  Note: 'Có payment thì phải có order và cùng đơn. Có thể là giao dịch độc lập hoặc legacy chưa liên kết payment.'
+}
+
+Table albums {
+  id bigint [pk, increment]
+  order_id bigint [not null, unique]
+  service_type service_type [not null, note: 'CHECK yearbook/concept, không rental']
+  title varchar(255) [not null]
+  public_id varchar(191) [unique]
+  token_hash varchar(255)
+  shared boolean [not null, default: false]
+  share_expires_at datetime(3)
+  status varchar(30) [not null, note: 'Tập trạng thái riêng theo dịch vụ; không hợp nhất ý nghĩa open/selecting']
+  version int [not null, default: 0]
+  selection_limit int
+  selection_round int
+  extra_amount decimal(18,0)
+  delivery_version int
+  cover_drive_id varchar(255)
+  skipped json
+  selection_history json [note: 'Lịch sử kỉ yếu Mixed bảo toàn nguyên bản']
+  finalized_at datetime(3)
+  allow_download boolean
+  created_at datetime(3) [not null]
+  updated_at datetime(3) [not null]
+}
+
+Table album_folders {
+  id bigint [pk, increment]
+  album_id bigint [not null]
+  drive_folder_id varchar(255) [not null]
+  resource_key varchar(255)
+  name varchar(255)
+  position int [not null]
+  indexes { (album_id, position) [unique] }
+}
+
+Table album_photos {
+  id bigint [pk, increment]
+  album_id bigint [not null]
+  version int [not null]
+  drive_id varchar(255) [not null]
+  drive_metadata json [not null]
+  position int [not null]
+  available boolean [not null, default: true]
+  selected boolean [not null, default: false]
+  note text
+  created_at datetime(3) [not null]
+  updated_at datetime(3) [not null]
+  indexes {
+    (album_id, version, drive_id) [unique]
+    (album_id, version, position)
+  }
+}
+
+Table album_selection_rounds {
+  id bigint [pk, increment]
+  album_id bigint [not null]
+  round_no int [not null]
+  extra_amount decimal(18,0)
+  finalized_at datetime(3)
+  snapshot json
+  indexes { (album_id, round_no) [unique] }
+}
+
+Table album_selections {
+  id bigint [pk, increment]
+  round_id bigint [not null]
+  photo_id bigint
+  drive_id_snapshot varchar(255) [not null]
+  name_snapshot varchar(255) [not null]
+  note text
+  checksum_snapshot varchar(255)
+  position int [not null]
+  indexes {
+    (round_id, drive_id_snapshot) [unique]
+    (round_id, position) [unique]
+  }
+  Note: 'photo_id có thể NULL nếu nguồn đã mất; snapshot vẫn đầy đủ. FK khi có phải đúng album.'
+}
+
+Table uploaded_delivery_files {
+  id bigint [pk, increment]
+  order_id bigint [not null]
+  original_photo_id bigint
+  uploaded_by bigint [not null]
+  upload_key varchar(191) [not null]
+  sha256 char(64) [not null]
+  name varchar(160) [not null]
+  width int [not null]
+  height int [not null]
+  bytes bigint [not null]
+  deleted_at datetime(3)
+  created_at datetime(3) [not null]
+  updated_at datetime(3) [not null]
+  indexes { (order_id, upload_key) [unique] }
+}
+
+Table deliveries {
+  id bigint [pk, increment]
+  order_id bigint [not null]
+  version int [not null]
+  delivery_url text
+  delivered_by bigint
+  delivered_at datetime(3) [not null]
+  accepted_at datetime(3)
+  indexes { (order_id, version) [unique] }
+}
+
+Table delivery_items {
+  id bigint [pk, increment]
+  delivery_id bigint [not null]
+  album_photo_id bigint
+  uploaded_file_id bigint
+  position int [not null]
+  indexes {
+    (delivery_id, position) [unique]
+    (delivery_id, album_photo_id) [unique]
+    (delivery_id, uploaded_file_id) [unique]
+  }
+  Note: 'CHECK XOR photo/file; service kiểm tra đúng đơn và phiên bản.'
+}
+
+Table revision_requests {
+  id bigint [pk, increment]
+  order_id bigint [not null]
+  delivery_version int [note: 'NULL cho yearbook legacy chưa ghi version; khi có phải tham chiếu deliveries']
+  kind varchar(20) [not null, note: 'yearbook/free/paid']
+  round_no int
+  note text
+  status varchar(20) [note: 'Concept paid: requested/quoted/paid/processing/resolved/declined; chuyển nguyên nghĩa nguồn']
+  amount decimal(18,0)
+  terms text
+  payment_request_id bigint
+  requested_by bigint
+  requested_at datetime(3)
+  resolved_at datetime(3)
+  indexes { (order_id, delivery_version) }
+}
+
+Table revision_items {
+  id bigint [pk, increment]
+  revision_id bigint [not null]
+  album_photo_id bigint [not null]
+  note text [not null]
+  resolved boolean [not null, default: false]
+  position int [not null]
+  indexes {
+    (revision_id, album_photo_id) [unique]
+    (revision_id, position) [unique]
+  }
+}
+
+Table feedback {
+  id bigint [pk, increment]
+  order_id bigint [unique]
+  class_id bigint
+  phone varchar(40)
+  crew_rating tinyint
+  crew_description text
+  album_rating tinyint
+  album_description text
+  rating tinyint
+  comment text
+  content text
+  suggestion text
+  is_read boolean [not null, default: false]
+  submitted_at datetime(3)
+  created_at datetime(3)
+  updated_at datetime(3)
+  indexes {
+    (is_read, created_at)
+    (class_id, created_at)
+  }
+}
+
+Table email_outbox {
+  id bigint [pk, increment]
+  dedupe_key varchar(512) [not null, unique]
+  kind varchar(30) [not null, note: 'verify_email/deposit_approved/concept_update']
+  user_id bigint [not null]
+  order_id bigint
+  payment_reference varchar(191)
+  recipient varchar(254) [not null]
+  mode varchar(20) [not null, note: 'test/resend']
+  payload json [not null]
+  status varchar(30) [not null, note: 'pending/sending/sent/failed/delivery_unknown/skipped']
+  attempts int [not null, default: 0]
+  delivery_uncertain boolean [not null, default: false]
+  next_attempt_at datetime(3) [not null]
+  lease_token varchar(255)
+  locked_until datetime(3)
+  first_attempt_at datetime(3)
+  provider_id varchar(255)
+  last_error text
+  sent_at datetime(3)
+  test_message json
+  created_at datetime(3) [not null]
+  updated_at datetime(3) [not null]
+  indexes { (status, next_attempt_at, locked_until) }
+}
+
+Table background_operations {
+  id bigint [pk, increment]
+  order_id bigint [not null]
+  actor_id bigint [not null]
+  command_key varchar(191) [not null]
+  fingerprint varchar(255) [not null]
+  command varchar(30) [not null, note: 'configure/sync/delivery-sync']
+  payload json [not null]
+  namespace varchar(191) [not null]
+  status varchar(20) [not null, note: 'pending/running/succeeded/failed']
+  attempts int [not null, default: 0]
+  active boolean [not null, default: true]
+  next_attempt_at datetime(3) [not null]
+  lease_token varchar(255)
+  locked_until datetime(3)
+  message text
+  completed_at datetime(3)
+  created_at datetime(3) [not null]
+  updated_at datetime(3) [not null]
+  indexes {
+    (actor_id, command_key) [unique]
+    (namespace, status, next_attempt_at, locked_until)
+    (order_id, created_at)
+  }
+  Note: 'SQL thêm active_order_id = CASE WHEN active THEN order_id ELSE NULL END, UNIQUE. Chỉ đơn chụp.'
+}
+
+Table job_runtime {
+  id varchar(40) [pk, note: 'runtime']
+  mode varchar(20) [not null, note: 'legacy/bullmq']
+  namespace varchar(191) [not null]
+  worker_heartbeat_at datetime(3)
+  worker_id varchar(255)
+  updated_at datetime(3) [not null]
+}
+
+Table resource_locks {
+  name varchar(100) [pk, note: 'studio-resources']
+  version bigint [not null, default: 0]
+  updated_at datetime(3)
+  Note: 'Khóa FOR UPDATE trước mọi transaction thay tài nguyên. Có thể tách khóa sau khi đo tải; bản đầu giữ cơ chế toàn cục như nguồn.'
+}
+
+Table legacy_id_map {
+  id bigint [pk, increment]
+  source_collection varchar(100) [not null]
+  source_id varchar(191) [not null, note: 'Không ép mọi ID nguồn thành ObjectId; collection kỹ thuật có ID chuỗi']
+  source_path varchar(255) [not null, default: '', note: 'Đường dẫn subdocument ổn định; ưu tiên ID con, không dựa index có thể thay đổi']
+  target_table varchar(100) [not null]
+  target_id bigint [not null]
+  indexes {
+    (source_collection, source_id, source_path, target_table) [unique]
+    (target_table, target_id)
+  }
+  Note: 'Bảng kỹ thuật ánh xạ, target_table/target_id không phải FK đa hình cho nghiệp vụ. Root source có thể sinh nhiều bảng đích.'
+}
+
+Table seed_markers {
+  marker_key varchar(191) [pk]
+  payload json [not null]
+  completed_at datetime(3)
+  Note: 'Chuyển marker hoàn tất đã có; không chạy lại seed hoặc phục hồi account bị xóa.'
+}
+
+// Tất cả FK mặc định RESTRICT khi xóa/cập nhật. Không cascade chứng từ.
+Ref: users.role_id > roles.id
+Ref: classYearbook.created_by > users.id
+Ref: studentYearbook.class_id > classYearbook.id
+Ref: studentYearbook.order_id > yearbook_orders.order_id
+Ref: studentYearbook.(order_id, class_id) > yearbook_orders.(order_id, class_id)
+Ref: costumes.costume_type_id > costume_types.id
+Ref: costume_inventory.costume_id > costumes.id
+Ref: yearbook_package_costume_types.package_id > yearbook_packages.id
+Ref: yearbook_package_costume_types.costume_type_id > costume_types.id
+Ref: concept_costume_types.concept_id > concepts.id
+Ref: concept_costume_types.costume_type_id > costume_types.id
+Ref: users.id - photographer_profiles.photographer_id
+Ref: photographer_profile_contents.profile_id > photographer_profiles.id
+Ref: photographer_profiles.(published_content_id, id) > photographer_profile_contents.(id, profile_id)
+Ref: photographer_profile_contents.submitted_by > users.id
+Ref: photographer_profile_contents.reviewed_by > users.id
+Ref: photographer_portfolio_images.content_id > photographer_profile_contents.id
+Ref: photographer_portfolio_images.concept_id > concepts.id
+Ref: photographer_concepts.profile_id > photographer_profiles.id
+Ref: photographer_concepts.concept_id > concepts.id
+Ref: photographer_unavailability.photographer_id > users.id
+Ref: orders.client_id > users.id
+Ref: orders.(id, service_type) - yearbook_orders.(order_id, service_type)
+Ref: yearbook_orders.package_id > yearbook_packages.id
+Ref: yearbook_orders.class_id > classYearbook.id
+Ref: yearbook_orders.reviewed_by > users.id
+Ref: orders.(id, service_type) - concept_orders.(order_id, service_type)
+Ref: concept_orders.concept_id > concepts.id
+Ref: concept_participants.order_id > concept_orders.order_id
+Ref: orders.(id, service_type) - rental_orders.(order_id, service_type)
+Ref: rental_requested_items.order_id > rental_orders.order_id
+Ref: rental_requested_items.costume_id > costumes.id
+Ref: quotes.order_id > orders.id
+Ref: quotes.proposed_by > users.id
+Ref: quotes.accepted_by > users.id
+Ref: quote_lines.quote_id > quotes.id
+Ref: quote_lines.costume_id > costumes.id
+Ref: rental_returns.order_id > rental_orders.order_id
+Ref: rental_returns.costume_id > costumes.id
+Ref: rental_settlements.order_id > rental_orders.order_id
+Ref: rental_settlement_charges.settlement_id > rental_settlements.id
+Ref: order_changes.order_id > orders.id
+Ref: order_changes.requested_by > users.id
+Ref: order_changes.proposed_by > users.id
+Ref: order_changes.accepted_by > users.id
+Ref: order_events.order_id > orders.id
+Ref: order_events.actor_id > users.id
+Ref: command_receipts.order_id > orders.id
+Ref: command_receipts.actor_id > users.id
+Ref: orders.id - schedules.order_id
+Ref: schedules.class_id > classYearbook.id
+Ref: schedules.yearbook_package_id > yearbook_packages.id
+Ref: schedules.booked_by > users.id
+Ref: schedule_crew.schedule_id > schedules.id
+Ref: schedule_crew.user_id > users.id
+Ref: schedule_costumes.schedule_id > schedules.id
+Ref: schedule_costumes.costume_id > costumes.id
+Ref: order_crew.order_id > orders.id
+Ref: order_crew.user_id > users.id
+Ref: costume_reservations.order_id > orders.id
+Ref: costume_reservations.schedule_id > schedules.id
+Ref: costume_reservations.costume_id > costumes.id
+Ref: payment_requests.order_id > orders.id
+Ref: sepay_receipts.order_id > orders.id
+Ref: sepay_receipts.resolved_by > users.id
+Ref: payments.order_id > orders.id
+Ref: payments.(request_id, order_id) > payment_requests.(id, order_id)
+Ref: payments.(provider_receipt_id, order_id) > sepay_receipts.(id, order_id)
+Ref: payments.recorded_by > users.id
+Ref: finance_categories.created_by > users.id
+Ref: finance_transactions.order_id > orders.id
+Ref: finance_transactions.(payment_id, order_id) > payments.(id, order_id)
+Ref: finance_transactions.class_id > classYearbook.id
+Ref: finance_transactions.category_id > finance_categories.id
+Ref: finance_transactions.created_by > users.id
+Ref: finance_transactions.provider_receipt_id > sepay_receipts.id
+Ref: orders.(id, service_type) - albums.(order_id, service_type)
+Ref: album_folders.album_id > albums.id
+Ref: album_photos.album_id > albums.id
+Ref: album_selection_rounds.album_id > albums.id
+Ref: album_selections.round_id > album_selection_rounds.id
+Ref: album_selections.photo_id > album_photos.id
+Ref: uploaded_delivery_files.order_id > orders.id
+Ref: uploaded_delivery_files.original_photo_id > album_photos.id
+Ref: uploaded_delivery_files.uploaded_by > users.id
+Ref: deliveries.order_id > orders.id
+Ref: deliveries.delivered_by > users.id
+Ref: delivery_items.delivery_id > deliveries.id
+Ref: delivery_items.album_photo_id > album_photos.id
+Ref: delivery_items.uploaded_file_id > uploaded_delivery_files.id
+Ref: revision_requests.order_id > orders.id
+Ref: revision_requests.(order_id, delivery_version) > deliveries.(order_id, version)
+Ref: revision_requests.payment_request_id > payment_requests.id
+Ref: revision_requests.requested_by > users.id
+Ref: revision_items.revision_id > revision_requests.id
+Ref: revision_items.album_photo_id > album_photos.id
+Ref: orders.id - feedback.order_id
+Ref: feedback.class_id > classYearbook.id
+Ref: email_outbox.user_id > users.id
+Ref: email_outbox.order_id > orders.id
+Ref: background_operations.order_id > orders.id
+Ref: background_operations.actor_id > users.id
+
+TableGroup tai_khoan_va_lop {
+  roles
+  users
+  classYearbook
+  studentYearbook
+}
+
+TableGroup danh_muc_va_ho_so_tho {
+  costume_types
+  costumes
+  costume_inventory
+  yearbook_packages
+  yearbook_package_costume_types
+  concepts
+  concept_costume_types
+  photographer_profiles
+  photographer_profile_contents
+  photographer_portfolio_images
+  photographer_concepts
+  photographer_unavailability
+}
+
+TableGroup don_hang {
+  orders
+  yearbook_orders
+  concept_orders
+  concept_participants
+  rental_orders
+  rental_requested_items
+  quotes
+  quote_lines
+  rental_returns
+  rental_settlements
+  rental_settlement_charges
+  order_changes
+  order_events
+  command_receipts
+}
+
+TableGroup lich_va_tai_nguyen {
+  schedules
+  schedule_crew
+  schedule_costumes
+  order_crew
+  costume_reservations
+}
+
+TableGroup thanh_toan_va_tai_chinh {
+  payment_requests
+  payments
+  finance_categories
+  finance_transactions
+  sepay_receipts
+}
+
+TableGroup album_va_ban_giao {
+  albums
+  album_folders
+  album_photos
+  album_selection_rounds
+  album_selections
+  uploaded_delivery_files
+  deliveries
+  delivery_items
+  revision_requests
+  revision_items
+  feedback
+}
+
+TableGroup he_thong_va_chuyen_doi {
+  email_outbox
+  background_operations
+  job_runtime
+  resource_locks
+  legacy_id_map
+  seed_markers
+}

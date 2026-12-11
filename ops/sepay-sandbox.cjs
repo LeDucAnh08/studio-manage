@@ -57,7 +57,6 @@ const env = {
   TS_NODE_PROJECT: path.join(root, 'backend/tsconfig.json'),
   CLIENT_PORTAL_ENABLED: 'true',
   CLIENT_WORKFLOW_ENABLED: 'true',
-  CONCEPT_BOOKING_ENABLED: 'true',
   SEPAY_ENABLED: 'true',
   SEPAY_MODE: 'sandbox',
   SEPAY_DEMO_UI: provider ? 'false' : 'true',
@@ -283,7 +282,7 @@ async function seed() {
   // Copy the public catalog only; never copy orders, receipts or reservations.
   for (const name of [
     'concepts',
-    'conceptpackages',
+    'concept_details',
     'conceptsettings',
     'photographerprofiles',
     'costumetypes',
@@ -620,7 +619,6 @@ async function main() {
             VITE_API_URL: '/api',
             DEV_API_PROXY_TARGET: 'http://127.0.0.1:5013',
             VITE_CLIENT_PORTAL_ENABLED: 'true',
-            VITE_CONCEPT_BOOKING_ENABLED: 'true',
           },
           stdio: 'inherit',
           windowsHide: true,

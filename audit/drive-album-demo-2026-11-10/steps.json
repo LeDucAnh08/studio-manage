@@ -1,0 +1,77 @@
+[
+  {
+    "image": "step-01.png",
+    "title": "Mở từ hồ sơ đơn",
+    "description": "Trong mục Bàn giao ảnh, bấm Xem ảnh bàn giao. Cả nguồn Drive, chọn ảnh và ảnh đã chỉnh đều nằm ở đây."
+  },
+  {
+    "image": "step-02.png",
+    "title": "Studio tạo album",
+    "description": "Nhập tên, link thư mục Drive và số ảnh tối đa khách được chọn. Thư mục Drive phải chia sẻ bằng link."
+  },
+  {
+    "image": "step-03.png",
+    "title": "Lấy ảnh và xuất bản",
+    "description": "Hệ thống đọc ảnh từ thư mục. Studio kiểm tra album rồi mở cho khách chọn."
+  },
+  {
+    "image": "step-04.png",
+    "title": "Gửi link riêng cho khách",
+    "description": "Link này cho phép xem và chọn ảnh mà không cần tài khoản. Tạo link mới hoặc thu hồi để ngừng truy cập."
+  },
+  {
+    "image": "step-05.png",
+    "title": "Khách mở album",
+    "description": "Đây là màn khách nhận được khi mở link. Khách xem ảnh, chọn ảnh yêu thích và ghi yêu cầu chỉnh sửa."
+  },
+  {
+    "image": "step-06.png",
+    "title": "Góp ý ngay trên từng ảnh",
+    "description": "Khách mở ảnh lớn, thả tim và lưu lời dặn cho đúng tấm ảnh; không cần gửi danh sách qua tin nhắn."
+  },
+  {
+    "image": "step-07.png",
+    "title": "Khách chốt danh sách",
+    "description": "Kiểm tra lần cuối rồi xác nhận. Danh sách và ghi chú ảnh ban đầu được khóa sau khi gửi."
+  },
+  {
+    "image": "step-08.png",
+    "title": "Lựa chọn đã lưu và khóa",
+    "description": "Mở lại trên điện thoại vẫn giữ kết quả đã chọn. Khi cần thay đổi, studio có thể mở lại danh sách."
+  },
+  {
+    "image": "step-09.png",
+    "title": "Studio lấy danh sách hậu kỳ",
+    "description": "Sao chép tên file đã chọn hoặc tải TXT để lọc ảnh trong phần mềm chỉnh sửa."
+  },
+  {
+    "image": "step-10.png",
+    "title": "Chuẩn bị ảnh đã chỉnh",
+    "description": "Dán thư mục Drive chứa ảnh đã chỉnh, xem trước rồi gửi bản bàn giao mới. Nên dùng thư mục riêng cho từng phiên bản."
+  },
+  {
+    "image": "step-11.png",
+    "title": "Giao ảnh trên cùng link",
+    "description": "Bản bàn giao mới xuất hiện ngay trong album hiện tại. Studio không cần gửi một link album khác."
+  },
+  {
+    "image": "step-12.png",
+    "title": "Khách xem và tải ảnh đã chỉnh",
+    "description": "Khách mở lại chính link đã nhận, chuyển sang ảnh đã chỉnh và tải ảnh trực tiếp về máy."
+  },
+  {
+    "image": "step-13.png",
+    "title": "Góp ý bản bàn giao",
+    "description": "Ghi chú tiếp tục gắn đúng ảnh và phiên bản. Ekip xử lý yêu cầu chỉnh lại; chủ đơn đăng nhập để nghiệm thu."
+  },
+  {
+    "image": "step-14.png",
+    "title": "Chủ đơn nghiệm thu tại màn bàn giao",
+    "description": "Chủ đơn xem ảnh đã chỉnh, gửi phản hồi hoặc xác nhận ảnh đạt yêu cầu ngay trong tài khoản. Link khách và tài khoản dùng chung album."
+  },
+  {
+    "image": "step-15.png",
+    "title": "Thu hồi link khi cần",
+    "description": "Sau khi studio thu hồi link, link cũ dừng hoạt động. Quyền chia sẻ thư mục Drive được quản lý riêng trên Google Drive."
+  }
+]

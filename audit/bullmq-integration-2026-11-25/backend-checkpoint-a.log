@@ -1,0 +1,54 @@
+✖ background jobs recover durable work, preserve album permissions and stop cleanly (6347.8125ms)
+▶ unreviewed bookings expire after their requested Vietnam calendar day
+  ✔ cancels only on the next Vietnam day, retains history and does not alter reviewed or future bookings (753.0018ms)
+  ✔ cancels an early workflow, increments its version and releases clothing together, once under concurrent retries (72.4844ms)
+  ✔ does not cancel inconsistent intake that already has committed resources or money (107.4588ms)
+  ✔ concurrent approval and expiry never overwrite each other (76.3433ms)
+  ✔ reads immediately settle overdue requests, paginate correctly and expose the cancellation to its owner (768.7689ms)
+  ✔ startup and periodic worker both settle overdue intake (171.7648ms)
+✔ unreviewed bookings expire after their requested Vietnam calendar day (6077.5111ms)
+✔ local Resend demo permits HTTP loopback only in development (5.4318ms)
+✔ real email with SePay Test requires explicit opt-in on the local development main database (2.9924ms)
+▶ verified email and package approval notifications survive retries without external delivery
+  ✔ verification is authenticated, normalized, single use and never exposes secrets (1387.1654ms)
+  ✔ approval enqueues once, renders safe content and concurrent workers send once (893.1405ms)
+  ✔ an outbox persistence failure rolls back approval, provider failure never does (696.6005ms)
+  ✔ cancelled, expired, paid and obsolete bank snapshots suppress queued messages (838.5374ms)
+  ✔ later verification queues an existing approval, retargets only an unattempted notice and persists cooldowns (682.6216ms)
+  ✔ returning to the original address revives only its unattempted notice (971.4991ms)
+  ✔ expired verification and unknown delivery outside provider retention cannot auto-send (382.2526ms)
+  ✔ lost lease cannot acknowledge a new worker and test mode never enables real sending (221.0405ms)
+✔ verified email and package approval notifications survive retries without external delivery (11930.9759ms)
+MongoDB connected to database: studio_db
+MongoDB connected to database: studio_db
+MongoDB connected to database: studio_sepay_sandbox
+MongoDB connected to database: studio_sepay_sandbox
+✔ provider Test mode on studio_db needs explicit local development opt-in and cannot simulate payments (6.4875ms)
+✔ startup honors its explicit database URI and keeps sandbox email isolated (4.5694ms)
+ℹ tests 21
+ℹ suites 0
+ℹ pass 20
+ℹ fail 1
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 37065.6241
+
+✖ failing tests:
+
+test at tests\background-jobs.cjs:40:1
+✖ background jobs recover durable work, preserve album permissions and stop cleanly (6347.8125ms)
+  Error [ValidationError]: ConceptOrder validation failed: reservation.expiresAt: Path `reservation.expiresAt` is required.
+      at model.Document.invalidate (C:\Users\Admin\studio-manage\node_modules\mongoose\lib\document.js:3381:32)
+      at C:\Users\Admin\studio-manage\node_modules\mongoose\lib\document.js:3142:17
+      at C:\Users\Admin\studio-manage\node_modules\mongoose\lib\schemaType.js:1446:9
+      at processTicksAndRejections (node:internal/process/task_queues:85:11) {
+    errors: {
+      'reservation.expiresAt': ValidatorError: Path `reservation.expiresAt` is required.
+          at validate (C:\Users\Admin\studio-manage\node_modules\mongoose\lib\schemaType.js:1443:13)
+          at SchemaDate.SchemaType.doValidate (C:\Users\Admin\studio-manage\node_modules\mongoose\lib\schemaType.js:1427:7)
+          at C:\Users\Admin\studio-manage\node_modules\mongoose\lib\document.js:3134:18
+          at processTicksAndRejections (node:internal/process/task_queues:85:11)
+    },
+    _message: 'ConceptOrder validation failed'
+  }

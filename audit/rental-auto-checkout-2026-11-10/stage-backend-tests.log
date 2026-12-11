@@ -1,0 +1,38 @@
+✔ costume input accepts catalog fields and returns only allowed data (4.7581ms)
+✔ costume input rejects negative, fractional, and non-numeric prices or quantities (0.5457ms)
+✔ costume input rejects invalid sizes, duplicate stock rows, and mass assignment (0.3292ms)
+✔ public catalog filters accept valid ranges and reject invalid filters (0.753ms)
+✔ public catalog filters daily prices and exposes only safe availability fields (238.625ms)
+✔ legacy clothing keeps its flat price, has no guessed daily price and requires available stock (1.9996ms)
+✔ daily pricing is additive, nullable and strictly positive when configured (29.3132ms)
+✔ rental periods validate strict dates, leap years, inclusive days and Vietnam midnight (12.5323ms)
+✔ availability uses peak per day, inclusive overlap and only good stock (6.0799ms)
+✔ availability combines schedules, ignores cancelled holds and blocks unreconciled legacy days (2.3604ms)
+✔ overdue checked-out garments remain held until returned, including future catalog dates (1.2805ms)
+✔ public catalog rejects missing or invalid periods before querying inventory (1.3058ms)
+✔ public catalog hides unavailable products and applies selected-size availability across the interval (4.3885ms)
+✔ confirmation shares catalog availability, aggregates duplicate lines and batches reads (1.4983ms)
+✔ stock edits preserve combined rental and schedule holds, including schedule-only sizes (30.7337ms)
+✔ rentals are open by default and ignore the removed switch while enforcing access and validation (2164.2907ms)
+▶ automatic rental checkout reserves, expires, reconciles and locks paid orders
+  ✔ canonical stage filters return matching orders, totals and preserve ownership (9747.2593ms)
+  ✔ requires consent, configured price/deposit and service dates (1158.4026ms)
+  ✔ two concurrent customers cannot reserve the same last item; retry preserves the QR (1098.0933ms)
+  ✔ limits unpaid holds and releases expired or withdrawn orders (3842.8096ms)
+  ✔ partial deposit locks cancellation, a duplicate credits once, and full deposit confirms (5584.1753ms)
+  ✔ late payment rechecks availability; unavailable stock preserves money for refund (3279.2508ms)
+  ✔ late full payment confirms when stock is still free (2398.5552ms)
+  ✔ overpayment and wrong content require audited finance reconciliation; clients cannot apply it (1300.7438ms)
+  ✔ damaged return flags a future paid rental and studio can release it for a full refund (1399.0672ms)
+  ✔ money arriving after an unpaid withdrawal remains reviewable for refund without reopening the order (986.1669ms)
+  ✔ zero-deposit items confirm immediately and turnaround keeps cleaning stock unavailable (245.4447ms)
+  ✔ local demo button confirms only its owner sandbox order and retries credit once (422.5651ms)
+✔ automatic rental checkout reserves, expires, reconciles and locks paid orders (43857.8571ms)
+ℹ tests 29
+ℹ suites 0
+ℹ pass 29
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 47388.8114

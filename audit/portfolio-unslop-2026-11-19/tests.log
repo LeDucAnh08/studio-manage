@@ -1,0 +1,25 @@
+
+ RUN  v2.1.9 C:/Users/Admin/studio-manage/frontend
+
+Browserslist: browsers data (caniuse-lite) is 7 months old. Please run:
+  npx update-browserslist-db@latest
+  Why you should do it regularly: https://github.com/browserslist/update-db#readme
+stderr | src/components/customer/CustomerHeader.test.tsx > Customer shared navigation > keeps notifications next to the account control for a signed-in customer at /portfolio
+⚠️ React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_starttransition.
+⚠️ React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_relativesplatpath.
+
+ ✓ src/components/customer/CustomerHeader.test.tsx (30 tests) 3539ms
+   ✓ Customer shared navigation > keeps notifications next to the account control for a signed-in customer at /portfolio 610ms
+   ✓ Customer shared navigation > opens pricing from the signed-in mobile menu and closes the drawer 305ms
+stderr | src/pages/PortfolioPage.test.tsx > Portfolio session navigation > removes all service links and both navigation menus when the session ends
+⚠️ React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_starttransition.
+⚠️ React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_relativesplatpath.
+
+ ✓ src/pages/PortfolioPage.test.tsx (1 test) 1150ms
+   ✓ Portfolio session navigation > removes all service links and both navigation menus when the session ends 1148ms
+
+ Test Files  2 passed (2)
+      Tests  31 passed (31)
+   Start at  14:45:41
+   Duration  20.45s (transform 1.32s, setup 1.75s, collect 4.35s, tests 4.69s, environment 7.44s, prepare 478ms)
+

@@ -318,7 +318,9 @@ async function main() {
 }
 module.exports = { startRedis, redisSettings };
 if (require.main === module)
-  main().catch((e) => {
+  (readEnv().DB_ENGINE === 'mysql' && process.argv[2] !== 'redis-start'
+    ? require('./mysql-jobs.cjs').main(process.argv[2] || 'status')
+    : main()).catch((e) => {
     console.error(e.message);
     process.exitCode = 1;
   });

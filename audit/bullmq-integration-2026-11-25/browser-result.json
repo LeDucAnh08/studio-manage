@@ -1,0 +1,17 @@
+{
+  "passed": true,
+  "api": "mocked",
+  "browser": "Chromium",
+  "desktop": "1365x1000",
+  "mobile": "390x844",
+  "states": [
+    "pending",
+    "running",
+    "failed",
+    "succeeded"
+  ],
+  "draftPreserved": true,
+  "sessionStopsPolling": true,
+  "noHorizontalOverflow": true,
+  "consoleErrors": []
+}

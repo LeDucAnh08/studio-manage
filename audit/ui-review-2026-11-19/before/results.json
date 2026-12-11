@@ -1,0 +1,172 @@
+[
+  {
+    "name": "portfolio",
+    "width": 1440,
+    "route": "/portfolio",
+    "title": "Giới thiệu studio | Yume Studio",
+    "headings": [
+      "Lưu giữ thanh xuânqua từng khung hình",
+      "Mỗi bộ ảnh là một câu chuyện",
+      "Chuẩn bị ngày kỷ yếu cùng Yume",
+      "Lớp đã chụp cùng Yume nói gì?"
+    ],
+    "overflow": false,
+    "small": []
+  },
+  {
+    "name": "portfolio",
+    "width": 390,
+    "route": "/portfolio",
+    "title": "Giới thiệu studio | Yume Studio",
+    "headings": [
+      "Lưu giữ thanh xuânqua từng khung hình",
+      "Mỗi bộ ảnh là một câu chuyện",
+      "Chuẩn bị ngày kỷ yếu cùng Yume",
+      "Lớp đã chụp cùng Yume nói gì?"
+    ],
+    "overflow": false,
+    "small": []
+  },
+  {
+    "name": "login",
+    "width": 1440,
+    "route": "/login",
+    "title": "Đăng nhập | Yume Studio",
+    "headings": [
+      "Lưu lại điều bạn muốn nhớ.",
+      "Đăng nhập"
+    ],
+    "overflow": false,
+    "small": []
+  },
+  {
+    "name": "dashboard",
+    "width": 1440,
+    "route": "/",
+    "title": "Dashboard | Yume Studio",
+    "headings": [
+      "Tổng quan studio",
+      "Tiền đã thu theo tháng",
+      "User mới theo tháng",
+      "Lịch chụp sắp tới"
+    ],
+    "overflow": false,
+    "small": []
+  },
+  {
+    "name": "dashboard",
+    "width": 390,
+    "route": "/",
+    "title": "Dashboard | Yume Studio",
+    "headings": [
+      "Tổng quan studio",
+      "Tiền đã thu theo tháng",
+      "User mới theo tháng",
+      "Lịch chụp sắp tới"
+    ],
+    "overflow": false,
+    "small": []
+  },
+  {
+    "name": "orders",
+    "width": 1440,
+    "route": "/workflow-bookings",
+    "title": "Đơn chụp ảnh | Yume Studio",
+    "headings": [
+      "Đơn chụp ảnh"
+    ],
+    "overflow": false,
+    "small": []
+  },
+  {
+    "name": "orders",
+    "width": 390,
+    "route": "/workflow-bookings",
+    "title": "Đơn chụp ảnh | Yume Studio",
+    "headings": [
+      "Đơn chụp ảnh"
+    ],
+    "overflow": false,
+    "small": []
+  },
+  {
+    "name": "rentals",
+    "width": 1440,
+    "route": "/rental-orders",
+    "title": "Đơn thuê | Yume Studio",
+    "headings": [
+      "Quản lý đơn thuê"
+    ],
+    "overflow": false,
+    "small": []
+  },
+  {
+    "name": "rentals",
+    "width": 390,
+    "route": "/rental-orders",
+    "title": "Đơn thuê | Yume Studio",
+    "headings": [
+      "Quản lý đơn thuê"
+    ],
+    "overflow": false,
+    "small": []
+  },
+  {
+    "name": "classes",
+    "width": 1440,
+    "route": "/customers",
+    "title": "Danh sách lớp học | Yume Studio",
+    "headings": [
+      "Danh sách lớp học"
+    ],
+    "overflow": false,
+    "small": []
+  },
+  {
+    "name": "classes",
+    "width": 390,
+    "route": "/customers",
+    "title": "Danh sách lớp học | Yume Studio",
+    "headings": [
+      "Danh sách lớp học"
+    ],
+    "overflow": false,
+    "small": []
+  },
+  {
+    "name": "users",
+    "width": 1440,
+    "route": "/customers/users",
+    "title": "Người dùng | Yume Studio",
+    "headings": [
+      "Quản lý người dùng"
+    ],
+    "overflow": false,
+    "small": []
+  },
+  {
+    "name": "users",
+    "width": 390,
+    "route": "/customers/users",
+    "title": "Người dùng | Yume Studio",
+    "headings": [
+      "Quản lý người dùng"
+    ],
+    "overflow": false,
+    "small": []
+  },
+  {
+    "name": "users-dark",
+    "width": 1440,
+    "route": "/customers/users",
+    "title": "Người dùng | Yume Studio",
+    "headings": [
+      "Quản lý người dùng"
+    ],
+    "overflow": false,
+    "small": []
+  },
+  {
+    "errors": []
+  }
+]

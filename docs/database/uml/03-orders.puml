@@ -1,0 +1,320 @@
+@startuml
+' Generated from studio-mysql.dbml. Do not edit generated files.
+' Source SHA-256: 7e5c549a8442d242941c406b4a35e57b359bdd605e93a24fbfb0388d76808ca6
+hide methods
+hide circle
+skinparam classAttributeIconSize 0
+skinparam shadowing false
+skinparam linetype polyline
+skinparam defaultFontName Arial
+skinparam classBackgroundColor #FFFFFF
+skinparam classBorderColor #718096
+skinparam ArrowColor #718096
+left to right direction
+title Đơn hàng và các yêu cầu
+
+enum "service_type" as E_service_type {
+  yearbook
+  concept
+  rental
+}
+
+class "orders" as C_orders <<entity>> {
+  + id : bigint {PK}
+  + service_type : service_type
+  + client_id : bigint {FK}
+  + creation_key : varchar(191) [0..1]
+  + creation_fingerprint : varchar(255) [0..1]
+  + contact_name : varchar(255) [0..1]
+  + phone : varchar(40) [0..1]
+  + note : text [0..1]
+  + version : int
+  + created_at : datetime(3)
+  + updated_at : datetime(3)
+  .. Khóa duy nhất ghép ..
+  UK : id + service_type
+  UK : client_id + service_type + creation_key
+}
+
+class "yearbook_orders" as C_yearbook_orders <<entity>> {
+  + order_id : bigint {PK, FK}
+  + service_type : service_type {FK}
+  + package_id : bigint {FK}
+  + class_id : bigint [0..1] {FK}
+  + package_snapshot : json
+  + agreement_snapshot : json [0..1]
+  + intake_students_snapshot : json
+  + members_count : int
+  + class_name : varchar(255) [0..1]
+  + school : varchar(255) [0..1]
+  + requested_start_at : datetime(3)
+  + requested_end_at : datetime(3)
+  + location : text
+  + intake_status : varchar(20)
+  + lifecycle : varchar(30) [0..1]
+  + workflow_created_at : datetime(3) [0..1]
+  + workflow_updated_at : datetime(3) [0..1]
+  + cancelled_at : datetime(3) [0..1]
+  + cancellation_reason : text [0..1]
+  + review_note : text [0..1]
+  + reviewed_by : bigint [0..1] {FK}
+  + reviewed_at : datetime(3) [0..1]
+  + member_entry_token_hash : varchar(255) [0..1]
+  + member_entry_opened : boolean [0..1]
+  + member_entry_opened_at : datetime(3) [0..1]
+  + member_entry_closed_at : datetime(3) [0..1]
+  + member_roster_history : json [0..1]
+  + progress_status : varchar(30) [0..1]
+  + delivery_version : int [0..1]
+  + delivery_url : text [0..1]
+  + delivered_at : datetime(3) [0..1]
+  + accepted_at : datetime(3) [0..1]
+  + accepted_delivery_version : int [0..1]
+  + package_reservation_status : varchar(20) [0..1]
+  + package_reservation_expires_at : datetime(3) [0..1]
+  .. Khóa duy nhất ghép ..
+  UK : order_id + class_id
+}
+
+class "concept_orders" as C_concept_orders <<entity>> {
+  + order_id : bigint {PK, FK}
+  + service_type : service_type {FK}
+  + concept_id : bigint {FK}
+  + snapshot : json
+  + people : int
+  + brief : text [0..1]
+  + reference_links : json [0..1]
+  + start_at : datetime(3)
+  + end_at : datetime(3)
+  + original_start_at : datetime(3)
+  + status : varchar(30)
+  + reservation_status : varchar(20) [0..1]
+  + reservation_expires_at : datetime(3)
+  + wardrobe_status : varchar(20)
+  + shot_at : datetime(3) [0..1]
+  + reschedule_count : int
+  + refund_due : decimal(18,0)
+  + retained : decimal(18,0)
+}
+
+class "concept_participants" as C_concept_participants <<entity>> {
+  + id : bigint {PK}
+  + order_id : bigint {FK}
+  + position : int
+  + size : varchar(12)
+  + height_cm : decimal(6,2)
+  + weight_kg : decimal(6,2)
+  .. Khóa duy nhất ghép ..
+  UK : order_id + position
+}
+
+class "rental_orders" as C_rental_orders <<entity>> {
+  + order_id : bigint {PK, FK}
+  + service_type : service_type {FK}
+  + pricing_mode : varchar(20) [0..1]
+  + auto_checkout : boolean
+  + policy_version : varchar(255) [0..1]
+  + payment_locked_at : datetime(3) [0..1]
+  + requested_receive_date : date [0..1]
+  + requested_return_date : date [0..1]
+  + reservation_status : varchar(20) [0..1]
+  + reservation_expires_at : datetime(3) [0..1]
+  + reservation_issue : text [0..1]
+  + status : varchar(30)
+  + checked_out_at : datetime(3) [0..1]
+  + returned_at : datetime(3) [0..1]
+}
+
+class "rental_requested_items" as C_rental_requested_items <<entity>> {
+  + id : bigint {PK}
+  + order_id : bigint {FK}
+  + costume_id : bigint {FK}
+  + name_snapshot : varchar(255)
+  + size : varchar(20)
+  + quantity : int
+  + unit_price : decimal(18,0) [0..1]
+  + position : int
+  .. Khóa duy nhất ghép ..
+  UK : order_id + position
+}
+
+class "quotes" as C_quotes <<entity>> {
+  + id : bigint {PK}
+  + order_id : bigint {FK}
+  + version : int [0..1]
+  + is_current : boolean
+  + currency : char(3)
+  + pricing_mode : varchar(20) [0..1]
+  + rental_days : int [0..1]
+  + turnaround_days : int [0..1]
+  + fee : decimal(18,0) [0..1]
+  + deposit_required : decimal(18,0)
+  + deposit_kind : varchar(20) [0..1]
+  + deposit_percent : int [0..1]
+  + receive_date : date [0..1]
+  + return_date : date [0..1]
+  + proposed_schedule : json [0..1]
+  + delivery_terms : json [0..1]
+  + editing_terms : json [0..1]
+  + terms : json [0..1]
+  + payment_instructions : json [0..1]
+  + proposed_by : bigint [0..1] {FK}
+  + proposed_at : datetime(3) [0..1]
+  + accepted_by : bigint [0..1] {FK}
+  + accepted_at : datetime(3) [0..1]
+  .. Khóa duy nhất ghép ..
+  UK : order_id + version
+}
+
+class "quote_lines" as C_quote_lines <<entity>> {
+  + id : bigint {PK}
+  + quote_id : bigint {FK}
+  + position : int
+  + label : varchar(255)
+  + costume_id : bigint [0..1] {FK}
+  + size : varchar(20) [0..1]
+  + quantity : decimal(12,2)
+  + unit_price : decimal(18,0)
+  .. Khóa duy nhất ghép ..
+  UK : quote_id + position
+}
+
+class "rental_returns" as C_rental_returns <<entity>> {
+  + id : bigint {PK}
+  + order_id : bigint {FK}
+  + costume_id : bigint {FK}
+  + size : varchar(20)
+  + good : int
+  + damaged : int
+  + lost : int
+  .. Khóa duy nhất ghép ..
+  UK : order_id + costume_id + size
+}
+
+class "rental_settlements" as C_rental_settlements <<entity>> {
+  + id : bigint {PK}
+  + order_id : bigint {FK}
+  + version : int [0..1]
+  + is_current : boolean
+  + total : decimal(18,0)
+  + note : text [0..1]
+  + proposed_at : datetime(3) [0..1]
+  + accepted_at : datetime(3) [0..1]
+  .. Khóa duy nhất ghép ..
+  UK : order_id + version
+}
+
+class "rental_settlement_charges" as C_rental_settlement_charges <<entity>> {
+  + id : bigint {PK}
+  + settlement_id : bigint {FK}
+  + position : int
+  + label : varchar(255)
+  + amount : decimal(18,0)
+  .. Khóa duy nhất ghép ..
+  UK : settlement_id + position
+}
+
+class "order_changes" as C_order_changes <<entity>> {
+  + id : bigint {PK}
+  + order_id : bigint {FK}
+  + kind : varchar(20)
+  + status : varchar(20)
+  + is_current : boolean
+  + requested : json [0..1]
+  + proposed : json [0..1]
+  + price_delta : decimal(18,0) [0..1]
+  + final_payable : decimal(18,0) [0..1]
+  + refund_due : decimal(18,0) [0..1]
+  + previous_lifecycle : varchar(30) [0..1]
+  + terms : json [0..1]
+  + note : text [0..1]
+  + requested_by : bigint [0..1] {FK}
+  + proposed_by : bigint [0..1] {FK}
+  + accepted_by : bigint [0..1] {FK}
+  + requested_at : datetime(3) [0..1]
+  + proposed_at : datetime(3) [0..1]
+  + accepted_at : datetime(3) [0..1]
+}
+
+class "order_events" as C_order_events <<entity>> {
+  + id : bigint {PK}
+  + order_id : bigint {FK}
+  + source : varchar(30)
+  + action : varchar(100) [0..1]
+  + message : text
+  + audience : varchar(20) [0..1]
+  + legacy_audience : varchar(20) [0..1]
+  + actor_id : bigint [0..1] {FK}
+  + occurred_at : datetime(3) [0..1]
+}
+
+class "command_receipts" as C_command_receipts <<entity>> {
+  + id : bigint {PK}
+  + scope : varchar(40)
+  + order_id : bigint [0..1] {FK}
+  + actor_id : bigint [0..1] {FK}
+  + dedupe_key : varchar(512)
+  + fingerprint : varchar(255)
+  + action : varchar(100) [0..1]
+  + created_at : datetime(3) [0..1]
+  .. Khóa duy nhất ghép ..
+  UK : scope + dedupe_key
+}
+
+class "users" as C_users <<reference>> {
+  + id : bigint {PK}
+}
+
+class "yearbook_packages" as C_yearbook_packages <<reference>> {
+  + id : bigint {PK}
+}
+
+class "classYearbook" as C_classYearbook <<reference>> {
+  + id : bigint {PK}
+}
+
+class "concepts" as C_concepts <<reference>> {
+  + id : bigint {PK}
+}
+
+class "costumes" as C_costumes <<reference>> {
+  + id : bigint {PK}
+}
+
+C_users "1" -- "0..*" C_orders : client_id
+C_orders "1" -- "0..1" C_yearbook_orders : order_id + service_type
+C_yearbook_packages "1" -- "0..*" C_yearbook_orders : package_id
+C_classYearbook "0..1" -- "0..*" C_yearbook_orders : class_id
+C_users "0..1" -- "0..*" C_yearbook_orders : reviewed_by
+C_orders "1" -- "0..1" C_concept_orders : order_id + service_type
+C_concepts "1" -- "0..*" C_concept_orders : concept_id
+C_concept_orders "1" -- "0..*" C_concept_participants : order_id
+C_orders "1" -- "0..1" C_rental_orders : order_id + service_type
+C_rental_orders "1" -- "0..*" C_rental_requested_items : order_id
+C_costumes "1" -- "0..*" C_rental_requested_items : costume_id
+C_orders "1" -- "0..*" C_quotes : order_id
+C_users "0..1" -- "0..*" C_quotes : proposed_by
+C_users "0..1" -- "0..*" C_quotes : accepted_by
+C_quotes "1" -- "0..*" C_quote_lines : quote_id
+C_costumes "0..1" -- "0..*" C_quote_lines : costume_id
+C_rental_orders "1" -- "0..*" C_rental_returns : order_id
+C_costumes "1" -- "0..*" C_rental_returns : costume_id
+C_rental_orders "1" -- "0..*" C_rental_settlements : order_id
+C_rental_settlements "1" -- "0..*" C_rental_settlement_charges : settlement_id
+C_orders "1" -- "0..*" C_order_changes : order_id
+C_users "0..1" -- "0..*" C_order_changes : requested_by
+C_users "0..1" -- "0..*" C_order_changes : proposed_by
+C_users "0..1" -- "0..*" C_order_changes : accepted_by
+C_orders "1" -- "0..*" C_order_events : order_id
+C_users "0..1" -- "0..*" C_order_events : actor_id
+C_orders "0..1" -- "0..*" C_command_receipts : order_id
+C_users "0..1" -- "0..*" C_command_receipts : actor_id
+
+legend bottom left
+  14 lớp chính; 28 liên kết trong hình.
+  PK: khóa chính; FK: khóa ngoại; UK: khóa duy nhất.
+  [0..1] cạnh thuộc tính: có thể NULL. Bội số cạnh đường nối: số đối tượng liên kết.
+  <<reference>>: chỉ lặp khóa của lớp ở nhóm khác để đọc quan hệ.
+  Liên kết là association; không suy ra kế thừa hoặc xóa cascade từ FK.
+endlegend
+@enduml

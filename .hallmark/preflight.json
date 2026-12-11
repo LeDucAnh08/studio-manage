@@ -1,0 +1,17 @@
+{
+  "date": "2026-11-19",
+  "mode": "polish",
+  "scope": "app and existing public portfolio",
+  "genre": "modern-minimal for staff; photography-led customer surface",
+  "stack": "React 18, Vite 5, Tailwind, Radix, existing local Inter Customer font",
+  "evidence": [
+    "AGENTS.md: approved staff and customer workflows",
+    "frontend/src/styles/admin-staff.css:1 scoped staff theme",
+    "frontend/src/styles/customer.css:1 existing local font and customer tokens",
+    "frontend/src/pages/PortfolioPage.tsx:1 existing photography and public content"
+  ],
+  "preserves": ["approved layouts", "staff palette", "customer coral family", "existing photographs", "all API and business handlers", "roles", "Back context"],
+  "introduces": ["keyboard row activation", "staff skip link", "container-only sidebar scroll", "mobile targets", "contrast corrections", "quiet role badges", "portfolio title hierarchy"],
+  "deferred": ["marketing fact verification", "all-role business-state end-to-end testing", "bundle optimization"],
+  "unrelatedUntrackedAuditArtifacts": "preserved; not staged or removed"
+}

@@ -1,0 +1,17 @@
+▶ Staff account requests are validated and reviewed once
+  ✔ submission normalizes identity and cannot request an admin role (1761.3372ms)
+  ✔ staff cannot review and rejection requires a reason (107.7491ms)
+  ✔ concurrent approvals create one user and one reviewer wins (19.9351ms)
+✔ Staff account requests are validated and reviewed once (2306.5781ms)
+✔ customer data and shared links require an active session; only portfolio counts remain anonymous (7590.9968ms)
+✔ rentals are open by default and ignore the removed switch while enforcing access and validation (2476.1502ms)
+✔ retired roles cannot authenticate, be assigned, register, or escape photographer scope (1168.8115ms)
+✔ an old pending account request cannot recreate a retired role through review defaults (20.1547ms)
+ℹ tests 8
+ℹ suites 0
+ℹ pass 8
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 13202.5281

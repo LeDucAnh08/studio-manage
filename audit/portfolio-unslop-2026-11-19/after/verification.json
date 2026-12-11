@@ -1,0 +1,83 @@
+{
+  "widths": [
+    {
+      "width": 320,
+      "overflow": false,
+      "mobilePhotoBeforeStats": true,
+      "logoWidth": 48,
+      "logoBelowPhotos": true,
+      "photos": 12,
+      "stats": 4,
+      "links": [
+        "#main-content",
+        "/portfolio",
+        "/login",
+        "/login"
+      ]
+    },
+    {
+      "width": 390,
+      "overflow": false,
+      "mobilePhotoBeforeStats": true,
+      "logoWidth": 48,
+      "logoBelowPhotos": true,
+      "photos": 12,
+      "stats": 4,
+      "links": [
+        "#main-content",
+        "/portfolio",
+        "/login",
+        "/login"
+      ]
+    },
+    {
+      "width": 768,
+      "overflow": false,
+      "mobilePhotoBeforeStats": true,
+      "logoWidth": 48,
+      "logoBelowPhotos": true,
+      "photos": 12,
+      "stats": 4,
+      "links": [
+        "#main-content",
+        "/portfolio",
+        "/login",
+        "/login"
+      ]
+    },
+    {
+      "width": 1024,
+      "overflow": false,
+      "mobilePhotoBeforeStats": true,
+      "logoWidth": 48,
+      "logoBelowPhotos": true,
+      "photos": 12,
+      "stats": 4,
+      "links": [
+        "#main-content",
+        "/portfolio",
+        "/login",
+        "/login"
+      ]
+    },
+    {
+      "width": 1440,
+      "overflow": false,
+      "mobilePhotoBeforeStats": true,
+      "logoWidth": 48,
+      "logoBelowPhotos": true,
+      "photos": 12,
+      "stats": 4,
+      "links": [
+        "#main-content",
+        "/portfolio",
+        "/login",
+        "/login"
+      ]
+    }
+  ],
+  "errors": [],
+  "blockedMutations": [],
+  "keyboard": "skip link reaches main with visible focus",
+  "status": "passed"
+}

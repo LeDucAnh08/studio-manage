@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="vi">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Yume — giao diện trước và sau 19/11/2026</title>
+<style>
+  :root { color-scheme: light; --ink: #202127; --muted: #616772; --bg: #f6f7f9; --line: #d4d8df; --paper: #fff; }
+  * { box-sizing: border-box; }
+  body { margin: 0; padding: 32px; background: var(--bg); color: var(--ink); font: 16px/1.5 system-ui,sans-serif; }
+  main { max-width: 1600px; margin: auto; }
+  h1 { font-size: 28px; font-weight: 600; } h2 { margin-top: 48px; font-size: 22px; font-weight: 600; }
+  p { color: var(--muted); } a { color: inherit; } a:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
+  .pair { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 24px; align-items: start; }
+  figure { margin: 0; min-width: 0; } figcaption { padding: 8px 0; font-weight: 600; }
+  img { display: block; width: 100%; height: auto; background: var(--paper); border: 1px solid var(--line); }
+  @media(max-width: 700px) { body { padding: 16px; } .pair { grid-template-columns: minmax(0,1fr); } }
+</style>
+<main>
+  <h1>Yume Studio — rà soát giao diện</h1>
+  <p>19/11/2026. Giữ bố cục đã duyệt, cải thiện chữ, màu, vùng chạm và thao tác bàn phím. <a href="REPORT.md">Đọc báo cáo</a></p>
+  <h2>Quản lý tài khoản, chế độ tối</h2>
+  <div class="pair"><figure><figcaption>Trước</figcaption><a href="before/users-dark-1440.png"><img src="before/users-dark-1440.png" alt="Bảng người dùng trước khi chỉnh sửa"></a></figure><figure><figcaption>Sau</figcaption><a href="after/users-dark-1440.png"><img src="after/users-dark-1440.png" alt="Bảng người dùng với badge vai trò trung tính và thao tác rõ hơn"></a></figure></div>
+  <h2>Dashboard quản trị</h2>
+  <div class="pair"><figure><figcaption>Trước</figcaption><img src="before/dashboard-1440.png" alt="Dashboard trước"></figure><figure><figcaption>Sau</figcaption><img src="after/dashboard-1440.png" alt="Dashboard sau khi giảm độ đậm và thống nhất khoảng cách"></figure></div>
+  <h2>Trang giới thiệu</h2>
+  <div class="pair"><figure><figcaption>Trước</figcaption><img src="before/portfolio-1440.png" alt="Portfolio trước"></figure><figure><figcaption>Sau</figcaption><img src="after/portfolio-1440.png" alt="Portfolio sau với tiêu đề nổi bật hơn và ảnh studio được giữ nguyên"></figure></div>
+  <h2>Người dùng trên điện thoại</h2>
+  <div class="pair"><figure><figcaption>Trước</figcaption><img src="before/users-390.png" alt="Bảng người dùng trên điện thoại trước"></figure><figure><figcaption>Sau</figcaption><img src="after/users-390.png" alt="Bảng người dùng trên điện thoại sau"></figure></div>
+</main>
+</html>

@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="vi">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Giao diện khách hàng — trước và sau</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f7f7f7;color:#222;font:16px/1.6 system-ui,sans-serif}main{max-width:1540px;margin:auto;padding:32px 24px}h1{font-size:32px;line-height:1.25;margin:0 0 12px}h2{font-size:22px;margin:0 0 16px}p{max-width:75ch;color:#555}a{color:#9d2442}nav{display:flex;flex-wrap:wrap;gap:16px;padding:16px 0 24px}section{padding:28px 0;border-top:1px solid #ddd;scroll-margin-top:20px}.pair{display:grid;grid-template-columns:1fr 1fr;gap:20px}figure{margin:0;min-width:0}figcaption{font-weight:600;margin-bottom:8px}img{display:block;width:100%;height:auto;border:1px solid #ddd;border-radius:8px}.mobile{max-width:850px}.single{max-width:1200px}.note{padding:12px 16px;background:#fff1f4;border-left:3px solid #de2147}footer{padding:20px 0}@media(max-width:700px){main{padding:24px 16px}h1{font-size:28px}.pair{grid-template-columns:1fr}}
+</style>
+<main>
+<h1>Hoàn thiện giao diện khách hàng</h1>
+<p>Ảnh đơn hàng thật, thẻ chân dung rõ hơn và hệ chữ thống nhất trên luồng đặt concept. Giữ nguyên các bố cục và quy trình đã duyệt.</p>
+<nav><a href="#orders">Đơn của tôi</a><a href="#mobile">Điện thoại</a><a href="#photographers">Nhiếp ảnh gia</a><a href="#preparation">Chuẩn bị</a><a href="#review">Xem lại</a><a href="#concept">Concept có dữ liệu</a><a href="report.md">Báo cáo</a></nav>
+<section id="orders"><h2>Đơn của tôi — ảnh giúp nhận ra dịch vụ</h2><div class="pair"><figure><figcaption>Trước</figcaption><a href="../customer-ui-review-2026-11-19/after/orders-bookings-1440.png"><img src="../customer-ui-review-2026-11-19/after/orders-bookings-1440.png" alt="Danh sách đơn kỉ yếu trước chỉnh sửa"></a></figure><figure><figcaption>Sau</figcaption><a href="after/orders-bookings-1440.jpg"><img src="after/orders-bookings-1440.jpg" alt="Danh sách đơn kỉ yếu có ảnh thật"></a></figure></div></section>
+<section id="mobile"><h2>Đơn hàng trên điện thoại</h2><div class="pair mobile"><figure><figcaption>Trước</figcaption><img loading="lazy" src="../customer-ui-review-2026-11-19/after/orders-rentals-390.png" alt="Đơn thuê trên điện thoại trước chỉnh sửa"></figure><figure><figcaption>Sau</figcaption><img loading="lazy" src="after/orders-rentals-390.jpg" alt="Đơn thuê có ảnh trang phục trên điện thoại"></figure></div></section>
+<section id="photographers"><h2>Chân dung và thông tin nhiếp ảnh gia</h2><div class="pair"><figure><figcaption>Trước</figcaption><img loading="lazy" src="../customer-ui-review-2026-11-19/after/concept-photographers-1440.png" alt="Thẻ nhiếp ảnh gia trước chỉnh sửa"></figure><figure><figcaption>Sau — số thẻ theo lịch trống thực</figcaption><img loading="lazy" src="after/concept-photographers-1440.jpg" alt="Thẻ nhiếp ảnh gia được cân chỉnh chữ và ảnh"></figure></div></section>
+<section id="preparation"><h2>Chuẩn bị — căn cùng mép với các bước đặt lịch</h2><div class="pair"><figure><figcaption>Trước</figcaption><img loading="lazy" src="../customer-ui-review-2026-11-19/after/concept-preparation-1440.png" alt="Màn chuẩn bị trước chỉnh sửa"></figure><figure><figcaption>Sau</figcaption><img loading="lazy" src="after/concept-preparation-1440.jpg" alt="Màn chuẩn bị có hệ chữ và khoảng cách thống nhất"></figure></div></section>
+<section id="review"><h2>Xem lại trước khi đặt cọc</h2><figure class="single"><img loading="lazy" src="after/concept-review-1440.jpg" alt="Màn xem lại thông tin và số tiền đặt cọc"></figure><p><a href="after/concept-review-320.jpg">Xem bản 320px</a> · <a href="after/concept-photographers-320.jpg">Thẻ nhiếp ảnh gia 320px</a></p></section>
+<section id="concept"><h2>Đơn concept có dữ liệu</h2><p class="note">Đây là fixture chỉ trong trình duyệt để kiểm tra bố cục; ảnh gói từ catalog thực. Không tạo đơn trong cơ sở dữ liệu.</p><figure class="single"><img loading="lazy" src="after/orders-concepts-fixture-1440.jpg" alt="Trạng thái đơn concept được kiểm tra bằng fixture trình duyệt"></figure><p><a href="after/orders-concepts-fixture-390.jpg">Xem bản điện thoại</a></p></section>
+<footer><a href="report.md">Chi tiết thay đổi và kiểm chứng</a> · 19/11/2026</footer>
+</main>
+</html>

@@ -1,0 +1,240 @@
+{
+  "schemaSource": "../studio-mysql.dbml",
+  "schemaSha256": "7e5c549a8442d242941c406b4a35e57b359bdd605e93a24fbfb0388d76808ca6",
+  "schemaTableCount": 57,
+  "umlEntityCount": 51,
+  "umlAssociationCount": 98,
+  "excludedGroup": "he_thong_va_chuyen_doi",
+  "excludedEntities": [
+    "email_outbox",
+    "background_operations",
+    "job_runtime",
+    "resource_locks",
+    "legacy_id_map",
+    "seed_markers"
+  ],
+  "sourceAssociationCount": 102,
+  "diagrams": [
+    {
+      "id": "studio-entities-overview",
+      "title": "Tổng quan các thực thể chính",
+      "coreEntities": [
+        "roles",
+        "users",
+        "orders",
+        "yearbook_orders",
+        "concept_orders",
+        "rental_orders",
+        "classYearbook",
+        "studentYearbook",
+        "yearbook_packages",
+        "concepts",
+        "costumes",
+        "costume_inventory",
+        "costume_reservations",
+        "schedules",
+        "order_crew",
+        "payment_requests",
+        "payments",
+        "sepay_receipts",
+        "albums",
+        "deliveries",
+        "photographer_profiles",
+        "photographer_profile_contents"
+      ],
+      "referenceEntities": [],
+      "associations": 28,
+      "compact": true
+    },
+    {
+      "id": "01-accounts-classes",
+      "title": "Tài khoản, lớp và học sinh",
+      "coreEntities": [
+        "roles",
+        "users",
+        "classYearbook",
+        "studentYearbook"
+      ],
+      "referenceEntities": [
+        "yearbook_orders"
+      ],
+      "associations": 5,
+      "compact": false
+    },
+    {
+      "id": "02-catalog-portfolio",
+      "title": "Danh mục và portfolio thợ",
+      "coreEntities": [
+        "costume_types",
+        "costumes",
+        "costume_inventory",
+        "yearbook_packages",
+        "yearbook_package_costume_types",
+        "concepts",
+        "concept_costume_types",
+        "photographer_profiles",
+        "photographer_profile_contents",
+        "photographer_portfolio_images",
+        "photographer_concepts",
+        "photographer_unavailability"
+      ],
+      "referenceEntities": [
+        "users"
+      ],
+      "associations": 16,
+      "compact": false
+    },
+    {
+      "id": "03-orders",
+      "title": "Đơn hàng và các yêu cầu",
+      "coreEntities": [
+        "orders",
+        "yearbook_orders",
+        "concept_orders",
+        "concept_participants",
+        "rental_orders",
+        "rental_requested_items",
+        "quotes",
+        "quote_lines",
+        "rental_returns",
+        "rental_settlements",
+        "rental_settlement_charges",
+        "order_changes",
+        "order_events",
+        "command_receipts"
+      ],
+      "referenceEntities": [
+        "users",
+        "yearbook_packages",
+        "classYearbook",
+        "concepts",
+        "costumes"
+      ],
+      "associations": 28,
+      "compact": false
+    },
+    {
+      "id": "04-schedules-resources",
+      "title": "Lịch chụp và tài nguyên",
+      "coreEntities": [
+        "schedules",
+        "schedule_crew",
+        "schedule_costumes",
+        "order_crew",
+        "costume_reservations"
+      ],
+      "referenceEntities": [
+        "orders",
+        "classYearbook",
+        "yearbook_packages",
+        "users",
+        "costumes"
+      ],
+      "associations": 13,
+      "compact": false
+    },
+    {
+      "id": "05-payments-finance",
+      "title": "Thanh toán và tài chính",
+      "coreEntities": [
+        "payment_requests",
+        "payments",
+        "finance_categories",
+        "finance_transactions",
+        "sepay_receipts"
+      ],
+      "referenceEntities": [
+        "orders",
+        "users",
+        "classYearbook"
+      ],
+      "associations": 14,
+      "compact": false
+    },
+    {
+      "id": "06-albums-delivery",
+      "title": "Album, bàn giao và chỉnh sửa",
+      "coreEntities": [
+        "albums",
+        "album_folders",
+        "album_photos",
+        "album_selection_rounds",
+        "album_selections",
+        "uploaded_delivery_files",
+        "deliveries",
+        "delivery_items",
+        "revision_requests",
+        "revision_items",
+        "feedback"
+      ],
+      "referenceEntities": [
+        "orders",
+        "users",
+        "payment_requests",
+        "classYearbook"
+      ],
+      "associations": 22,
+      "compact": false
+    },
+    {
+      "id": "studio-entities",
+      "title": "Toàn bộ lớp thực thể trong phạm vi UML",
+      "coreEntities": [
+        "roles",
+        "users",
+        "classYearbook",
+        "studentYearbook",
+        "costume_types",
+        "costumes",
+        "costume_inventory",
+        "yearbook_packages",
+        "yearbook_package_costume_types",
+        "concepts",
+        "concept_costume_types",
+        "photographer_profiles",
+        "photographer_profile_contents",
+        "photographer_portfolio_images",
+        "photographer_concepts",
+        "photographer_unavailability",
+        "orders",
+        "yearbook_orders",
+        "concept_orders",
+        "concept_participants",
+        "rental_orders",
+        "rental_requested_items",
+        "quotes",
+        "quote_lines",
+        "rental_returns",
+        "rental_settlements",
+        "rental_settlement_charges",
+        "order_changes",
+        "order_events",
+        "command_receipts",
+        "schedules",
+        "schedule_crew",
+        "schedule_costumes",
+        "order_crew",
+        "costume_reservations",
+        "payment_requests",
+        "sepay_receipts",
+        "payments",
+        "finance_categories",
+        "finance_transactions",
+        "albums",
+        "album_folders",
+        "album_photos",
+        "album_selection_rounds",
+        "album_selections",
+        "uploaded_delivery_files",
+        "deliveries",
+        "delivery_items",
+        "revision_requests",
+        "revision_items",
+        "feedback"
+      ],
+      "referenceEntities": [],
+      "associations": 98,
+      "compact": false
+    }
+  ]
+}

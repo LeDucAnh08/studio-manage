@@ -1,0 +1,6 @@
+# Kiểm tra an toàn Sale
+
+- API Sale dùng session MySQL và kiểm tra quyền trong transaction. Không giả mạo tài khoản khách, không mở quyền Admin qua helper tổng quát. Chỉ đúng khách xác nhận payload do server lưu theo phiên bản.
+- Danh mục đọc, danh sách đơn và số tiền của đơn được mở có giới hạn; các API ghi tài chính, tài khoản, inventory/catalog và portfolio vẫn giữ quyền cũ. Nhật ký giữ actor và Sale gửi yêu cầu; nháp lưu theo tài khoản Sale/khách/dịch vụ và xóa ngữ cảnh khi đăng xuất.
+- Không thêm dependency, không sửa lockfile. `yarn audit --level high --json` chạy ngày 03/12/2026 ghi nhận cảnh báo có sẵn: summary 2 critical, 47 high, 47 moderate, 3 low (tính theo dependency paths). Kết quả riêng tư ở `.workflow-tools/sales-yarn-audit.jsonl`.
+- Các critical được audit nêu là Mongoose và proxy-addr. Luồng Sale chỉ dùng MySQL, không chạy Mongoose countDocuments; cấu hình Express hiện dùng trust proxy theo số hop ở production, không khai báo subnet tin cậy. Những advisory khác thuộc dependency hiện có, gồm body-parser, axios, React Router, xlsx và công cụ zip/temp; chưa thực hiện đợt cập nhật dependency toàn dự án trong tính năng này. Không coi audit toàn dự án là sạch; cần xử lý riêng trước một đợt phát hành công khai.

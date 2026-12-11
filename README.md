@@ -2,9 +2,30 @@
 
 Vai trò hiện tại: Superadmin (0), Admin (1), Thợ chụp ảnh (3), Khách hàng (6). Sale (2), Cộng tác viên sale (4) và Kế toán (5) đã ngừng sử dụng; quản trị viên xử lý nghiệp vụ tài chính. Xem [ADR-036](docs/decisions/036-retire-accountant-role.md).
 
-## MongoDB Windows đang sử dụng
+## Database hiện tại: MySQL Railway
 
-Database hiện tại chạy trực tiếp trên Windows tại `127.0.0.1:27020`, database `studio_db`, có xác thực và replica set. Dữ liệu lưu ngoài Docker/source và MongoDB tự chạy khi đăng nhập Windows. Xem [MONGODB_WINDOWS.md](MONGODB_WINDOWS.md) để kết nối, sao lưu và quản lý.
+Instance này chuyển sang MySQL Railway theo [ADR-047](docs/decisions/047-mysql-runtime-cutover.md). API/frontend/worker vẫn chạy local ở 5002/4001; Redis dùng WSL 6385. Runtime và công cụ migration dùng chung `backend/.env`: `DB_ENGINE=mysql`, các biến `MYSQL_*`, TLS và fingerprint. Không dùng file `.env.mysql` riêng. Theo yêu cầu ngày 02/12/2026, các biến Mongo được tạm comment trong `.env`, Mongo Windows của dự án ở 27020 được dừng; giữ nguyên dữ liệu/giá trị kết nối để khôi phục khi có yêu cầu rõ ràng. Atlas giữ làm bản nguồn sao lưu; không tự đổi engine hoặc chạy seed Mongo trên nguồn đã giữ.
+
+Khởi động lại instance đã cutover:
+
+```powershell
+yarn jobs:redis
+yarn workspace studio-management-backend run build
+yarn dev
+# Trong terminal khác sau khi API đã chạy:
+yarn jobs:start
+yarn jobs:status
+```
+
+Email hiện tắt; SePay vẫn dùng provider Test/sandbox, BullMQ vẫn bật. Runbook chuyển đổi/khôi phục và bằng chứng nghiệm thu: [mysql-cutover.md](docs/database/mysql-cutover.md), [tiến độ](tasks/mysql-refactor/todo.md). Các hướng dẫn Mongo/demo/seed dưới đây thuộc môi trường lịch sử hoặc thử nghiệm riêng; không dùng để khởi tạo lại database MySQL đang có dữ liệu.
+
+Bộ dữ liệu manual test MySQL: `yarn mysql:seed`, kiểm tra bằng `yarn mysql:seed:check`. Lệnh chạy lại giữ tiến độ đang test; xem [danh sách tình huống và tài khoản](docs/mysql-manual-test.md). QR hết hạn có thể tạo ca mới bằng `yarn mysql:seed:refresh`.
+
+Kết quả kiểm tra API và nghiệp vụ sau khi tắt Mongo: [báo cáo kiểm chứng MySQL](docs/database/mysql-verification-report.md).
+
+## MongoDB Windows lịch sử
+
+Môi trường Windows trước đây dùng `127.0.0.1:27020/studio_db`, có xác thực và replica set. Đây không phải database primary của instance MySQL hiện tại. Tài liệu lịch sử: [MONGODB_WINDOWS.md](MONGODB_WINDOWS.md).
 
 ```powershell
 npm run db:status
@@ -28,7 +49,7 @@ Mở http://localhost:4001. Admin demo: `superadmin` / `Admin@1234`. Dừng bằ
 
 ## Tác vụ nền BullMQ và Redis
 
-Môi trường local đã bật BullMQ cho email, quét đơn hết hạn và đồng bộ album Drive. Redis chạy riêng trên WSL cổng 6385; MongoDB Windows và cấu hình Resend/SePay hiện tại được giữ nguyên. Khi mở lại máy, khởi động ứng dụng như trước rồi chạy `yarn jobs:redis`, `yarn jobs:start` và `yarn jobs:status`. Sau khi sửa backend, build lại trước khi khởi động lại worker.
+Môi trường local đã bật BullMQ cho quét đơn hết hạn và đồng bộ album Drive; outbox email được giữ nhưng email hiện tắt. Redis chạy riêng trên WSL cổng 6385; API/worker MySQL dùng namespace theo fingerprint, tách khỏi queue Mongo cũ. Khi mở lại máy, khởi động ứng dụng như trên rồi chạy `yarn jobs:redis`, `yarn jobs:start` và `yarn jobs:status`. Sau khi sửa backend, build lại trước khi khởi động lại worker.
 
 Xem [hướng dẫn vận hành, theo dõi và rollback](docs/background-jobs.md), [ADR-037](docs/decisions/037-background-jobs-bullmq.md). Compose Redis là phương án bổ sung; chưa chạy Docker trên máy này.
 

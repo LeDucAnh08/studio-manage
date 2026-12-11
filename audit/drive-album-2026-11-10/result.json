@@ -1,0 +1,19 @@
+{
+  "passed": true,
+  "upstream": "Google fixture only",
+  "database": "isolated test database",
+  "viewports": [
+    1440,
+    390
+  ],
+  "browserErrors": [],
+  "checked": [
+    "staff creates/syncs/publishes",
+    "guest selects/comments/finalizes",
+    "refresh retains choices",
+    "TXT export",
+    "same-link Drive delivery",
+    "mobile download/comments",
+    "revoked link denied without login redirect"
+  ]
+}

@@ -1,0 +1,55 @@
+✔ selection input rejects malformed rows and canonicalizes ordering (20.824ms)
+▶ booking costume holds share stock and transfer atomically on a real replica set
+  ✔ package catalog requires a session, includes clothing and hides accessories and private stock data (1804.9878ms)
+  ✔ booking stores snapshots, limits by type and validates size, quantity and membership (2678.457ms)
+  ✔ same key concurrently creates one hold, canonical retries preserve expiry and changed contents conflict (975.1559ms)
+  ✔ only one competing booking can reserve the final stock; failures leave no partial booking (1668.0307ms)
+  ✔ expiry takes effect on reads without a worker; approval reacquires or fails without changing status (1548.6799ms)
+  ✔ approval preserves its own hold; rejection and admin release free stock with retained snapshots (1217.0393ms)
+  ✔ booking holds block rental confirmation, and confirmed rentals block bookings (464.4672ms)
+  ✔ a booking and a rental racing for the last stock have exactly one winner (102.3094ms)
+  ✔ existing schedules block bookings and booking holds protect stock, type and deletion even with photography workflow off (293.8447ms)
+  ✔ inclusive Vietnam days reserve both endpoints and leave neighboring days free (145.5061ms)
+  ✔ workflow transfer excludes its own hold, persists one schedule hold, and cancellation releases stock (1380.3832ms)
+  ✔ legacy booking without clothing creates no hold and follows existing review (122.1305ms)
+  ✔ the first booking hold races safely with stock edits while workflow and rental flags are disabled (92.1732ms)
+  ✔ missing transaction support returns 503 without creating a booking, while skipping costumes still works (77.8107ms)
+  ✔ cancellation before schedule confirmation releases an approved booking hold (769.6824ms)
+✔ booking costume holds share stock and transfer atomically on a real replica set (22604.2453ms)
+✔ concept cancellation boundaries, original-date protection and one reschedule (2.7929ms)
+▶ concept HTTP, shared resources, SePay, operations and Drive album
+  ✔ concept detail content is authenticated, validated and preserved on legacy edits (3232.2912ms)
+  ✔ catalog management, public profiles, verified email and empty days (3165.9733ms)
+  ✔ personal photographer profiles are validated, public-only and legacy compatible (985.7383ms)
+  ✔ package presentation validates, persists and survives legacy edits (817.6497ms)
+  ✔ included wardrobe accepts measurements, validates each person and preserves legacy inventory (7124.7186ms)
+  ✔ checkout idempotency, last studio race and shared inventory hold (823.8047ms)
+  ✔ signed partial deposits, duplicate receipt, overpayment and exactly one schedule (381.6727ms)
+  ✔ ownership, legacy schedule/ledger protection and atomic reschedule (1106.4515ms)
+  ✔ expiry ignores late money and cancellation records actual refunds (2395.772ms)
+  ✔ shoot completion and remaining payment gate album and sharing (1277.3755ms)
+  ✔ server selections, stale writes, extra fee, reopen credit and immutable selection history (1786.9479ms)
+  ✔ read-only expiring guest links, image permission and downloadable ZIP (7651.8432ms)
+  ✔ two aggregate feedback rounds and third paid request cannot start before payment (11394.79ms)
+  ✔ customer concept stages filter before pagination and preserve ownership scope (2292.5119ms)
+✔ concept HTTP, shared resources, SePay, operations and Drive album (65097.0916ms)
+✔ ongoing shoots use only the confirmed Vietnam time window, including exact boundaries (8.6799ms)
+▶ customer order views filter all pages, retain legacy intake and isolate each owner
+  ✔ stage filters exactly match displayed stages before pagination (33029.2022ms)
+✔ customer order views filter all pages, retain legacy intake and isolate each owner (55471.4132ms)
+▶ personal portfolio drafts, public snapshots, uploads, ownership and version conflicts
+  ✔ portfolio feature gate does not intercept existing photographer availability routes (420.4185ms)
+  ✔ existing data and blank profiles are read without creating duplicates; role checks (4337.2549ms)
+  ✔ draft is private and reloadable; public route and legacy booking profile keep old snapshot (1912.0377ms)
+  ✔ uploads are validated and cannot be read by guests or other photographers before publication (1586.1346ms)
+  ✔ publishing updates all public views; failed publish preserves existing public content and files (4313.4774ms)
+  ✔ admin and photographer use the same draft and revision; malicious targeting does not change owner (7644.6512ms)
+✔ personal portfolio drafts, public snapshots, uploads, ownership and version conflicts (33435.1054ms)
+ℹ tests 43
+ℹ suites 0
+ℹ pass 43
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 201789.1187

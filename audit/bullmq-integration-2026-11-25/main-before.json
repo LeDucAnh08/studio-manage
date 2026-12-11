@@ -1,0 +1,11 @@
+{
+  "database": "studio_db",
+  "accountsHash": "1ab05bd8a3d9e2bf109621ef85f0193008c510fcd59e1644b702fa7faf5d40fb",
+  "accountantAccounts": 0,
+  "transactions": null,
+  "seedStatus": "completed",
+  "counts": {
+    "bookings": 7,
+    "rentals": 1
+  }
+}

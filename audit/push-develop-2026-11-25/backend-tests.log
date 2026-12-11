@@ -1,0 +1,382 @@
+▶ Staff account requests are validated and reviewed once
+  ✔ submission normalizes identity and cannot request an admin role (1887.2169ms)
+  ✔ staff cannot review and rejection requires a reason (40.5148ms)
+  ✔ concurrent approvals create one user and one reviewer wins (57.1285ms)
+✔ Staff account requests are validated and reviewed once (2325.0926ms)
+✔ user periods use Vietnam month boundaries and cap comparisons at the shorter month (9.2937ms)
+✔ user growth fills empty months, counts each account once and handles zero/negative comparisons (2.5743ms)
+✔ dashboard HTTP exposes only aggregate user growth to admins and preserves staff permissions (2077.8057ms)
+▶ Drive albums: public selection, isolation, snapshots and workflow regression
+  ✔ Drive parsing/pagination and complete sync before writes (3520.8409ms)
+  ✔ booking owner uses the same selection without a share token; draft and staff tools stay private (1198.1873ms)
+  ✔ public DTO, token isolation and image proxy (129.8727ms)
+  ✔ concurrent devices, limits, notes and idempotent set (545.1679ms)
+  ✔ missing API key, Drive quotas, interrupted downloads and size limits (79.3854ms)
+  ✔ finalize snapshot and retry, lock, reopen and missing source (601.6505ms)
+  ✔ edited drafts hidden, versioned publish and retained delivery (1729.1441ms)
+  ✔ revoke/rotate, reassignment, cancellation and feature switch (931.2627ms)
+✔ Drive albums: public selection, isolation, snapshots and workflow regression (21147.1477ms)
+✔ selection input rejects malformed rows and canonicalizes ordering (96.4371ms)
+▶ booking costume holds share stock and transfer atomically on a real replica set
+  ✖ public package catalog includes internal clothing, excludes accessories and keeps private stock data hidden (1733.2529ms)
+  ✔ booking stores snapshots, limits by type and validates size, quantity and membership (3021.9199ms)
+  ✔ same key concurrently creates one hold, canonical retries preserve expiry and changed contents conflict (890.5657ms)
+  ✔ only one competing booking can reserve the final stock; failures leave no partial booking (239.2616ms)
+  ✔ expiry takes effect on reads without a worker; approval reacquires or fails without changing status (543.2069ms)
+  ✔ approval preserves its own hold; rejection and admin release free stock with retained snapshots (295.7666ms)
+  ✔ booking holds block rental confirmation, and confirmed rentals block bookings (280.2161ms)
+  ✔ a booking and a rental racing for the last stock have exactly one winner (117.4046ms)
+  ✔ existing schedules block bookings and booking holds protect stock, type and deletion even with photography workflow off (293.3321ms)
+  ✔ inclusive Vietnam days reserve both endpoints and leave neighboring days free (100.2067ms)
+  ✔ workflow transfer excludes its own hold, persists one schedule hold, and cancellation releases stock (6380.7994ms)
+  ✔ legacy booking without clothing creates no hold and follows existing review (528.0721ms)
+  ✔ the first booking hold races safely with stock edits while workflow and rental flags are disabled (153.0193ms)
+  ✔ missing transaction support returns 503 without creating a booking, while skipping costumes still works (292.029ms)
+  ✔ cancellation before schedule confirmation releases an approved booking hold (9927.2679ms)
+✖ booking costume holds share stock and transfer atomically on a real replica set (34865.5577ms)
+▶ private edited photo uploads, versioned delivery and customer feedback
+  ✔ only assigned studio staff upload; bytes are decoded and normalized privately (7715.7629ms)
+  ✔ publication rejects duplicates/cross-booking IDs and commits one exact snapshot (4003.0334ms)
+  ✔ published images remain owner-private, including thumbnail and history (1489.1226ms)
+  ✔ feedback reaches the studio and cannot accept a stale delivered version (3219.3311ms)
+  ✔ deleted drafts leave tombstones, missing files cannot publish, failed persistence cleans only its own files (3223.2778ms)
+  ✔ cancellation or reassignment during decoding prevents draft persistence (1483.8137ms)
+  ✔ completion records a customer-visible milestone for either payment order (11626.8348ms)
+  ✔ cleanup removes stale drafts but keeps every published version (1082.6002ms)
+✔ private edited photo uploads, versioned delivery and customer feedback (54269.5612ms)
+▶ unreviewed bookings expire after their requested Vietnam calendar day
+  ✔ cancels only on the next Vietnam day, retains history and does not alter reviewed or future bookings (2049.3233ms)
+  ✔ cancels an early workflow, increments its version and releases clothing together, once under concurrent retries (161.8162ms)
+  ✔ does not cancel inconsistent intake that already has committed resources or money (93.4039ms)
+  ✔ concurrent approval and expiry never overwrite each other (140.293ms)
+  ✔ reads immediately settle overdue requests, paginate correctly and expose the cancellation to its owner (697.2418ms)
+  ✔ startup and periodic worker both settle overdue intake (139.2868ms)
+✔ unreviewed bookings expire after their requested Vietnam calendar day (13157.2142ms)
+✔ class roster keeps existing role permissions and reads only that class booking members (524.2293ms)
+▶ Client registration and booking permissions over HTTP
+  ✔ feature flag can disable public registration and booking routes (101.0947ms)
+  ✔ public registration cannot assign internal roles (14.4318ms)
+  ✔ reject weak password and object username (6.0518ms)
+  ✔ anonymous cannot create booking (7.3426ms)
+  ✔ client cannot read internal staff directory (7.82ms)
+  ✔ user management rejects unsafe roles and unknown fields (41.9379ms)
+  ✔ internal package endpoints require authentication (7.4609ms)
+  ✔ invalid or past time is rejected (9.6259ms)
+  ✔ invalid phone formats return 400 without creating a booking (68.0454ms)
+  ✔ local, country-code and formatted phone numbers are accepted (19.0335ms)
+  ✔ ownership, price and status cannot be supplied by client (10.217ms)
+  ✔ retry with the same idempotency key does not create another booking (26.589ms)
+  ✔ student roster saves notes and rejects invalid rows and altered retries (47.9502ms)
+  ✔ invalid pagination is rejected (10.927ms)
+  ✔ other client cannot read booking (3.2585ms)
+  ✔ owner can read only customer event audience (7.5077ms)
+  ✔ client and staff cannot review (6.2216ms)
+  ✔ admin must give feedback (2.8985ms)
+  ✔ one review wins and both notification audiences persist with decision (9.2635ms)
+✔ Client registration and booking permissions over HTTP (4471.8427ms)
+✔ concept cancellation boundaries, original-date protection and one reschedule (3.1099ms)
+▶ concept HTTP, shared resources, SePay, operations and Drive album
+  ✖ concept detail content is public, validated and preserved on legacy edits (942.7151ms)
+  ✖ catalog management, public profiles, verified email and empty days (8.219ms)
+  ✖ personal photographer profiles are validated, public-only and legacy compatible (560.6229ms)
+  ✖ package presentation validates, persists and survives legacy edits (394.8726ms)
+  ✔ included wardrobe accepts measurements, validates each person and preserves legacy inventory (3193.3548ms)
+  ✔ checkout idempotency, last studio race and shared inventory hold (234.6241ms)
+  ✔ signed partial deposits, duplicate receipt, overpayment and exactly one schedule (295.8035ms)
+  ✔ ownership, legacy schedule/ledger protection and atomic reschedule (269.3311ms)
+  ✔ expiry ignores late money and cancellation records actual refunds (374.5267ms)
+  ✔ shoot completion and remaining payment gate album and sharing (762.6994ms)
+  ✔ server selections, stale writes, extra fee, reopen credit and immutable selection history (833.2974ms)
+  ✖ read-only expiring guest links, image permission and downloadable ZIP (89.3331ms)
+  ✔ two aggregate feedback rounds and third paid request cannot start before payment (863.9456ms)
+  ✔ customer concept stages filter before pagination and preserve ownership scope (752.5084ms)
+✖ concept HTTP, shared resources, SePay, operations and Drive album (22438.9995ms)
+✔ costume input accepts catalog fields and returns only allowed data (4.6461ms)
+✔ costume input rejects negative, fractional, and non-numeric prices or quantities (25.284ms)
+✔ costume input rejects invalid sizes, duplicate stock rows, and mass assignment (0.4116ms)
+✔ public catalog filters accept valid ranges and reject invalid filters (0.8784ms)
+✔ public catalog filters daily prices and exposes only safe availability fields (186.5331ms)
+✔ legacy clothing keeps its flat price, has no guessed daily price and requires available stock (1.3354ms)
+✔ daily pricing is additive, nullable and strictly positive when configured (22.8253ms)
+✔ rental periods validate strict dates, leap years, inclusive days and Vietnam midnight (1.822ms)
+✔ availability uses peak per day, inclusive overlap and only good stock (2.2134ms)
+✔ availability combines schedules, ignores cancelled holds and blocks unreconciled legacy days (1.6674ms)
+✔ overdue checked-out garments remain held until returned, including future catalog dates (0.3683ms)
+✔ public catalog rejects missing or invalid periods before querying inventory (0.6831ms)
+✔ public catalog hides unavailable products and applies selected-size availability across the interval (5.0047ms)
+✔ confirmation shares catalog availability, aggregates duplicate lines and batches reads (3.5747ms)
+✔ stock edits preserve combined rental and schedule holds, including schedule-only sizes (6.2491ms)
+✔ ongoing shoots use only the confirmed Vietnam time window, including exact boundaries (19.6041ms)
+✖ customer order views filter all pages, retain legacy intake and isolate each owner (6619.1963ms)
+✔ customer data and shared links require an active session; only portfolio counts remain anonymous (4607.9935ms)
+✔ public form boundaries reject malformed types, ranges, whitespace and oversized text (3.2317ms)
+✔ public HTTP forms return useful 400 messages and never write rejected input (10217.0177ms)
+▶ verified email and package approval notifications survive retries without external delivery
+  ✔ verification is authenticated, normalized, single use and never exposes secrets (2259.8853ms)
+  ✔ approval enqueues once, renders safe content and concurrent workers send once (360.4663ms)
+  ✔ an outbox persistence failure rolls back approval, provider failure never does (953.8918ms)
+  ✔ cancelled, expired, paid and obsolete bank snapshots suppress queued messages (4683.3677ms)
+  ✔ later verification queues an existing approval, retargets only an unattempted notice and persists cooldowns (568.5623ms)
+  ✔ returning to the original address revives only its unattempted notice (543.9931ms)
+  ✔ expired verification and unknown delivery outside provider retention cannot auto-send (408.3017ms)
+  ✔ lost lease cannot acknowledge a new worker and test mode never enables real sending (389.3714ms)
+✔ verified email and package approval notifications survive retries without external delivery (25042.2235ms)
+✔ booking thumbnails use linked package IDs, not duplicate package names, in one query (4.301ms)
+✔ rental thumbnails follow the displayed accepted lines and keep the owner filter (1.6854ms)
+✔ package agreement validates consent, immutable pricing, contact-only and same-day bookings (221.9001ms)
+▶ package checkout, temporary crew holds, automatic confirmation, roster and expiry refunds
+  ✔ approval snapshots the accepted price, holds crew and blocks conflicting bookings/private blocks (11409.4582ms)
+  ✔ partial and duplicate payments preserve one transaction; sufficient deposit creates one schedule without a roster (715.0355ms)
+  ✔ admin prepares included costumes after automatic confirmation with stock and role checks (251.8185ms)
+  ✔ roster and public member intake work after confirmation and synchronize students without duplicates (332.6333ms)
+  ✔ expired holds release immediately and preserve partial money as refundable (1012.4959ms)
+  ✔ two approvals with the same preassigned team cannot both reserve the slot (512.271ms)
+  ✔ accepted price changes confirm a held package when the partial deposit is now sufficient (621.7682ms)
+  ✔ package crew capacity is enforced on approval and subsequent reassignment (519.9461ms)
+✔ package checkout, temporary crew holds, automatic confirmation, roster and expiry refunds (26296.9429ms)
+✔ content validation preserves ordering and rejects malformed references and fields (26.0565ms)
+▶ public details, editor authorization and image updates remain consistent on failures
+  ✔ package viewing requires login and handles invalid or missing packages (200.9922ms)
+  ✔ invalid editor IDs return 400 without querying or crashing the server (4.9789ms)
+  ✔ only roles 0 and 1 can save content (82.1579ms)
+  ✔ saves and publicly returns the three optional package information fields (28.9436ms)
+  ✔ images are decoded, converted and persisted; metadata never leaks original file bytes (67.5123ms)
+  ✔ rejects forged, duplicate, foreign, oversized and excessive image submissions (221.8834ms)
+  ✔ a bad second image or failed database write cleans new files and preserves the old gallery (81.4985ms)
+  ✔ stale saves and simultaneous saves do not overwrite content or remove existing images (34.5753ms)
+  ✔ reordering and clearing images takes effect after successful save (51.5378ms)
+  ✔ a lost write acknowledgement never deletes images already referenced by MongoDB (57.9131ms)
+✔ public details, editor authorization and image updates remain consistent on failures (4128.2718ms)
+▶ Phase 1 persists idempotent bookings and single-winner approvals in MongoDB
+  ✔ concurrent retries create one booking with a package snapshot (1334.9931ms)
+  ✔ a different client cannot read the booking (592.1812ms)
+  ✔ only one concurrent booking review wins (214.9348ms)
+  ✔ only one concurrent staff-account approval creates a user (192.0983ms)
+✔ Phase 1 persists idempotent bookings and single-winner approvals in MongoDB (9800.3175ms)
+▶ photographer assignment, availability and personal busy time
+  ✔ early assignment grants scoped contact access without reserving time, with idempotency (8417.3484ms)
+  ✔ 60 minute buffer works in both directions, for support staff and across midnight (235.4836ms)
+  ✔ missing times are unknown, terminal schedules do not block, own schedule is excluded by server (421.407ms)
+  ✔ personal busy CRUD is owner scoped, has no buffer and cannot overlap held shoots (623.861ms)
+  ✔ confirmed reassignment updates lead atomically, preserves supports and legacy fallback (1149.7211ms)
+  ✔ assignment is frozen while a change is pending and cannot bypass availability (455.4891ms)
+  ✔ concurrent confirmations have a single winner and recheck provisional assignments (188.4045ms)
+  ✔ busy time and legacy schedule creation serialize on the same resource lock (60.0122ms)
+  ✔ personal busy time and workflow confirmation cannot both win (80.4768ms)
+  ✔ failed reassignment retains the original lead, access and version (399.3499ms)
+  ✔ multi-person drafts persist, grant scoped access, and synchronize all crew when confirmed or changed (1430.6229ms)
+  ✔ two crews sharing a support photographer cannot reserve the same interval (135.867ms)
+✔ photographer assignment, availability and personal busy time (23530.6664ms)
+▶ personal portfolio drafts, public snapshots, uploads, ownership and version conflicts
+  ✔ portfolio feature gate does not intercept existing photographer availability routes (238.3635ms)
+  ✔ existing data and blank profiles are read without creating duplicates; role checks (185.3889ms)
+  ✖ draft is private and reloadable; public route and legacy booking profile keep old snapshot (71.1318ms)
+  ✔ uploads are validated and cannot be read by guests or other photographers before publication (156.5698ms)
+  ✖ publishing updates all public views; failed publish preserves existing public content and files (107.2162ms)
+  ✔ admin and photographer use the same draft and revision; malicious targeting does not change owner (808.1266ms)
+Portfolio cleanup: MongoClientClosedError: Operation interrupted because client was closed
+    at ConnectionPool.closeCheckedOutConnections (C:\Users\Admin\studio-manage\node_modules\mongodb\src\cmap\connection_pool.ts:495:20)
+    at Server.closeCheckedOutConnections (C:\Users\Admin\studio-manage\node_modules\mongodb\src\sdam\server.ts:251:22)
+    at Topology.closeCheckedOutConnections (C:\Users\Admin\studio-manage\node_modules\mongodb\src\sdam\topology.ts:496:21)
+    at MongoClient._close (C:\Users\Admin\studio-manage\node_modules\mongodb\src\mongo_client.ts:782:20)
+    at MongoClient.close (C:\Users\Admin\studio-manage\node_modules\mongodb\src\mongo_client.ts:764:29)
+    at NativeConnection.doClose (C:\Users\Admin\studio-manage\node_modules\mongoose\lib\drivers\node-mongodb-native\connection.js:208:21)
+    at NativeConnection._close (C:\Users\Admin\studio-manage\node_modules\mongoose\lib\connection.js:1264:18)
+    at NativeConnection.close (C:\Users\Admin\studio-manage\node_modules\mongoose\lib\connection.js:1229:15)
+    at C:\Users\Admin\studio-manage\node_modules\mongoose\lib\mongoose.js:471:60
+    at Array.map (<anonymous>) {
+  errorLabelSet: Set(0) {}
+}
+✖ personal portfolio drafts, public snapshots, uploads, ownership and version conflicts (5391.0987ms)
+✔ rentals are open by default and ignore the removed switch while enforcing access and validation (1326.2956ms)
+✔ advance is 30% of the complete rental fee, rounded once, and does not add to the total (4.233ms)
+▶ automatic rental checkout reserves, expires, reconciles and locks paid orders
+  ✔ enabling SePay fills an unpaid active rental QR once without changing prices or extending the hold (2247.1844ms)
+  ✔ canonical stage filters return matching orders, totals and preserve ownership (1997.342ms)
+  ✔ requires consent and configured daily prices, without requiring an old security deposit (281.5524ms)
+  ✔ two concurrent customers cannot reserve the same last item; retry preserves the QR (211.0248ms)
+  ✔ limits unpaid holds and releases expired or withdrawn orders (392.467ms)
+  ✔ partial deposit locks cancellation, a duplicate credits once, and full deposit confirms (904.2511ms)
+  ✔ late payment rechecks availability; unavailable stock preserves money for refund (1158.3816ms)
+  ✔ late full payment confirms when stock is still free (1042.326ms)
+  ✔ overpayment and wrong content require audited finance reconciliation; clients cannot apply it (880.8974ms)
+  ✔ collects balance by separate QR, credits partial receipts once, and enables handover (353.6478ms)
+  ✔ an overpayment stops the balance QR until finance reconciles it (478.3707ms)
+  ✔ a balance transfer arriving after the payment deadline requires reconciliation (315.5486ms)
+  ✔ damaged return flags a future paid rental and studio can release it for a full refund (1753.5231ms)
+  ✔ money arriving after an unpaid withdrawal remains reviewable for refund without reopening the order (217.6024ms)
+  ✔ old zero-security-deposit settings do not bypass the advance; turnaround protects cleaning stock (314.135ms)
+  ✔ local demo button confirms only its owner sandbox order and retries credit once (226.6204ms)
+✔ automatic rental checkout reserves, expires, reconciles and locks paid orders (20418.915ms)
+✔ retired roles cannot authenticate, be assigned, register, or escape photographer scope (1053.3574ms)
+✔ an old pending account request cannot recreate a retired role through review defaults (25.2619ms)
+▶ automatic SePay package deposits authenticate, deduplicate and confirm atomically
+  ✔ missing configuration rolls approval back; approved QR snapshots agreed money and repeat approval retains reference (1040.3072ms)
+  ✔ signature uses raw bytes; forged, old signatures and invalid calendars create no receipt (28.4613ms)
+  ✔ partial payments accumulate; concurrent delivery and different webhook IDs with the same bank reference never duplicate money (1753.8215ms)
+  ✔ overpayments, wrong accounts, unknown references and outgoing transfers are retained without credit (1108.7562ms)
+  ✔ current shortened deadline and expired/cancelled holds cannot be resurrected (1861.1535ms)
+  ✔ resource failure preserves money evidence for review; a pending receipt survives a crash before application (832.1321ms)
+  ✔ manual bank deposit cannot race a provider receipt, while manual cash uses the same payment rules (367.1548ms)
+  ✔ exception list is available only to administrators and sandbox cannot be enabled against the operating database (19.0821ms)
+[SePay] webhook failed; provider should retry Error
+  ✔ database failures preserve pending intake for provider retry without duplicating money (441.4455ms)
+  ✔ account rotation suppresses obsolete QR and conflicting signed retries retain evidence without extra credit (1191.9889ms)
+  ✔ backfill is explicit, scoped and idempotent and skips paid/expired records (286.9328ms)
+  ✔ webhook racing an accepted cancellation never creates a schedule or restores a released hold (550.575ms)
+  ✔ local demo button also confirms a booking deposit with ownership and idempotency (2414.5397ms)
+✔ automatic SePay package deposits authenticate, deduplicate and confirm atomically (18982.446ms)
+▶ combined staff shoot orders preserve roles, both services, global pagination and existing summaries
+  ✔ managers see pending yearbooks without workflows and concept orders in a single paginated feed (2831.1632ms)
+  ✔ type and status filters apply before count/pagination and share confirmed-window stages (3381.7732ms)
+  ✔ retired roles are denied; legacy role combinations cannot broaden photographer assignments (260.6583ms)
+  ✔ validates filters and respects the concept feature gate (69.821ms)
+✔ combined staff shoot orders preserve roles, both services, global pagination and existing summaries (15944.9049ms)
+ℹ tests 204
+ℹ suites 0
+ℹ pass 192
+ℹ fail 12
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 440012.2913
+
+✖ failing tests:
+
+test at tests\booking-costumes.cjs:248:11
+✖ public package catalog includes internal clothing, excludes accessories and keeps private stock data hidden (1733.2529ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  401 !== 200
+  
+      at TestContext.<anonymous> (C:\Users\Admin\studio-manage\backend\tests\booking-costumes.cjs:252:14)
+      at processTicksAndRejections (node:internal/process/task_queues:104:5)
+      at async Test.run (node:internal/test_runner/test:1409:7)
+      at async TestContext.<anonymous> (C:\Users\Admin\studio-manage\backend\tests\booking-costumes.cjs:248:3)
+      at async Test.run (node:internal/test_runner/test:1409:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 401,
+    expected: 200,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at tests\concept-booking.cjs:328:11
+✖ concept detail content is public, validated and preserved on legacy edits (942.7151ms)
+  TypeError [Error]: Cannot read properties of undefined (reading 'concepts')
+      at TestContext.<anonymous> (C:\Users\Admin\studio-manage\backend\tests\concept-booking.cjs:348:33)
+      at processTicksAndRejections (node:internal/process/task_queues:104:5)
+      at async Test.run (node:internal/test_runner/test:1409:7)
+      at async TestContext.<anonymous> (C:\Users\Admin\studio-manage\backend\tests\concept-booking.cjs:328:3)
+      at async Test.run (node:internal/test_runner/test:1409:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7)
+
+test at tests\concept-booking.cjs:385:11
+✖ catalog management, public profiles, verified email and empty days (8.219ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  401 !== 200
+  
+      at TestContext.<anonymous> (C:\Users\Admin\studio-manage\backend\tests\concept-booking.cjs:386:12)
+      at processTicksAndRejections (node:internal/process/task_queues:104:5)
+      at async Test.run (node:internal/test_runner/test:1409:7)
+      at async TestContext.<anonymous> (C:\Users\Admin\studio-manage\backend\tests\concept-booking.cjs:385:3)
+      at async Test.run (node:internal/test_runner/test:1409:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 401,
+    expected: 200,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at tests\concept-booking.cjs:440:11
+✖ personal photographer profiles are validated, public-only and legacy compatible (560.6229ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  401 !== 200
+  
+      at TestContext.<anonymous> (C:\Users\Admin\studio-manage\backend\tests\concept-booking.cjs:487:14)
+      at processTicksAndRejections (node:internal/process/task_queues:104:5)
+      at async Test.run (node:internal/test_runner/test:1409:7)
+      at async TestContext.<anonymous> (C:\Users\Admin\studio-manage\backend\tests\concept-booking.cjs:440:3)
+      at async Test.run (node:internal/test_runner/test:1409:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 401,
+    expected: 200,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at tests\concept-booking.cjs:544:11
+✖ package presentation validates, persists and survives legacy edits (394.8726ms)
+  TypeError [Error]: Cannot read properties of undefined (reading 'packages')
+      at TestContext.<anonymous> (C:\Users\Admin\studio-manage\backend\tests\concept-booking.cjs:586:15)
+      at processTicksAndRejections (node:internal/process/task_queues:104:5)
+      at async Test.run (node:internal/test_runner/test:1409:7)
+      at async TestContext.<anonymous> (C:\Users\Admin\studio-manage\backend\tests\concept-booking.cjs:544:3)
+      at async Test.run (node:internal/test_runner/test:1409:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7)
+
+test at tests\concept-booking.cjs:987:11
+✖ read-only expiring guest links, image permission and downloadable ZIP (89.3331ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  401 !== 200
+  
+      at TestContext.<anonymous> (C:\Users\Admin\studio-manage\backend\tests\concept-booking.cjs:998:14)
+      at processTicksAndRejections (node:internal/process/task_queues:104:5)
+      at async Test.run (node:internal/test_runner/test:1409:7)
+      at async TestContext.<anonymous> (C:\Users\Admin\studio-manage\backend\tests\concept-booking.cjs:987:3)
+      at async Test.run (node:internal/test_runner/test:1409:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 401,
+    expected: 200,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at tests\customer-order-views.cjs:40:1
+✖ customer order views filter all pages, retain legacy intake and isolate each owner (6619.1963ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  1 !== 22
+  
+      at TestContext.<anonymous> (C:\Users\Admin\studio-manage\backend\tests\customer-order-views.cjs:110:10)
+      at processTicksAndRejections (node:internal/process/task_queues:104:5)
+      at async Test.run (node:internal/test_runner/test:1409:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 1,
+    expected: 22,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at tests\photographer-portfolio.cjs:122:11
+✖ draft is private and reloadable; public route and legacy booking profile keep old snapshot (71.1318ms)
+  TypeError [Error]: Cannot read properties of undefined (reading 'bio')
+      at TestContext.<anonymous> (C:\Users\Admin\studio-manage\backend\tests\photographer-portfolio.cjs:133:27)
+      at processTicksAndRejections (node:internal/process/task_queues:104:5)
+      at async Test.run (node:internal/test_runner/test:1409:7)
+      at async TestContext.<anonymous> (C:\Users\Admin\studio-manage\backend\tests\photographer-portfolio.cjs:122:3)
+      at async Test.run (node:internal/test_runner/test:1409:7)
+      at async startSubtestAfterBootstrap (node:internal/test_runner/harness:387:3)
+
+test at tests\photographer-portfolio.cjs:191:11
+✖ publishing updates all public views; failed publish preserves existing public content and files (107.2162ms)
+  TypeError [Error]: Cannot read properties of undefined (reading 'portraitUrl')
+      at TestContext.<anonymous> (C:\Users\Admin\studio-manage\backend\tests\photographer-portfolio.cjs:202:70)
+      at processTicksAndRejections (node:internal/process/task_queues:104:5)
+      at async Test.run (node:internal/test_runner/test:1409:7)
+      at async TestContext.<anonymous> (C:\Users\Admin\studio-manage\backend\tests\photographer-portfolio.cjs:191:3)
+      at async Test.run (node:internal/test_runner/test:1409:7)
+      at async startSubtestAfterBootstrap (node:internal/test_runner/harness:387:3)

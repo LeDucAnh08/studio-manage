@@ -1,0 +1,20 @@
+{
+  "passed": true,
+  "monthLoadMs": 4601,
+  "errors": [],
+  "timezone": "America/Los_Angeles",
+  "studioSelection": "2026-11-14 14:00–15:00 UTC+7",
+  "noOrdersCreated": true,
+  "desktop": [
+    1488,
+    1058
+  ],
+  "tablet": [
+    834,
+    1194
+  ],
+  "mobile": [
+    390,
+    844
+  ]
+}

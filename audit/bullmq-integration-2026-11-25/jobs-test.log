@@ -1,0 +1,23 @@
+▶ background jobs recover durable work, preserve album permissions and stop cleanly
+  ✔ config rejects unsafe namespaces; scope separates databases and legacy remains default (4.0919ms)
+  ✔ email committed before enqueue is dispatched once; redis job payload contains only IDs (1868.2545ms)
+  ✔ transient retry preserves provider key and original attempt window (1510.6801ms)
+  ✔ terminal and uncertain deliveries never get automatically queued again (168.3264ms)
+  ✔ HTTP 202 is durable and does not perform Drive work in API; operation access is scoped (831.6455ms)
+  ✔ lost Redis job is recovered, and selection/notes survive replay (468.3959ms)
+  ✔ version conflict and revoked access do not change published snapshot (1057.9696ms)
+  ✔ permission is checked again after loading Drive and before committing (352.7217ms)
+  ✔ Drive outages terminate within budget and retain previous snapshot (533.0329ms)
+  ✔ concept synchronization uses the same durable operation and current assignment checks (328.4183ms)
+  ✔ mode barrier prevents workers from continuing after rollback; maintenance can safely rerun (277.5919ms)
+  ✔ Redis restart preserves waiting jobs and outage does not prevent durable API work (4820.1922ms)
+  ✔ a real worker entrypoint processes jobs and drains on Windows IPC shutdown (3060.6009ms)
+✔ background jobs recover durable work, preserve album permissions and stop cleanly (24302.1696ms)
+ℹ tests 14
+ℹ suites 0
+ℹ pass 14
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 31311.1028

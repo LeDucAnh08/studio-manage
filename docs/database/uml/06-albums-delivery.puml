@@ -1,0 +1,234 @@
+@startuml
+' Generated from studio-mysql.dbml. Do not edit generated files.
+' Source SHA-256: 7e5c549a8442d242941c406b4a35e57b359bdd605e93a24fbfb0388d76808ca6
+hide methods
+hide circle
+skinparam classAttributeIconSize 0
+skinparam shadowing false
+skinparam linetype polyline
+skinparam defaultFontName Arial
+skinparam classBackgroundColor #FFFFFF
+skinparam classBorderColor #718096
+skinparam ArrowColor #718096
+left to right direction
+title Album, bàn giao và chỉnh sửa
+
+enum "service_type" as E_service_type {
+  yearbook
+  concept
+  rental
+}
+
+class "albums" as C_albums <<entity>> {
+  + id : bigint {PK}
+  + order_id : bigint {FK, UK}
+  + service_type : service_type {FK}
+  + title : varchar(255)
+  + public_id : varchar(191) [0..1] {UK}
+  + token_hash : varchar(255) [0..1]
+  + shared : boolean
+  + share_expires_at : datetime(3) [0..1]
+  + status : varchar(30)
+  + version : int
+  + selection_limit : int [0..1]
+  + selection_round : int [0..1]
+  + extra_amount : decimal(18,0) [0..1]
+  + delivery_version : int [0..1]
+  + cover_drive_id : varchar(255) [0..1]
+  + skipped : json [0..1]
+  + selection_history : json [0..1]
+  + finalized_at : datetime(3) [0..1]
+  + allow_download : boolean [0..1]
+  + created_at : datetime(3)
+  + updated_at : datetime(3)
+}
+
+class "album_folders" as C_album_folders <<entity>> {
+  + id : bigint {PK}
+  + album_id : bigint {FK}
+  + drive_folder_id : varchar(255)
+  + resource_key : varchar(255) [0..1]
+  + name : varchar(255) [0..1]
+  + position : int
+  .. Khóa duy nhất ghép ..
+  UK : album_id + position
+}
+
+class "album_photos" as C_album_photos <<entity>> {
+  + id : bigint {PK}
+  + album_id : bigint {FK}
+  + version : int
+  + drive_id : varchar(255)
+  + drive_metadata : json
+  + position : int
+  + available : boolean
+  + selected : boolean
+  + note : text [0..1]
+  + created_at : datetime(3)
+  + updated_at : datetime(3)
+  .. Khóa duy nhất ghép ..
+  UK : album_id + version + drive_id
+}
+
+class "album_selection_rounds" as C_album_selection_rounds <<entity>> {
+  + id : bigint {PK}
+  + album_id : bigint {FK}
+  + round_no : int
+  + extra_amount : decimal(18,0) [0..1]
+  + finalized_at : datetime(3) [0..1]
+  + snapshot : json [0..1]
+  .. Khóa duy nhất ghép ..
+  UK : album_id + round_no
+}
+
+class "album_selections" as C_album_selections <<entity>> {
+  + id : bigint {PK}
+  + round_id : bigint {FK}
+  + photo_id : bigint [0..1] {FK}
+  + drive_id_snapshot : varchar(255)
+  + name_snapshot : varchar(255)
+  + note : text [0..1]
+  + checksum_snapshot : varchar(255) [0..1]
+  + position : int
+  .. Khóa duy nhất ghép ..
+  UK : round_id + drive_id_snapshot
+  UK : round_id + position
+}
+
+class "uploaded_delivery_files" as C_uploaded_delivery_files <<entity>> {
+  + id : bigint {PK}
+  + order_id : bigint {FK}
+  + original_photo_id : bigint [0..1] {FK}
+  + uploaded_by : bigint {FK}
+  + upload_key : varchar(191)
+  + sha256 : char(64)
+  + name : varchar(160)
+  + width : int
+  + height : int
+  + bytes : bigint
+  + deleted_at : datetime(3) [0..1]
+  + created_at : datetime(3)
+  + updated_at : datetime(3)
+  .. Khóa duy nhất ghép ..
+  UK : order_id + upload_key
+}
+
+class "deliveries" as C_deliveries <<entity>> {
+  + id : bigint {PK}
+  + order_id : bigint {FK}
+  + version : int
+  + delivery_url : text [0..1]
+  + delivered_by : bigint [0..1] {FK}
+  + delivered_at : datetime(3)
+  + accepted_at : datetime(3) [0..1]
+  .. Khóa duy nhất ghép ..
+  UK : order_id + version
+}
+
+class "delivery_items" as C_delivery_items <<entity>> {
+  + id : bigint {PK}
+  + delivery_id : bigint {FK}
+  + album_photo_id : bigint [0..1] {FK}
+  + uploaded_file_id : bigint [0..1] {FK}
+  + position : int
+  .. Khóa duy nhất ghép ..
+  UK : delivery_id + position
+  UK : delivery_id + album_photo_id
+  UK : delivery_id + uploaded_file_id
+}
+
+class "revision_requests" as C_revision_requests <<entity>> {
+  + id : bigint {PK}
+  + order_id : bigint {FK}
+  + delivery_version : int [0..1] {FK}
+  + kind : varchar(20)
+  + round_no : int [0..1]
+  + note : text [0..1]
+  + status : varchar(20) [0..1]
+  + amount : decimal(18,0) [0..1]
+  + terms : text [0..1]
+  + payment_request_id : bigint [0..1] {FK}
+  + requested_by : bigint [0..1] {FK}
+  + requested_at : datetime(3) [0..1]
+  + resolved_at : datetime(3) [0..1]
+}
+
+class "revision_items" as C_revision_items <<entity>> {
+  + id : bigint {PK}
+  + revision_id : bigint {FK}
+  + album_photo_id : bigint {FK}
+  + note : text
+  + resolved : boolean
+  + position : int
+  .. Khóa duy nhất ghép ..
+  UK : revision_id + album_photo_id
+  UK : revision_id + position
+}
+
+class "feedback" as C_feedback <<entity>> {
+  + id : bigint {PK}
+  + order_id : bigint [0..1] {FK, UK}
+  + class_id : bigint [0..1] {FK}
+  + phone : varchar(40) [0..1]
+  + crew_rating : tinyint [0..1]
+  + crew_description : text [0..1]
+  + album_rating : tinyint [0..1]
+  + album_description : text [0..1]
+  + rating : tinyint [0..1]
+  + comment : text [0..1]
+  + content : text [0..1]
+  + suggestion : text [0..1]
+  + is_read : boolean
+  + submitted_at : datetime(3) [0..1]
+  + created_at : datetime(3) [0..1]
+  + updated_at : datetime(3) [0..1]
+}
+
+class "orders" as C_orders <<reference>> {
+  + id : bigint {PK}
+  + service_type : service_type
+}
+
+class "users" as C_users <<reference>> {
+  + id : bigint {PK}
+}
+
+class "payment_requests" as C_payment_requests <<reference>> {
+  + id : bigint {PK}
+}
+
+class "classYearbook" as C_classYearbook <<reference>> {
+  + id : bigint {PK}
+}
+
+C_orders "1" -- "0..1" C_albums : order_id + service_type
+C_albums "1" -- "0..*" C_album_folders : album_id
+C_albums "1" -- "0..*" C_album_photos : album_id
+C_albums "1" -- "0..*" C_album_selection_rounds : album_id
+C_album_selection_rounds "1" -- "0..*" C_album_selections : round_id
+C_album_photos "0..1" -- "0..*" C_album_selections : photo_id
+C_orders "1" -- "0..*" C_uploaded_delivery_files : order_id
+C_album_photos "0..1" -- "0..*" C_uploaded_delivery_files : original_photo_id
+C_users "1" -- "0..*" C_uploaded_delivery_files : uploaded_by
+C_orders "1" -- "0..*" C_deliveries : order_id
+C_users "0..1" -- "0..*" C_deliveries : delivered_by
+C_deliveries "1" -- "0..*" C_delivery_items : delivery_id
+C_album_photos "0..1" -- "0..*" C_delivery_items : album_photo_id
+C_uploaded_delivery_files "0..1" -- "0..*" C_delivery_items : uploaded_file_id
+C_orders "1" -- "0..*" C_revision_requests : order_id
+C_deliveries "0..1" -- "0..*" C_revision_requests : order_id + delivery_version
+C_payment_requests "0..1" -- "0..*" C_revision_requests : payment_request_id
+C_users "0..1" -- "0..*" C_revision_requests : requested_by
+C_revision_requests "1" -- "0..*" C_revision_items : revision_id
+C_album_photos "1" -- "0..*" C_revision_items : album_photo_id
+C_orders "0..1" -- "0..1" C_feedback : order_id
+C_classYearbook "0..1" -- "0..*" C_feedback : class_id
+
+legend bottom left
+  11 lớp chính; 22 liên kết trong hình.
+  PK: khóa chính; FK: khóa ngoại; UK: khóa duy nhất.
+  [0..1] cạnh thuộc tính: có thể NULL. Bội số cạnh đường nối: số đối tượng liên kết.
+  <<reference>>: chỉ lặp khóa của lớp ở nhóm khác để đọc quan hệ.
+  Liên kết là association; không suy ra kế thừa hoặc xóa cascade từ FK.
+endlegend
+@enduml

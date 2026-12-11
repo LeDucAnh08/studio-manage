@@ -1,5 +1,7 @@
 # Vận hành BullMQ và Redis
 
+Instance hiện tại dùng MySQL Railway theo [ADR-047](decisions/047-mysql-runtime-cutover.md). API/worker đọc chung `backend/.env`, giữ `BACKGROUND_JOBS_MODE=bullmq`; namespace là `studio:mysql:<server/database fingerprint>`. Các lệnh `jobs:start`, `jobs:stop`, `jobs:status` chọn điều khiển SQL theo `DB_ENGINE=mysql`, còn `jobs:redis` giữ instance WSL 6385. Email hiện tắt. Xem [runbook MySQL](database/mysql-cutover.md) và [nghiệm thu](database/mysql-cutover-report.md); các phần MongoDB bên dưới giữ bối cảnh triển khai ADR-037.
+
 Triển khai ngày 25/11/2026. BullMQ 5.81.6 và ioredis 5.11.1 được khóa trong package/lockfile. Ba queue: email, maintenance, album-sync. API và worker dùng chung mã backend; worker chạy từ `backend/dist/workers/main.js`, không mở HTTP listener. Mặc định mã nguồn vẫn là legacy nếu chưa cấu hình opt-in.
 
 ## Môi trường local hiện tại

@@ -1,0 +1,81 @@
+▶ background jobs recover durable work, preserve album permissions and stop cleanly
+  ✔ config rejects unsafe namespaces; scope separates databases and legacy remains default (6.0607ms)
+  ✔ email committed before enqueue is dispatched once; redis job payload contains only IDs (318.9565ms)
+  ✔ transient retry preserves provider key and original attempt window (385.0529ms)
+  ✔ terminal and uncertain deliveries never get automatically queued again (35.0005ms)
+  ✔ HTTP 202 is durable and does not perform Drive work in API; operation access is scoped (460.9843ms)
+  ✔ lost Redis job is recovered, and selection/notes survive replay (304.3059ms)
+  ✔ version conflict and revoked access do not change published snapshot (567.1263ms)
+  ✔ permission is checked again after loading Drive and before committing (231.7984ms)
+  ✔ Drive outages terminate within budget and retain previous snapshot (461.4392ms)
+  ✔ concept synchronization uses the same durable operation and current assignment checks (140.0108ms)
+  ✔ mode barrier prevents workers from continuing after rollback; maintenance can safely rerun (34.0759ms)
+  ✔ legacy fallback keeps synchronous album commands compatible in both services (367.0362ms)
+  ✔ Redis restart preserves waiting jobs and outage does not prevent durable API work (4342.7439ms)
+  ✔ a real worker entrypoint processes jobs and drains on Windows IPC shutdown (2248.0258ms)
+✔ background jobs recover durable work, preserve album permissions and stop cleanly (13944.9749ms)
+▶ Drive albums: public selection, isolation, snapshots and workflow regression
+  ✔ Drive parsing/pagination and complete sync before writes (4511.9609ms)
+  ✔ booking owner uses the same selection without a share token; draft and staff tools stay private (950.7413ms)
+  ✔ public DTO, token isolation and image proxy (95.9257ms)
+  ✔ concurrent devices, limits, notes and idempotent set (568.7077ms)
+  ✔ missing API key, Drive quotas, interrupted downloads and size limits (55.3181ms)
+  ✔ finalize snapshot and retry, lock, reopen and missing source (409.5596ms)
+  ✔ edited drafts hidden, versioned publish and retained delivery (1029.5171ms)
+  ✔ revoke/rotate, reassignment, cancellation and feature switch (233.9039ms)
+✔ Drive albums: public selection, isolation, snapshots and workflow regression (14918.306ms)
+▶ unreviewed bookings expire after their requested Vietnam calendar day
+  ✔ cancels only on the next Vietnam day, retains history and does not alter reviewed or future bookings (983.3257ms)
+  ✔ cancels an early workflow, increments its version and releases clothing together, once under concurrent retries (81.6517ms)
+  ✔ does not cancel inconsistent intake that already has committed resources or money (67.8127ms)
+  ✔ concurrent approval and expiry never overwrite each other (42.4503ms)
+  ✔ reads immediately settle overdue requests, paginate correctly and expose the cancellation to its owner (454.8607ms)
+  ✔ startup and periodic worker both settle overdue intake (148.5149ms)
+✔ unreviewed bookings expire after their requested Vietnam calendar day (8154.9913ms)
+✔ local Resend demo permits HTTP loopback only in development (8.5513ms)
+✔ real email with SePay Test requires explicit opt-in on the local development main database (3.1212ms)
+▶ verified email and package approval notifications survive retries without external delivery
+  ✔ verification is authenticated, normalized, single use and never exposes secrets (1041.9162ms)
+  ✔ approval enqueues once, renders safe content and concurrent workers send once (466.7676ms)
+  ✔ an outbox persistence failure rolls back approval, provider failure never does (300.6669ms)
+  ✔ cancelled, expired, paid and obsolete bank snapshots suppress queued messages (922.6425ms)
+  ✔ later verification queues an existing approval, retargets only an unattempted notice and persists cooldowns (320.845ms)
+  ✔ returning to the original address revives only its unattempted notice (342.2464ms)
+  ✔ expired verification and unknown delivery outside provider retention cannot auto-send (207.7844ms)
+  ✔ lost lease cannot acknowledge a new worker and test mode never enables real sending (184.0798ms)
+✔ verified email and package approval notifications survive retries without external delivery (9315.7218ms)
+✔ advance is 30% of the complete rental fee, rounded once, and does not add to the total (5.8261ms)
+✖ automatic rental checkout reserves, expires, reconciles and locks paid orders (2207.7498ms)
+MongoDB connected to database: studio_db
+MongoDB connected to database: studio_db
+MongoDB connected to database: studio_sepay_sandbox
+MongoDB connected to database: studio_sepay_sandbox
+✔ provider Test mode on studio_db needs explicit local development opt-in and cannot simulate payments (6.078ms)
+✔ startup honors its explicit database URI and keeps sandbox email isolated (44.1772ms)
+ℹ tests 46
+ℹ suites 0
+ℹ pass 45
+ℹ fail 1
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 130387.8826
+
+✖ failing tests:
+
+test at tests\rental-auto-checkout.cjs:55:1
+✖ automatic rental checkout reserves, expires, reconciles and locks paid orders (2207.7498ms)
+  Error [ValidationError]: User validation failed: roles.0: `5` is not a valid enum value for path `roles.0`.
+      at model.Document.invalidate (C:\Users\Admin\studio-manage\node_modules\mongoose\lib\document.js:3381:32)
+      at C:\Users\Admin\studio-manage\node_modules\mongoose\lib\document.js:3142:17
+      at C:\Users\Admin\studio-manage\node_modules\mongoose\lib\schemaType.js:1446:9
+      at processTicksAndRejections (node:internal/process/task_queues:85:11) {
+    errors: {
+      'roles.0': ValidatorError: `5` is not a valid enum value for path `roles.0`.
+          at validate (C:\Users\Admin\studio-manage\node_modules\mongoose\lib\schemaType.js:1443:13)
+          at SchemaNumber.SchemaType.doValidate (C:\Users\Admin\studio-manage\node_modules\mongoose\lib\schemaType.js:1427:7)
+          at C:\Users\Admin\studio-manage\node_modules\mongoose\lib\document.js:3134:18
+          at processTicksAndRejections (node:internal/process/task_queues:85:11)
+    },
+    _message: 'User validation failed'
+  }

@@ -1,0 +1,30 @@
+{
+  "deletedReferences": [],
+  "errors": [],
+  "blockedMutations": [],
+  "coordinators": {
+    "status": 200,
+    "count": 2,
+    "adminOnly": true
+  },
+  "staleSessions": [
+    {
+      "id": "3a6f559e49bb68af8ad5d3f4",
+      "status": 401
+    },
+    {
+      "id": "4eccb948568e6a2593d03d4d",
+      "status": 401
+    },
+    {
+      "id": "6520baeacdf2c381d58e7e29",
+      "status": 401
+    }
+  ],
+  "staffUI": "account form offers five current roles; schedule uses coordinator data",
+  "registration": [
+    "Thợ chụp ảnh",
+    "Kế toán"
+  ],
+  "status": "passed"
+}

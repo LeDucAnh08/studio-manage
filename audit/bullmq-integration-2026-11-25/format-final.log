@@ -1,0 +1,7 @@
+backend/src/workers/main.ts 140ms (unchanged)
+backend/src/services/backgroundOperations.ts 86ms (unchanged)
+backend/src/routes/bookingAlbum.ts 70ms (unchanged)
+backend/src/config/queue.ts 10ms (unchanged)
+frontend/src/hooks/useAlbumOperation.ts 27ms (unchanged)
+ops/background-jobs.cjs 86ms (unchanged)
+package.json 4ms (unchanged)

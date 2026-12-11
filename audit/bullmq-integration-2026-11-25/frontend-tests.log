@@ -1,0 +1,19 @@
+
+ RUN  v2.1.9 C:/Users/Admin/studio-manage/frontend
+
+Browserslist: browsers data (caniuse-lite) is 7 months old. Please run:
+  npx update-browserslist-db@latest
+  Why you should do it regularly: https://github.com/browserslist/update-db#readme
+stderr | src/pages/BookingAlbumPage.test.tsx > Drive album UI > keeps the current album while a queued sync runs and refreshes after completion
+⚠️ React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_starttransition.
+⚠️ React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_relativesplatpath.
+
+ ✓ src/pages/BookingAlbumPage.test.tsx (7 tests) 2621ms
+   ✓ Drive album UI > keeps the current album while a queued sync runs and refreshes after completion 1253ms
+ ✓ src/hooks/useAlbumOperation.test.tsx (6 tests) 60ms
+
+ Test Files  2 passed (2)
+      Tests  13 passed (13)
+   Start at  10:08:27
+   Duration  19.08s (transform 2.66s, setup 1.90s, collect 3.35s, tests 2.68s, environment 7.69s, prepare 687ms)
+

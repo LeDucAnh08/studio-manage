@@ -1,0 +1,11 @@
+✔ booking thumbnails use linked package IDs, not duplicate package names, in one query (14.6479ms)
+✔ rental thumbnails follow the displayed accepted lines and keep the owner filter (4.9227ms)
+✔ rentals are open by default and ignore the removed switch while enforcing access and validation (2947.209ms)
+ℹ tests 3
+ℹ suites 0
+ℹ pass 3
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 8272.263
